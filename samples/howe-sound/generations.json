@@ -3538,6 +3538,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame weary bread world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the handmade baked-bread-dough diorama treatment only, as a standalone full image): Howe Sound fjord redrawn as a miniature handmade baked-bread-dough diorama with deadpan chibi figures with half-lidded sesame-seed fish eyes on a warm off-white flour-dusted ground."
+    },
+    {
+      "prompt_slug": "paris-retro-fashion",
+      "output": "paris-retro-fashion.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-28T09:13:00-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Howe Sound fjord redrawn as a 1960s vintage Parisian mid-century pop-art illustration with flat vector shapes, bold black outlines, halftone grain and mid-century colour blocks (teal, mustard, burnt orange, dusty pink, deep slate blue)."
     }
   ],
   "input": "input.jpg"

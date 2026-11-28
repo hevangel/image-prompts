@@ -3380,6 +3380,72 @@ by set ID / reel ID before counting a post as new.
   `output: null`. The catalog now stands at **85 prompts, 823
   reference images, 416 sample outputs**.
 
+### paris-retro-fashion — Emerson post (fetched 2026-11-28 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** 1960s Paris Retro Fashion Illustration · 1960 年代巴黎復古
+  時尚插畫, photo set posted **Nov 28, 2026** (author's prompt
+  comment timestamped Nov 28, 2026, 8:10 AM), the first post newer
+  than the Nov 27 weary-bread-world entry. Caught by the
+  daily-update routine. The Nov 28 feed holds only this set and its
+  companion reel above the Nov 27 bread pair — one style, one entry
+  (de-duplicated by set/reel ID before counting).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02DEYP8RFLNWTeGqXKeJhJizJ5kx995wHy4FqrJ95uSJWP9apfK8W7NdLp3HRsa1dUl&id=61580979040009
+  — set ID `pcb.122165480277032634`; entry photo fbid
+  `122165479995032634`. The full Gemini prompt is in the post
+  caption ("Gemini指令，直接複製就能玩！") and in the author's
+  comment ("完整Gemini指令"). Observed at fetch time: 26 likes,
+  1 comment, 10 shares. `reference/paris-retro-fashion/prompt.md`
+  keeps a structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** https://www.facebook.com/reel/1378717624214347
+  (about 0:23, music "Walk at Your Own Pace – Haze Muse"),
+  author's comment timestamped Nov 28, 2026 at 8:17 AM.
+  Frame-checked 2026-11-28 by scrubbing the full timeline at
+  ~2-second intervals: all 12 set diptychs were seen (each once,
+  shuffled order, slow zoom, slightly cropped top/bottom to fill
+  the 9:16 reel frame); no set-external example, nothing extra to
+  download. Observed at fetch time: 5 likes, 1 comment, 1 share.
+- **Images:** exactly **12** (viewer cycle: stepping Next from
+  photo 12 returned to photo 1), downloaded at the highest
+  rendition the viewer serves (896×1200 for nine of them;
+  1529×2048 for #1, #8 and #12), saved as
+  `reference/paris-retro-fashion/post-01.jpg` … `post-12.jpg`.
+  Every poster is a vertical 3:4 two-panel diptych: the original
+  photograph on top, a 1960s vintage Parisian mid-century pop-art
+  illustration below, same pose, clothing and composition in both.
+  No poster carries an added title — the only text is in-scene
+  signage in #4 (café menu board), #7 (graffiti tag, "6 5 7" on a
+  dumpster) and #11 ("NYC" shop-window roundels). Subjects, in set
+  order: 1 woman with ponytail and aviator sunglasses in a mustard
+  knit sweater, 2 woman with black bob under magenta/teal studio
+  light, 3 couple embracing under one umbrella on a rainy street,
+  4 café counter with croissants and a menu board, 5 woman in a
+  dark-green top against a terracotta wall, 6 woman in an oversized
+  blue suit on a stair railing, 7 man walking past orange graffiti,
+  8 close-up of a woman with dark-red lips touching her cheek,
+  9 woman in a white blazer before a round mirror, 10 white vintage
+  Vespa-style scooter, 11 woman in a black evening gown before a
+  black sports car, 12 man sitting in a stone doorway (B&W photo
+  above, warm yellow/orange illustration below). Set order (fbids):
+  122165479995032634, 122165477331032634, 122165477451032634,
+  122165477673032634, 122165477025032634, 122165477049032634,
+  122165477391032634, 122165477223032634, 122165477061032634,
+  122165477775032634, 122165477841032634, 122165477271032634.
+- **Samples:** all 5 filed on Nov 28, 2026, all accepted on the
+  first attempt after a visual check (full-frame 1960s Paris
+  illustrations, no split, no embedded original, no title text):
+  howe-sound, book-fair, millennium-falcon, concert-stage,
+  taco-truck-dog. The millennium-falcon request used the same
+  subject-neutral wording as the Nov 27 weary-bread pass (no
+  franchise or ship names) and was not declined. Review notes
+  recorded in the samples' `generations.json`: book-fair and
+  millennium-falcon keep in-scene object lettering from the photos
+  (book covers; the model's display plaque), and concert-stage
+  adds a small Eiffel Tower motif in the background decoration.
+  The catalog now stands at **86 prompts, 835 reference images,
+  421 sample outputs**.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

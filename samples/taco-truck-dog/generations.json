@@ -755,6 +755,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame weary bread world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the handmade baked-bread-dough diorama treatment only, as a standalone full image): the black dog and the red taco truck redrawn as a miniature handmade baked-bread-dough diorama — a deadpan chibi dough dog with half-lidded sesame-seed fish eyes, a dough-ball nose and its red harness, tied by a blue dough rope to a yellow dough post, the red dough truck behind it decorated with dough tacos and a green sombrero-wearing dinosaur, no lettering, on a warm off-white flour-dusted ground. Filed 2026-11-27 in the follow-up pass after the morning attempts returned upstream unavailable (503)."
+    },
+    {
+      "prompt_slug": "paris-retro-fashion",
+      "output": "paris-retro-fashion.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-28T09:13:00-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Black dog with a red harness tied to a yellow post, red taco truck with tacos and a sombrero-wearing dinosaur behind, redrawn as a 1960s vintage Parisian mid-century pop-art illustration."
     }
   ],
   "input": "input.jpg"

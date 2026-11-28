@@ -737,6 +737,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame weary bread world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the handmade baked-bread-dough diorama treatment only, as a standalone full image): three singers on a concert stage redrawn as deadpan chibi dough figures with half-lidded sesame-seed fish eyes on a dough stage on a warm off-white flour-dusted ground."
+    },
+    {
+      "prompt_slug": "paris-retro-fashion",
+      "output": "paris-retro-fashion.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-28T09:13:00-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Three singers on a concert stage before a crowd redrawn as a 1960s vintage Parisian mid-century pop-art illustration; the model added a small Eiffel Tower motif in the background decoration."
     }
   ],
   "input": "input.jpg"
