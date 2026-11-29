@@ -2,6 +2,27 @@
   "prompts": [
     {
       "author": "Emerson post",
+      "name": "Absurd Little World — 荒誕世界",
+      "name_original": "荒誕世界",
+      "prompt_file": "reference/absurd-little-world/prompt.md",
+      "reference_image": "reference/absurd-little-world/post-01.jpg",
+      "reference_images": [
+        "reference/absurd-little-world/post-01.jpg",
+        "reference/absurd-little-world/post-02.jpg",
+        "reference/absurd-little-world/post-03.jpg",
+        "reference/absurd-little-world/post-04.jpg",
+        "reference/absurd-little-world/post-05.jpg",
+        "reference/absurd-little-world/post-06.jpg",
+        "reference/absurd-little-world/post-07.jpg",
+        "reference/absurd-little-world/post-08.jpg",
+        "reference/absurd-little-world/post-09.jpg"
+      ],
+      "slug": "absurd-little-world",
+      "source_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid024k1FYrfy6p9Pek9WmQ3WZjRdnQZxMJPCqr62mFbKdve38eKqHpWFP6LWNZMPEmQRl&id=61580979040009",
+      "summary": "Absurd Little World: an interactive Gemini prompt that invents deadpan absurdist watercolor-doodle illustrations from scratch — no photo upload; the AI asks about theme, humor style, colors and count, proposes five concepts, then generates one illustration at a time: exaggerated proportions, elongated limbs, asymmetrical deadpan faces, sketchy black ink with two watercolor accents on a pure white ground with about 60% negative space. The source post shows 9 examples; all 9 are archived here."
+    },
+    {
+      "author": "Emerson post",
       "name": "1960s Paris Retro Fashion Illustration — 1960 年代巴黎復古時尚插畫",
       "name_original": "1960 年代巴黎復古時尚插畫",
       "prompt_file": "reference/paris-retro-fashion/prompt.md",

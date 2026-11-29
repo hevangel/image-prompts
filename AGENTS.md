@@ -3446,6 +3446,63 @@ by set ID / reel ID before counting a post as new.
   The catalog now stands at **86 prompts, 835 reference images,
   421 sample outputs**.
 
+### absurd-little-world — Emerson post (fetched 2026-11-29 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Absurd Little World · 荒誕世界, photo set posted
+  **Nov 28, 2026** (author's comment timestamped Nov 28, 2026,
+  6:31 PM), the first post newer than the Nov 28 paris-retro-fashion
+  entry. Caught by the daily-update routine. The Nov 28 feed holds
+  only this set above the Paris pair — one style, one entry
+  (de-duplicated by set/reel ID before counting). The intervening
+  Paris companion reel (reel 1378717624214347) is the already-archived
+  Paris set's video, not a new style.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid024k1FYrfy6p9Pek9WmQ3WZjRdnQZxMJPCqr62mFbKdve38eKqHpWFP6LWNZMPEmQRl&id=61580979040009
+  — set ID `pcb.122165586171032634`; entry photo fbid
+  `122165585505032634`. The full Gemini prompt is in the post
+  caption ("Gemini指令，直接複製就能玩！") and repeated in the
+  author's comment ("Prompt：⬇️⬇️⬇️"). Observed at fetch time:
+  43 likes, 6 comments, 8 shares.
+  `reference/absurd-little-world/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+- **Companion reel:** none found — no reel with this caption
+  appears in the feed.
+- **Images:** exactly **9** (viewer cycle: stepping Next from
+  photo 9 returned to photo 1), all 1086×1448, saved as
+  `reference/absurd-little-world/post-01.jpg` … `post-09.jpg`.
+  Every poster is a single-panel vertical 3:4 watercolor-doodle
+  illustration on a plain white background — NOT a top/bottom
+  comparison poster; no original photograph is shown. Printed
+  title text appears on #2, #3, #7, #8 and #9 only; #1, #4, #5
+  and #6 have none. The printed scene numbers (01, 03, 04, 05)
+  do not run in set order — they are the creator's own scene
+  numbers, and no "02" title was visible on any poster. Subjects,
+  in set order: 1 barber on a ladder trimming a giraffe's hair
+  (giraffe in a barber's cape), 2 "04 | 剛拖完地的那一刻" (woman
+  leaning on her mop as a dog tracks mud across the fresh floor),
+  3 "05 | 體重計上的談判專家" (woman balancing on one foot on a
+  bathroom scale, cat watching, cake/donut/chips beside her),
+  4 tired man eating spaghetti across from an octopus slurping
+  spaghetti, 5 exhausted runner with a stopwatch racing a snail
+  toward a hurdle, 6 exhausted man in a red scarf dragged along
+  by an energetic dachshund, 7 "老闆說只要五分鐘" (office worker
+  with a laptop trapped inside a giant hourglass, sand burying
+  him), 8 "01 | 星期一的靈魂出竅" (sleepy pajama self tugging the
+  suited Monday self's jacket as he drags off to work with a
+  briefcase), 9 "03 | 媽媽的隱形分身" (exhausted mom drinking
+  coffee while chores orbit around her). Set order (fbids):
+  122165585505032634, 122165585577032634, 122165585655032634,
+  122165585733032634, 122165585805032634, 122165585883032634,
+  122165585955032634, 122165586033032634, 122165586111032634.
+- **Samples:** none — this prompt takes no photo input. It is an
+  interactive creation prompt (the AI asks about theme, humor
+  style, colors and count, proposes five concepts, then generates
+  original illustrations one by one), so there is no
+  source-photo transformation to apply to the sample photos.
+  Same standing treatment as the templated `food-poster` entry,
+  which likewise gets no samples. The catalog now stands at
+  **87 prompts, 844 reference images, 421 sample outputs**.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
