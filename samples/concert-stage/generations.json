@@ -746,6 +746,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Three singers on a concert stage before a crowd redrawn as a 1960s vintage Parisian mid-century pop-art illustration; the model added a small Eiffel Tower motif in the background decoration."
+    },
+    {
+      "prompt_slug": "ugly-cute-makeover",
+      "output": "ugly-cute-makeover.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-30T09:36:10-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute makeover transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ugly-cute illustration treatment only, as a standalone full image; theme ① Deadpan Workday, Prussian blue + brick red): Three singers on a concert stage before a crowd redrawn as an ugly-cute illustration — droopy-eyed singers with microphones, the middle one checking a phone."
     }
   ],
   "input": "input.jpg"

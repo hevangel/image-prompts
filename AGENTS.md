@@ -3503,6 +3503,87 @@ by set ID / reel ID before counting a post as new.
   which likewise gets no samples. The catalog now stands at
   **87 prompts, 844 reference images, 421 sample outputs**.
 
+### ugly-cute-makeover — Emerson post (fetched 2026-11-30 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Absurd Little World — Ugly-Cute Makeover · 荒謬小世界：醜萌改造 —
+  photo set posted **Nov 30, 2026** (the author's prompt comment
+  is timestamped Nov 30, 2026, 1:29 AM), the first post newer than
+  the Nov 28 absurd-little-world entry. Caught by the daily-update
+  routine. No Nov 29 post exists — the feed goes straight from
+  Nov 30 to Nov 28.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02qHG9HETCSEXqXCTSKt8b4KcVvCM6uB1M4HSggGCuQvT5BStm6XTJV7rDCEwFmUsSl&id=61580979040009
+  — set ID `pcb.122165781651032634`; **75 likes / 11 comments /
+  16 shares** (as displayed Nov 30, 2026, ~9:19 AM; it showed 73
+  likes / 10 comments at 8:47 AM). The caption introduces the
+  style and credits the example photos to Pexels; the full English
+  GPT prompt is in the author's comment. `reference/ugly-cute-makeover/prompt.md`
+  keeps a structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** https://www.facebook.com/reel/2938184363219250
+  (0:20; author's prompt comment timestamped Nov 30, 2026,
+  1:37 AM; music "miss me yet? · Hayes Mint"; 21 likes, 4 comments,
+  1 share) — same caption, same prompt in its author comment;
+  frame-checked by scrubbing at ~2-second intervals: it plays all
+  10 set posters (in the order 1, 2, 3, 4, 5, 9, 8, 6, 7, 10, each
+  with a slight slow zoom) — **no set-external example**.
+- **Images:** exactly **10** (viewer cycle: stepping Next from
+  photo 10 returned to photo 1; the viewer counter reads 1/10),
+  all 1122×1402, saved as
+  `reference/ugly-cute-makeover/post-01.jpg` …
+  `post-10.jpg`. Every poster is a comparison layout: original
+  photo on top, ugly-cute illustration below, separated by a thin
+  white divider. Subjects: 1 dentist (patient with a huge gaping
+  mouth, bulging eyes, sweat drops), 2 stock trading (man at three
+  monitors, giant red downward arrow crashing out), 3 old man on a
+  red city rental bike, 4 instant noodles (mustached man with a
+  paper cup), 5 new parents with a newborn, 6 young couple on the
+  street (huge round red-tinted glasses, big black sunglasses),
+  7 man teasing a sleeping pug, 8 man ironing, 9 woman asleep on
+  the sofa (laptop, stack of papers, coffee mug), 10 forest
+  campsite (tent, SUV, campfire, droopy-eyed woman in a camp
+  chair, cat in the tent). Printed caption text appears on photos
+  1 and 4 only, despite the prompt's no-text rule — see prompt.md.
+  Set order (photo-page fbids): 122165778723032634,
+  122165779251032634, 122165778765032634, 122165778747032634,
+  122165779197032634, 122165778783032634, 122165778825032634,
+  122165779221032634, 122165779515032634, 122165779539032634.
+  (Each downloaded file's internal numeric ID differs by a few
+  digits from its photo-page fbid.)
+- **Fetch note:** the browser downloaded the 10 set images in
+  set order at viewer resolution and they were copied into the
+  repo folder, verified at 1122×1402 with distinct contents
+  matching the reported set order (spot-checked: dentist #1 and
+  campsite #10 render as comparison posters, photo above,
+  ugly-cute illustration below). The catalog now stands at
+  **88 prompts, 854 reference images**, with 5 new sample outputs
+  for this entry (426 total sample outputs across the six sample
+  inputs).
+- **Filed as its OWN entry**, not folded into the Nov 28
+  `absurd-little-world`: that style is an interactive no-photo
+  generator — the AI asks four questions and invents standalone
+  illustrations from scratch, and its 9-photo set contains only
+  generated illustrations, no original photos. This style instead
+  requires uploading a photo and produces a split "Original vs.
+  Absurd" comparison poster with six fixed themed styles — a
+  photo-transformation makeover, not a from-scratch illustration
+  generator. It shares only the "Absurd Little World" family name
+  and the crooked-feature / ink-and-watercolor register with the
+  Nov 28 style, and it likewise differs from the earlier weary-*
+  little-world styles by being built around transforming a
+  user-supplied photo into a two-panel comparison poster with a
+  numbered theme choice rather than generating illustrations from
+  a text-only brief.
+- **Skipped the same morning, per the set-only rule:** the Nov 30
+  reel https://www.facebook.com/reel/1716267926961078 (0:16, music
+  "The Hills · Art Music", 23 likes, 1 share; caption begins
+  "一本正經地做著荒唐的事！…") is a **re-presentation of the
+  already-archived Nov 28 `absurd-little-world` style** — its full
+  caption and prompt ("Act as my Absurd Little World illustration
+  generator…", interactive, no photo needed) are verbatim the
+  Nov 28 post. No companion photo set for it was found; reel-only,
+  so it is not filed as a new entry.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

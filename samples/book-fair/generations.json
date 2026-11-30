@@ -2566,6 +2566,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Book-fair table redrawn as a 1960s vintage Parisian mid-century pop-art illustration; the book-cover lettering is in-scene object text preserved from the photo, not an added title."
+    },
+    {
+      "prompt_slug": "ugly-cute-makeover",
+      "output": "ugly-cute-makeover.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-30T09:34:45-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute makeover transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ugly-cute illustration treatment only, as a standalone full image; theme ① Deadpan Workday, Prussian blue + brick red): Book-fair table redrawn as an ugly-cute illustration — droopy-eyed books with tiny limbs on the round pink table under the red cloud sign; the small scribble on one green book cover is in-scene object text preserved from the photo, not an added title."
     }
   ],
   "input": "input.jpg"

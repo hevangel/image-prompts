@@ -3547,6 +3547,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Howe Sound fjord redrawn as a 1960s vintage Parisian mid-century pop-art illustration with flat vector shapes, bold black outlines, halftone grain and mid-century colour blocks (teal, mustard, burnt orange, dusty pink, deep slate blue)."
+    },
+    {
+      "prompt_slug": "ugly-cute-makeover",
+      "output": "ugly-cute-makeover.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-30T09:33:57-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute makeover transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ugly-cute illustration treatment only, as a standalone full image; theme ① Deadpan Workday, Prussian blue + brick red): Howe Sound fjord redrawn as an ugly-cute illustration — droopy-eyed anthropomorphized mountains, water and pine trees with scribbly black ink outlines and Prussian-blue/brick-red watercolor splashes on white."
     }
   ],
   "input": "input.jpg"
