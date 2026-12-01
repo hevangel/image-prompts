@@ -451,13 +451,13 @@
       "tokens_used": null
     },
     {
-      "current": true,
-      "generated_at": "2026-10-25T09:10:50-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame version of the color-block-breakout treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the illustration treatment only, as a standalone full image): subject simplified into bold silhouettes and flat shapes in at most two inks from the photo on warm-white paper, most of the motif inside one small painted color block, exactly one part of the subject breaking out of the block's edge, no text.",
-      "output": "color-block-breakout.webp",
       "prompt_slug": "color-block-breakout",
-      "tokens_used": null
+      "output": "color-block-breakout.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-10-25T09:10:50-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame version of the color-block-breakout treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the illustration treatment only, as a standalone full image): subject simplified into bold silhouettes and flat shapes in at most two inks from the photo on warm-white paper, most of the motif inside one small painted color block, exactly one part of the subject breaking out of the block's edge, no text."
     },
     {
       "current": true,
@@ -496,58 +496,58 @@
       "tokens_used": null
     },
     {
-      "current": true,
-      "generated_at": "2026-10-30T09:16:10-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame translucent tracing-paper treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the tracing-paper treatment only, as a standalone full image): scene reduced to its essential memory cues with most secondary background removed, rendered in thin semi-transparent matte tracing-paper layers with fine fibers, softened by layered occlusion rather than blur, over a clean off-white ground with generous negative space, colors from the photo's own palette, no added title text.",
-      "output": "translucent-tracing-paper.webp",
       "prompt_slug": "translucent-tracing-paper",
-      "tokens_used": null
+      "output": "translucent-tracing-paper.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-10-30T09:16:10-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame translucent tracing-paper treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the tracing-paper treatment only, as a standalone full image): scene reduced to its essential memory cues with most secondary background removed, rendered in thin semi-transparent matte tracing-paper layers with fine fibers, softened by layered occlusion rather than blur, over a clean off-white ground with generous negative space, colors from the photo's own palette, no added title text."
     },
     {
-      "current": true,
-      "generated_at": "2026-10-31T09:13:25-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame white-space line illustration treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the line-illustration treatment only, as a standalone full image): complex background stripped away, only the scene's most memorable meaning kept as a small protagonist in restrained light gray-blue conceptual line work on old-notebook-style paper with paper texture, surrounded by expansive quiet negative space, no added title text.",
-      "output": "white-space-illustration.webp",
       "prompt_slug": "white-space-illustration",
-      "tokens_used": null
+      "output": "white-space-illustration.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-10-31T09:13:25-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame white-space line illustration treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the line-illustration treatment only, as a standalone full image): complex background stripped away, only the scene's most memorable meaning kept as a small protagonist in restrained light gray-blue conceptual line work on old-notebook-style paper with paper texture, surrounded by expansive quiet negative space, no added title text."
     },
     {
-      "current": true,
-      "generated_at": "2026-11-01T09:56:49-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame black-and-white hand-drawn treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the hand-inked illustration treatment only, as a standalone full image): playful minimalist black-ink illustration on pure white, bold irregular marker/brush outlines with hand-drawn wobble, simplified expressive subject, most background detail removed, generous white negative space, no gray tones, no shading, no added title text.",
-      "output": "black-white-drawing.webp",
       "prompt_slug": "black-white-drawing",
-      "tokens_used": null
+      "output": "black-white-drawing.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-01T09:56:49-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame black-and-white hand-drawn treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the hand-inked illustration treatment only, as a standalone full image): playful minimalist black-ink illustration on pure white, bold irregular marker/brush outlines with hand-drawn wobble, simplified expressive subject, most background detail removed, generous white negative space, no gray tones, no shading, no added title text."
     },
     {
-      "current": true,
-      "generated_at": "2026-11-02T09:03:48-08:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame European vintage travel-film grading treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the film-grading treatment only, as a standalone full image): gently muted saturation, softened highlights, deepened shadows, subtle fine film grain, vintage travel-editorial feel, composition and subjects preserved, no added title text.",
-      "output": "european-travel-film.webp",
       "prompt_slug": "european-travel-film",
-      "tokens_used": null
+      "output": "european-travel-film.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-02T09:03:48-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame European vintage travel-film grading treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the film-grading treatment only, as a standalone full image): gently muted saturation, softened highlights, deepened shadows, subtle fine film grain, vintage travel-editorial feel, composition and subjects preserved, no added title text."
     },
     {
-      "current": true,
-      "generated_at": "2026-11-03T09:06:00-08:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame dreamy naive hand-drawn abstract treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the abstract treatment only, as a standalone full image): Miró-like irregular shapes, soft defocused edges, gentle glow, screen-print grain, muted Morandi tones from the photo, reflections and highlights enlarged into the main subject, composition and subjects preserved, no added title text.",
-      "output": "reflection-protagonist.webp",
       "prompt_slug": "reflection-protagonist",
-      "tokens_used": null
+      "output": "reflection-protagonist.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-03T09:06:00-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame dreamy naive hand-drawn abstract treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the abstract treatment only, as a standalone full image): Miró-like irregular shapes, soft defocused edges, gentle glow, screen-print grain, muted Morandi tones from the photo, reflections and highlights enlarged into the main subject, composition and subjects preserved, no added title text."
     },
     {
-      "current": true,
-      "generated_at": "2026-11-04T09:00:00-08:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame 1950s–60s European vintage comic treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the hatched treatment only, as a standalone full image): bold black ink outlines, fine parallel hatching and cross-hatching, teal-cyan skies and cool shadows against warm vermilion red, orange, golden ochre, cream and sun-yellow, flat printed colors with risograph grain, composition and subjects preserved, no added title text.",
-      "output": "vintage-hatching-comic.webp",
       "prompt_slug": "vintage-hatching-comic",
-      "tokens_used": null
+      "output": "vintage-hatching-comic.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-04T09:00:00-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame 1950s–60s European vintage comic treatment (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the hatched treatment only, as a standalone full image): bold black ink outlines, fine parallel hatching and cross-hatching, teal-cyan skies and cool shadows against warm vermilion red, orange, golden ochre, cream and sun-yellow, flat printed colors with risograph grain, composition and subjects preserved, no added title text."
     },
     {
       "current": true,
@@ -559,13 +559,13 @@
       "tokens_used": null
     },
     {
-      "current": true,
-      "generated_at": "2026-11-07T09:08:57-08:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame cracked palette-knife oil painting (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the painted transformation only, as a standalone full image): concert-stage scene repainted with visible knife marks, thick impasto and a fine craquelure crack pattern across the whole surface, bright warm colors, no added title text.",
-      "output": "cracked-palette-knife.webp",
       "prompt_slug": "cracked-palette-knife",
-      "tokens_used": null
+      "output": "cracked-palette-knife.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-07T09:08:57-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame cracked palette-knife oil painting (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the painted transformation only, as a standalone full image): concert-stage scene repainted with visible knife marks, thick impasto and a fine craquelure crack pattern across the whole surface, bright warm colors, no added title text."
     },
     {
       "current": true,
@@ -721,49 +721,49 @@
       "tokens_used": null
     },
     {
-      "current": true,
-      "generated_at": "2026-11-26T09:18:09-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame weary clay world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the handmade polymer-clay diorama treatment only, as a standalone full image): three singers on stage redrawn as deadpan chibi clay figures with half-lidded fish eyes on a warm off-white ground.",
-      "output": "weary-clay-world.webp",
       "prompt_slug": "weary-clay-world",
-      "tokens_used": null
+      "output": "weary-clay-world.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-26T09:18:09-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame weary clay world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the handmade polymer-clay diorama treatment only, as a standalone full image): three singers on stage redrawn as deadpan chibi clay figures with half-lidded fish eyes on a warm off-white ground."
     },
     {
-      "current": true,
-      "generated_at": "2026-11-27T09:19:41-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame weary bread world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the handmade baked-bread-dough diorama treatment only, as a standalone full image): three singers on a concert stage redrawn as deadpan chibi dough figures with half-lidded sesame-seed fish eyes on a dough stage on a warm off-white flour-dusted ground.",
-      "output": "weary-bread-world.webp",
       "prompt_slug": "weary-bread-world",
-      "tokens_used": null
+      "output": "weary-bread-world.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-27T09:19:41-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame weary bread world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the handmade baked-bread-dough diorama treatment only, as a standalone full image): three singers on a concert stage redrawn as deadpan chibi dough figures with half-lidded sesame-seed fish eyes on a dough stage on a warm off-white flour-dusted ground."
     },
     {
-      "current": true,
-      "generated_at": "2026-11-28T09:13:00-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Three singers on a concert stage before a crowd redrawn as a 1960s vintage Parisian mid-century pop-art illustration; the model added a small Eiffel Tower motif in the background decoration.",
-      "output": "paris-retro-fashion.webp",
       "prompt_slug": "paris-retro-fashion",
-      "tokens_used": null
+      "output": "paris-retro-fashion.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-28T09:13:00-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame paris retro fashion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1960s vintage Parisian mid-century pop-art illustration treatment only, as a standalone full image): Three singers on a concert stage before a crowd redrawn as a 1960s vintage Parisian mid-century pop-art illustration; the model added a small Eiffel Tower motif in the background decoration."
     },
     {
-      "current": true,
-      "generated_at": "2026-11-30T09:36:10-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame ugly-cute makeover transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ugly-cute illustration treatment only, as a standalone full image; theme ① Deadpan Workday, Prussian blue + brick red): Three singers on a concert stage before a crowd redrawn as an ugly-cute illustration — droopy-eyed singers with microphones, the middle one checking a phone.",
-      "output": "ugly-cute-makeover.webp",
       "prompt_slug": "ugly-cute-makeover",
-      "tokens_used": null
+      "output": "ugly-cute-makeover.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-11-30T09:36:10-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute makeover transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ugly-cute illustration treatment only, as a standalone full image; theme ① Deadpan Workday, Prussian blue + brick red): Three singers on a concert stage before a crowd redrawn as an ugly-cute illustration — droopy-eyed singers with microphones, the middle one checking a phone."
     },
     {
-      "current": true,
-      "generated_at": "2026-12-01T09:32:47-07:00",
-      "model": "Muse Image (Meta)",
-      "notes": "Full-frame ugly-cute MS Paint redraw (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the MS Paint redraw treatment only, as a standalone full image): Three singers on a concert stage before a crowd redrawn as a hilariously bad beginner MS Paint mouse doodle — droopy-eyed singers with microphones, the middle one checking a phone; a fish on a line and a rubber duck on a shoulder.",
-      "output": "ugly-cute-painter.webp",
       "prompt_slug": "ugly-cute-painter",
-      "tokens_used": null
+      "output": "ugly-cute-painter.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-01T09:32:47-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute MS Paint redraw (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the MS Paint redraw treatment only, as a standalone full image): Three singers on a concert stage before a crowd redrawn as a hilariously bad beginner MS Paint mouse doodle — droopy-eyed singers with microphones, the middle one checking a phone; a fish on a line and a rubber duck on a shoulder."
     }
   ],
   "input": "input.jpg"
