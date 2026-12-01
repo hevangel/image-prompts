@@ -3584,6 +3584,88 @@ by set ID / reel ID before counting a post as new.
   Nov 28 post. No companion photo set for it was found; reel-only,
   so it is not filed as a new entry.
 
+### ugly-cute-painter — Emerson post (fetched 2026-12-01 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Absurd World — Ugly-Cute Little Painter · 荒謬世界：醜萌小畫家 —
+  photo set posted **Dec 1, 2026, 2:54 AM**, the first post newer than
+  the Nov 30 ugly-cute-makeover entry. Caught by the daily-update
+  routine. The feed goes straight from this Dec 1 set to the Nov 30
+  posts — no Nov 30 post newer than ugly-cute-makeover exists.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0RKTNcYEZH1uA6MsFezrV4QCu5tuDrVmC3EuVSiQ1kTk4Xfgi9JxwXquNLWe3iPErl&id=61580979040009
+  — set ID `pcb.122165918619032634`; **39 reactions / 2 comments /
+  9 shares** (as displayed Dec 1, 2026, ~9:20 AM). The caption
+  introduces the style and credits the example photos to Pexels; the
+  full English GPT prompt is in the caption, in condensed form in the
+  author's first comment. `reference/ugly-cute-painter/prompt.md`
+  keeps a structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** https://www.facebook.com/reel/4698407373707019
+  (0:22; music "Fine Fine Fine · hinming"; posted Dec 1, 2026,
+  3:01 AM; 15 reactions, 1 comment, 2 shares) — same caption, same
+  prompt in its author comment; frame-checked by scrubbing at
+  ~2-second intervals: it plays 10 of the 11 set posters (beach,
+  supermarket, dogs, phones, dance, vacuuming, cats/armchair, baby,
+  vendor, plus baking seen during free play; the teeth-brushing
+  poster was not pinned by a precise seek), in a shuffled tail
+  order — **no set-external example**.
+- **Images:** exactly **11** (viewer cycle: stepping Next from
+  photo 11 returned to photo 1; the feed preview suggested 12),
+  photos 1, 2, 4, 5, 7 at 1424×1780 and photos 3, 6, 8, 9, 10, 11
+  at 1122×1402, saved as
+  `reference/ugly-cute-painter/post-01.jpg` …
+  `post-11.jpg`. Every poster is a comparison layout: original
+  photo on top, ugly-cute MS Paint redraw below, separated by a thin
+  white divider. Subjects: 1 beach selfie (six women in swimwear),
+  2 supermarket (mother, daughter, shopping cart), 3 baking
+  (man and girl in a kitchen), 4 dogs (person in a yellow raincoat
+  walking two dogs), 5 phones (two men on a city sidewalk),
+  6 dance (three women in a studio), 7 teeth-brushing (man at a
+  bathroom mirror), 8 street-food vendor, 9 vacuuming (woman
+  vacuuming, man on a laptop), 10 baby on shoulders, 11 armchair
+  (man lounging with a laptop, four cats in the redraw). Printed
+  Traditional Chinese captions appear on photos 1–9; photos 10 and
+  11 have none — see prompt.md. Set order (photo-page fbids):
+  122165918121032634, 122165918325032634, 122165917221032634,
+  122165917827032634, 122165918037032634, 122165916315032634,
+  122165917605032634, 122165916633032634, 122165916657032634,
+  122165916933032634, 122165916969032634. (Each downloaded file's
+  internal numeric ID differs by a few digits from its photo-page
+  fbid.)
+- **Fetch note:** the browser downloaded the 11 set images in
+  set order at viewer resolution and they were copied into the
+  repo folder, verified at 1424×1780 / 1122×1402 with distinct
+  contents matching the reported set order (spot-checked: beach
+  selfie #1 and armchair #11 render as comparison posters, photo
+  above, ugly-cute MS Paint illustration below). The catalog now
+  stands at **89 prompts, 865 reference images**, with 5 new sample
+  outputs for this entry (431 total sample outputs across the six
+  sample inputs).
+- **Filed as its OWN entry**, not folded into the Nov 30
+  `ugly-cute-makeover`: that style is an interactive prompt with six
+  numbered themes and fixed two-color palettes, rendered as an
+  ugly-cute illustration in a scribbly black-ink / loose-watercolor
+  register. This style instead uses a single fixed treatment — a
+  hilariously bad beginner MS Paint mouse drawing (shaky jagged
+  lines, leaking bucket fills, messy airbrush, saturated flat colors
+  on white) — with no theme choice and no palette system, and it
+  invents an absurd mini-theater with up to two ridiculous props per
+  photo. It shares only the "Absurd World / Ugly-Cute" family name
+  and the photo-on-top / redraw-below diptych layout with the Nov 30
+  style.
+- **Skipped the same morning, per the set-only rule:** the Dec 1
+  reel https://www.facebook.com/reel/1957296079013619 (12:49 AM,
+  《視覺越界｜After Rain》 / Visual Crossover | After Rain; 31
+  reactions, 2 comments, 4 shares) is a **reel-only re-presentation
+  of one example from the already-archived Sep 12 `out-of-frame`
+  set** — its author's comment (12:51 AM) links
+  https://www.facebook.com/share/p/1VdjnLp53x/, which resolves to
+  that Sep 12 photo set (first image is the After Rain poster
+  itself; 51 reactions, 3 comments, 19 shares). Reel-only, so it is
+  not filed as a new entry. (The Nov 30 reel re-release of the Nov 28
+  `absurd-little-world` prompt is already logged under the
+  ugly-cute-makeover entry above.)
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
