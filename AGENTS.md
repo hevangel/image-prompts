@@ -3720,11 +3720,15 @@ by set ID / reel ID before counting a post as new.
   and the plaza pair #11 all render as comparison posters, photo
   above, marker caricature below; #9 and #11 carry no printed
   caption, confirming the viewer report). The catalog now stands at
-  **90 prompts, 876 reference images**, with 4 new sample outputs
-  for this entry (435 total sample outputs across the six sample
-  inputs). The fifth sample (millennium-falcon) is pending: the
-  image pipeline declined that generation on Dec 2, 2026 — it was
-  not retried and no output was registered for it.
+  **90 prompts, 876 reference images**, with 5 new sample outputs
+  for this entry (436 total sample outputs across the six sample
+  inputs). The millennium-falcon sample was filed in a repair pass
+  on Dec 2, 2026: the image pipeline declined the first generation
+  (content check), and the reworded generic-spaceship request's
+  first take was rejected at the visual gate for legible title text
+  (a "STAR WARS Millennium Falcon" sign and an "LM2935" label) —
+  a text-free retake was accepted and registered; the rejected
+  attempt is recorded in its `generations.json`.
 - **Filed as its OWN entry**, not folded into the Dec 1
   `ugly-cute-painter`: that style is a hilariously bad beginner MS
   Paint mouse drawing (shaky jagged lines, leaking bucket fills,
