@@ -3565,6 +3565,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ugly-cute MS Paint redraw (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the MS Paint redraw treatment only, as a standalone full image): Howe Sound fjord redrawn as a hilariously bad beginner MS Paint mouse doodle — droopy-eyed anthropomorphized mountains and pine trees with shaky black outlines, leaking bucket fills and saturated flat colors on white; a top-hatted figure fishing with a chicken from a plank, a spotlight in the water."
+    },
+    {
+      "prompt_slug": "street-caricature",
+      "output": "street-caricature.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-02T09:10:59-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame marker-caricature transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the marker-caricature redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in bold black marker — droopy-eyed anthropomorphized mountains and pine trees with scribbled hatching fills, flat marker colours and pink blush marks on white."
     }
   ],
   "input": "input.jpg"

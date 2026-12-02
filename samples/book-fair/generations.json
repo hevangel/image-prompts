@@ -2584,6 +2584,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ugly-cute MS Paint redraw (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the MS Paint redraw treatment only, as a standalone full image): Book-fair table redrawn as a hilariously bad beginner MS Paint mouse doodle — droopy-eyed books with tiny limbs on the round pink table under the red cloud sign; a chicken, a spotlight and a small figure in a party hat among the books."
+    },
+    {
+      "prompt_slug": "street-caricature",
+      "output": "street-caricature.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-02T09:10:59-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame marker-caricature transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the marker-caricature redraw treatment only, as a standalone full image): book-fair stall redrawn in bold black marker — droopy-eyed visitors with pink blush marks browsing a pink-draped table of books; the stall signage and book-cover text carry over from the input photo."
     }
   ],
   "input": "input.jpg"

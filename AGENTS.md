@@ -3666,6 +3666,87 @@ by set ID / reel ID before counting a post as new.
   `absurd-little-world` prompt is already logged under the
   ugly-cute-makeover entry above.)
 
+### street-caricature — Emerson post (fetched 2026-12-02 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Street Caricature · 麥克筆似顏繪 ("Original Photo vs.
+  Marker Caricature") — photo set posted **Dec 2, 2026, 2:13 AM**,
+  the first post newer than the Dec 1 ugly-cute-painter entry.
+  Caught by the daily-update routine. The feed goes straight from
+  this Dec 2 set to the Dec 1 posts — no other Dec 2 post exists.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0YSGeV6QrC3x1NhdvSWydm6NuTPXZWSYpwCwqza8BftNr5FYpC3zHSdfmShTogQjel&id=61580979040009
+  — set ID `pcb.122166176487032634`; **141 reactions / 10 comments /
+  36 shares** (as displayed Dec 2, 2026, ~8:51 AM; counts still
+  moving — 145 reactions, 40 shares by 9:04 AM). The caption
+  introduces the style and credits the example photos to Pexels; the
+  full English GPT prompt is in the caption under "▌GPT 指令" and
+  repeated in the author's first comment (Dec 2, 2:14 AM).
+  `reference/street-caricature/prompt.md` keeps a structural summary
+  plus an English translation of the introduction.
+- **Companion reel:** https://www.facebook.com/reel/1133553656116225
+  (0:22; music "Lifted by light · sueyalike"; posted Dec 2, 2026,
+  2:25 AM; 53 likes, 1 comment, 4 shares) — same caption, same
+  prompt in its author comment; frame-checked by scrubbing at
+  ~2-second intervals: its frames match set photos 1, 2, 3, 4, 5, 6,
+  8, 9, 10 and 11 (photo 7 was not caught in the scrub samples) —
+  **no set-external example**.
+- **Images:** exactly **11** (viewer cycle: stepping Next from
+  photo 11 returned to photo 1; the feed preview suggested 11),
+  all at 1122×1402, saved as
+  `reference/street-caricature/post-01.jpg` …
+  `post-11.jpg`. Every poster is a comparison layout: original
+  photo on top, marker-caricature redraw below on a white ground.
+  Subjects: 1 bob-haired woman in a red top (teal background),
+  2 film crew in a brick café/diner, 3 two older women at a street
+  fruit stall, 4 older man at a vendor's cart on stairs,
+  5 couple leaning on a turquoise vintage car at sunset,
+  6 woman painter in a studio, 7 three young men on one electric
+  scooter, 8 young man with a camera on a city street, 9 couple
+  against a grey wall, 10 young woman at a glass bus shelter,
+  11 two women in sunglasses on a city plaza. Printed Traditional
+  Chinese captions appear on photos 1–8 and 10; photos 9 and 11
+  have none — see prompt.md. Set order (photo-page fbids):
+  122166175695032634, 122166174795032634, 122166174807032634,
+  122166175095032634, 122166174837032634, 122166175071032634,
+  122166175359032634, 122166175131032634, 122166175407032634,
+  122166175431032634, 122166175635032634. (Each downloaded file's
+  internal numeric ID differs by a few digits from its photo-page
+  fbid.)
+- **Fetch note:** the browser could not save directly into the repo
+  folder, so the 11 set images were downloaded to its default store
+  and copied into place, verified at 1122×1402 with distinct
+  contents matching the reported set order (spot-checked: the
+  bob-haired woman #1, the vintage car #5, the grey-wall couple #9
+  and the plaza pair #11 all render as comparison posters, photo
+  above, marker caricature below; #9 and #11 carry no printed
+  caption, confirming the viewer report). The catalog now stands at
+  **90 prompts, 876 reference images**, with 4 new sample outputs
+  for this entry (435 total sample outputs across the six sample
+  inputs). The fifth sample (millennium-falcon) is pending: the
+  image pipeline declined that generation on Dec 2, 2026 — it was
+  not retried and no output was registered for it.
+- **Filed as its OWN entry**, not folded into the Dec 1
+  `ugly-cute-painter`: that style is a hilariously bad beginner MS
+  Paint mouse drawing (shaky jagged lines, leaking bucket fills,
+  messy airbrush, saturated flat colors) that invents an absurd
+  mini-theater with exaggerated actions and up to two ridiculous
+  props. This style instead uses a single fixed treatment — a street
+  caricature in bold marker (thick black outlines, scribbled
+  hatching, blush marks, droopy half-lidded eyes on white) — with
+  no absurd scenario and no props; its humour is the deadpan gap
+  between the composed photo and the zoned-out drawing, delivered
+  by the handwritten caption. It shares only the "Absurd World /
+  Ugly-Cute" family name (its hashtags include #醜萌插畫), the
+  photo-on-top / redraw-below diptych layout, and the deadpan
+  register with the Dec 1 style.
+- **Re-checked the same morning:** the Dec 1 After Rain reel was
+  checked again at this run's follow-up — its author-comment link
+  resolves to the Sep 12 `out-of-frame` set
+  (`pcb.122151367809032634`, 9 photos, first photo After Rain
+  itself), confirming it is the same already-archived style, not a
+  distinct prompt, and there is no Dec 1 companion set. No new
+  entry (already logged under ugly-cute-painter above).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

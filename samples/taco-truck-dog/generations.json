@@ -782,6 +782,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ugly-cute MS Paint redraw (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the MS Paint redraw treatment only, as a standalone full image): Black dog with a red harness tied to a yellow post, red taco truck with tacos and a sombrero-wearing dinosaur behind, redrawn as a hilariously bad beginner MS Paint mouse doodle; a small chicken flies past and a spotlight beam shines down. The truck's painted signage is in-scene object text preserved from the photo, not an added title."
+    },
+    {
+      "prompt_slug": "street-caricature",
+      "output": "street-caricature.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-02T09:10:59-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame marker-caricature transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the marker-caricature redraw treatment only, as a standalone full image): black dog in a red harness waiting by the taco truck redrawn in bold black marker — droopy half-lidded eyes, pink blush mark, scribbled hatching fills; the truck's own livery text carries over from the input photo."
     }
   ],
   "input": "input.jpg"
