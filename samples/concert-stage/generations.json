@@ -773,6 +773,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame marker-caricature transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the marker-caricature redraw treatment only, as a standalone full image): three singers with microphones on a lit stage redrawn in bold black marker — droopy half-lidded eyes, pink blush marks, scribbled hatching fills and orange stage lights on white."
+    },
+    {
+      "prompt_slug": "ugly-cute-watercolor",
+      "output": "ugly-cute-watercolor.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-03T09:00:08-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the watercolor-caricature redraw treatment only, as a standalone full image): three singers with microphones on a lit stage redrawn in jittery black ink and watercolor — droopy half-lidded eyes, rosy cheeks and wobbly limbs, the middle singer's microphone comically enlarged, red stage lights and a sketched crowd behind."
     }
   ],
   "input": "input.jpg"

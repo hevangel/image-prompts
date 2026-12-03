@@ -3574,6 +3574,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame marker-caricature transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the marker-caricature redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in bold black marker — droopy-eyed anthropomorphized mountains and pine trees with scribbled hatching fills, flat marker colours and pink blush marks on white."
+    },
+    {
+      "prompt_slug": "ugly-cute-watercolor",
+      "output": "ugly-cute-watercolor.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-03T09:00:08-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the watercolor-caricature redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in jittery black ink and watercolor — droopy-eyed anthropomorphized mountains, pine trees and fjord water with rosy cheeks, ink drops and large white space."
     }
   ],
   "input": "input.jpg"

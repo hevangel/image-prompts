@@ -3751,6 +3751,92 @@ by set ID / reel ID before counting a post as new.
   distinct prompt, and there is no Dec 1 companion set. No new
   entry (already logged under ugly-cute-painter above).
 
+### ugly-cute-watercolor — Emerson post (fetched 2026-12-03 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Ugly-Cute Absurd Watercolor · 醜萌荒誕水彩 (English
+  style name: "Absurd Little World | Gonzo Photo Remake V1.2
+  (Ugly-Cute × Adaptive Color Edition)") — photo set posted
+  **Dec 3, 2026**, the first post newer than the Dec 2
+  street-caricature entry. Caught by the daily-update routine.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02TJLvizbWAnH7ytYR9wLX4xRcc8TcApmgkYjvoGaqtPE6cFRPm1YRCZvq5bg46tgGl&id=61580979040009
+  — set ID `pcb.122166420657032634`; observed at fetch time
+  (~8:45 AM Dec 3): 62 reactions, 1 comment, 12 shares. The
+  caption introduces the style and credits the example photos to
+  Pexels; the full GPT prompt is in the caption under "▌GPT指令
+  ⬇️⬇️⬇️" and repeated in the author's first comment (Dec 3,
+  3:11 AM). `reference/ugly-cute-watercolor/prompt.md` keeps a
+  structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** https://www.facebook.com/reel/2340369280139491
+  (0:24; music "Stay In The Moment · Ayla Corven"; posted Dec 3,
+  2026, 3:18 AM; 28 reactions, 1 comment, 2 shares) — same title,
+  same prompt in its author comment; frame-checked by scrubbing
+  across the loop: its frames match set photos 1, 3, 5, 8, 9 and
+  12 — **no set-external example**. Set + reel are one style,
+  filed once.
+- **Images:** exactly **12** (viewer cycle: stepping Next from
+  photo 12 returned to photo 1; the feed preview suggested 12),
+  all at 1122×1402 except photo 8 at 1312×1199, saved as
+  `reference/ugly-cute-watercolor/post-01.jpg` …
+  `post-12.jpg`. Every poster is a comparison layout: original
+  photo on top, ugly-cute watercolor caricature redraw below on a
+  white ground — except photo 8, a landscape-format diptych. No
+  titles are printed on the posters (only incidental signage
+  inside the photos themselves, e.g. "BMXBMX" in photo 8).
+  Subjects: 1 woman snorkeling (underwater selfie in goggles),
+  2 woman on her phone at a bus stop, man behind her with an
+  absurdly stretched neck in the caricature, 3 family flying kites
+  in a field at sunset, 4 man walking five dogs in a park,
+  5 flushing toilet with orange/teal toy rings given queasy faces,
+  6 woman with a cold on a leather sofa with tissues and a laptop,
+  7 bearded man at a meeting table with giant paper stacks and
+  oversized profile faces, 8 apartment building facade turned
+  into a tired face (windows as droopy eyes), 9 children playing
+  tug-of-war on grass, 10 child blowing soap bubbles, 11 men
+  pushing a stalled car on a wet mountain road while a jeep
+  watches, 12 market porter carrying a huge woven basket. Set
+  order (photo-page fbids): 122166417405032634,
+  122166417345032634, 122166417891032634, 122166417945032634,
+  122166418443032634, 122166418419032634, 122166418503032634,
+  122166419019032634, 122166419079032634, 122166418977032634,
+  122166419529032634, 122166419595032634. (Each downloaded file's
+  internal numeric ID differs by a few digits from its photo-page
+  fbid.)
+- **Fetch note:** the browser could not save directly into the repo
+  folder, so the 12 set images were downloaded to its default store
+  and copied into place, verified at 1122×1402 (photo 8 at
+  1312×1199) with distinct contents matching the reported set order
+  (spot-checked: the snorkeling woman #1, the toilet #5, the
+  apartment facade #8 and the market porter #12 all render as
+  comparison posters, photo above, watercolor caricature below).
+  The catalog now stands at **91 prompts, 888 reference images**,
+  with 5 new sample outputs for this entry (441 total sample
+  outputs across the six sample inputs). The millennium-falcon
+  sample was generated with a generically worded request (no
+  franchise or ship names); its first take passed the visual gate
+  clean — no labels or signage, unlike the Dec 2
+  street-caricature repair pass.
+- **Filed as its OWN entry**, not folded into `absurd-little-world`
+  (Nov 28, an interactive no-photo prompt that invents
+  illustrations from scratch), `ugly-cute-painter` (Dec 1, MS Paint
+  mouse drawing with absurd mini-theater and up to two ridiculous
+  props), `ugly-cute-makeover` (Nov 30, six numbered themes with
+  fixed two-colour palettes) or `street-caricature` (Dec 2, bold
+  marker caricature plus a handwritten caption): this style's
+  medium is ink-and-watercolor, its absurdity is invented only
+  from elements already in the photo with no added props, and it
+  is strictly text-free (no caption inside the image; the witty
+  caption comes as a separate chat reply). It shares only the
+  "Absurd Little World" family label, the photo-on-top /
+  redraw-below diptych layout, and the deadpan register with
+  those styles.
+- **Feed note:** the Dec 2 street-caricature reel sits directly
+  below this Dec 3 set in the feed, and a same-caption Dec 2
+  photo set was sighted further down — that is the already-archived
+  street-caricature set (`pcb.122166176487032634`, 11 photos), not
+  a new post; no action taken.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

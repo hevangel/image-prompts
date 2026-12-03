@@ -791,6 +791,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame marker-caricature transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the marker-caricature redraw treatment only, as a standalone full image): black dog in a red harness waiting by the taco truck redrawn in bold black marker — droopy half-lidded eyes, pink blush mark, scribbled hatching fills; the truck's own livery text carries over from the input photo."
+    },
+    {
+      "prompt_slug": "ugly-cute-watercolor",
+      "output": "ugly-cute-watercolor.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-03T09:00:08-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ugly-cute absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the watercolor-caricature redraw treatment only, as a standalone full image): black dog in a red harness waiting by the taco truck redrawn in jittery black ink and watercolor — droopy half-lidded eyes and a pink blush mark on the dog, the painted dinosaur on the truck livery tired too; the truck's painted signage is in-scene object text preserved from the photo, not an added title."
     }
   ],
   "input": "input.jpg"
