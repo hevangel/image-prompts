@@ -1925,6 +1925,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ugly-cute absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the watercolor-caricature redraw treatment only, as a standalone full image): the toy model spaceship on its cabinet redrawn in jittery black ink and watercolor — a weary face on the round cockpit, a droopy autumn tree beside it; the request described the subject generically with no franchise or ship names, and the output carries no labels or signage."
+    },
+    {
+      "prompt_slug": "japanese-absurd-watercolor",
+      "output": "japanese-absurd-watercolor.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-04T08:11:17-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): the toy model spaceship on its cabinet redrawn in thin trembling black ink and transparent watercolor — a weary face on the round cockpit, a droopy autumn tree beside it; the request described the subject generically with no franchise or ship names, and the output carries no labels or signage."
     }
   ],
   "input": "input.jpg"

@@ -3583,6 +3583,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ugly-cute absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the watercolor-caricature redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in jittery black ink and watercolor — droopy-eyed anthropomorphized mountains, pine trees and fjord water with rosy cheeks, ink drops and large white space."
+    },
+    {
+      "prompt_slug": "japanese-absurd-watercolor",
+      "output": "japanese-absurd-watercolor.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-04T08:11:17-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in thin trembling black ink and transparent watercolor — droopy-eyed anthropomorphized mountains, pine trees, fjord water and cloud with rosy cheeks, soft gradients and pigment pooling."
     }
   ],
   "input": "input.jpg"

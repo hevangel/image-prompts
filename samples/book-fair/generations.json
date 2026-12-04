@@ -2602,6 +2602,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ugly-cute absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the watercolor-caricature redraw treatment only, as a standalone full image): book-fair table redrawn in jittery black ink and watercolor — droopy-eyed books with tiny limbs on the round pink table under the red cloud sign, the oversized 'Language of Seabirds' book at the centre; the stall signage and book-cover text carry over from the input photo."
+    },
+    {
+      "prompt_slug": "japanese-absurd-watercolor",
+      "output": "japanese-absurd-watercolor.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-04T08:11:17-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): book-fair table redrawn in thin trembling black ink and transparent watercolor — droopy-eyed books with rosy cheeks on the round pink table under the red cloud sign; no cover text in the output."
     }
   ],
   "input": "input.jpg"

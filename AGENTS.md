@@ -3837,6 +3837,84 @@ by set ID / reel ID before counting a post as new.
   street-caricature set (`pcb.122166176487032634`, 11 photos), not
   a new post; no action taken.
 
+### japanese-absurd-watercolor — Emerson post (fetched 2026-12-04 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Japanese Absurd Watercolor · 日系荒誕水彩插畫 (English
+  style name: "Absurd Little World | Heta-uma Watercolor Remake
+  (Ugly-Cute × Adaptive Color Edition)") — photo set posted
+  **Dec 4, 2026, 2:08 AM**, the first post newer than the Dec 3
+  ugly-cute-watercolor entry. Caught by the daily-update routine.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02SZCyPQkj969cziBGsAJ9qFG5ATwPtgzkU16P1e13hZCDUbcyS9739VSe5udYSNNDl&id=61580979040009
+  — set ID `pcb.122166601125032634`; observed at fetch time
+  (~9:00 AM Dec 4): 103 reactions, 4 comments, 21 shares. The
+  caption introduces the style and credits the example photos to
+  Pexels; the full GPT prompt is in the caption under "▌GPT 指令"
+  and a shorter condensed version is in the author's first comment
+  (Dec 4, 2:08 AM). `reference/japanese-absurd-watercolor/prompt.md`
+  keeps a structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** https://www.facebook.com/reel/1630296311605586
+  (0:22; music "Lucky to Have You · soonflow"; posted Dec 4,
+  2026, 2:16 AM; 32 likes, 5 comments, 3 shares) — same title,
+  same prompt in its author comment; frame-checked by scrubbing
+  across the loop: all 11 set photos appear exactly once,
+  shuffled — **no set-external example**. Set + reel are one style,
+  filed once.
+- **Images:** exactly **11** (viewer cycle: stepping Next from
+  photo 11 returned to photo 1; the feed preview suggested 11),
+  all at 1122×1402 except photo 7 at 1402×1122 (landscape),
+  saved as `reference/japanese-absurd-watercolor/post-01.jpg` …
+  `post-11.jpg`. Every poster is a comparison layout: original
+  photo on top, heta-uma watercolor redraw below on a white ground.
+  No titles are printed on the posters (the only printed text in
+  any image is the "EuropAc" brand label on the air-conditioner in
+  photo 3, blanked to solid red in the redraw). Subjects: 1 woman
+  with a short black bob, chin on her hand, turquoise background,
+  2 pink-haired man carrying a giant teddy bear through a street
+  market, 3 repairman lying face-down on an outdoor air-conditioner
+  unit, 4 bride running barefoot down a cobblestone alley with a
+  red bouquet, 5 three traffic cones against a white wall, 6 little
+  girl eating a huge watermelon slice on a curb, 7 tattoo artist
+  tattooing a fedora-wearing man's forearm, 8 young woman leaning
+  her head against a window, her reflection in the glass, 9 young
+  rider adjusting the saddle on a chestnut horse, 10 orchestra
+  violinists and cellists on stage, 11 fluffy brown alpaca grinning
+  at the camera. Set order (photo-page fbids):
+  122166600093032634, 122166599577032634, 122166599259032634,
+  122166599541032634, 122166599271032634, 122166599517032634,
+  122166599853032634, 122166599325032634, 122166599757032634,
+  122166600027032634, 122166599829032634. (The downloaded file for
+  photo 6 carries the internal numeric ID 122166599523032634, a few
+  digits off its photo-page fbid.)
+- **Fetch note:** the browser downloaded the 11 set images via each
+  photo's Actions → Download menu into its default store and they
+  were copied into place, verified at 1122×1402 (photo 7 at
+  1402×1122) with distinct contents matching the reported set order
+  (spot-checked: the woman #1, the tattoo artist #7 and the alpaca
+  #11 all render as comparison posters, photo above, watercolor
+  redraw below). The catalog now stands at **92 prompts, 899
+  reference images**, with 5 new sample outputs for this entry (446
+  total sample outputs across the six sample inputs). The
+  millennium-falcon sample was generated with a generically worded
+  request (no franchise or ship names); its first take passed the
+  visual gate clean — no labels or signage.
+- **Filed as its OWN entry**, not folded into `ugly-cute-watercolor`
+  (Dec 3, Gonzo ink-line): both share the "Absurd Little World"
+  family label, the photo-on-top / redraw-below diptych layout, the
+  deadpan register and the strictly text-free rule — but this
+  style's medium is Japanese transparent watercolor (heta-uma):
+  thin slightly trembling lines, transparent washes, soft gradients
+  and natural pigment pooling, in a gentler, more healing register
+  than the Dec 3 style's sharp jittery black ink and ink drops.
+  Different style name, different English prompt name ("Heta-uma
+  Watercolor Remake" vs. "Gonzo Photo Remake V1.2"), different set,
+  different images.
+- **Feed note:** no Dec 3 post newer than the ugly-cute-watercolor
+  set was found — the feed below the Dec 4 set goes straight to the
+  archived Dec 3 watercolor reel and set, then the Dec 2
+  street-caricature video.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
