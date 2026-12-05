@@ -1934,6 +1934,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): the toy model spaceship on its cabinet redrawn in thin trembling black ink and transparent watercolor — a weary face on the round cockpit, a droopy autumn tree beside it; the request described the subject generically with no franchise or ship names, and the output carries no labels or signage."
+    },
+    {
+      "prompt_slug": "quiet-absurd-print",
+      "output": "quiet-absurd-print.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-05T08:20:04-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame quiet absurd print transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the woodcut-print redraw treatment only, as a standalone full image): the grey toy spaceship model on the cabinet redrawn in bold black woodcut outlines with flat tangerine-orange and deep-teal-blue blocks on cream-white — the ship with a droopy-eyed, rosy-cheeked face and weary toy figures aboard, no labels or signage."
     }
   ],
   "input": "input.jpg"

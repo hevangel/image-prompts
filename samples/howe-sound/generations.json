@@ -3592,6 +3592,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in thin trembling black ink and transparent watercolor — droopy-eyed anthropomorphized mountains, pine trees, fjord water and cloud with rosy cheeks, soft gradients and pigment pooling."
+    },
+    {
+      "prompt_slug": "quiet-absurd-print",
+      "output": "quiet-absurd-print.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-05T08:19:35-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame quiet absurd print transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the woodcut-print redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in bold black woodcut outlines with flat tangerine-orange and deep-teal-blue blocks on cream-white — droopy-eyed anthropomorphized mountains, clouds and evergreen trees with rosy cheeks."
     }
   ],
   "input": "input.jpg"

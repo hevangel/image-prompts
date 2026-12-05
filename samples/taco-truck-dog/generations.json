@@ -809,6 +809,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): black dog in a red harness waiting by the taco truck redrawn in thin trembling black ink and transparent watercolor — droopy half-lidded eyes and a pink blush mark on the dog, the painted dinosaur on the truck livery tired too; the truck's painted livery is in-scene object art preserved from the photo, not an added title."
+    },
+    {
+      "prompt_slug": "quiet-absurd-print",
+      "output": "quiet-absurd-print.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-05T08:19:24-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame quiet absurd print transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the woodcut-print redraw treatment only, as a standalone full image): the black dog in its red harness redrawn in bold black woodcut outlines with flat tangerine-orange and deep-teal-blue blocks on cream-white — droopy-eyed, rosy-cheeked dog holding its leash, the red food truck behind in flat orange and teal, no legible text."
     }
   ],
   "input": "input.jpg"

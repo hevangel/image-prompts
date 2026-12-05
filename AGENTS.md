@@ -3915,6 +3915,85 @@ by set ID / reel ID before counting a post as new.
   archived Dec 3 watercolor reel and set, then the Dec 2
   street-caricature video.
 
+### quiet-absurd-print — Emerson post (fetched 2026-12-05 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Quiet Absurd Print · 靜謐荒誕版畫 (English style
+  name: "Absurd Little World | Quiet Psychedelic Woodcut V1.1 —
+  Strict Text-Free Edition") — photo set posted **Dec 4, 2026,
+  11:45 PM**, the first post newer than the Dec 4
+  japanese-absurd-watercolor entry. Caught by the daily-update
+  routine.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02fFHQvdJpBxmEDEzstZKMGGLbx8UZBvPkfNk5g3q7t3bcckqrMf9VH9VR6bTNyEPxl&id=61580979040009
+  — set ID `pcb.122166741993032634`; observed at fetch time
+  (~9:04 AM Dec 5): 44 reactions, 1 top-level comment, 9 shares.
+  Post labeled "AI content"; example photos credited to Pexels.
+  The caption introduces the style; the full GPT prompt is in
+  the caption, and the same prompt is repeated in the author's
+  first comment (Dec 4, 11:49 PM; its title line omits "— Strict
+  Text-Free Edition"). `reference/quiet-absurd-print/prompt.md`
+  keeps a structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** https://www.facebook.com/reel/1402157108469974
+  (0:24, loops; posted Dec 4, 2026; 29 reactions, 1 comment,
+  2 shares) — same intro and prompt in its caption and in its
+  author comment (Dec 4, 11:57 PM, same variant as the set
+  post's first comment); frame-checked by scrubbing across the
+  loop: all 12 set photos appear, shuffled (approx. order 1, 2,
+  5, 7, 4, 9, 3, 6, 10, 12, 8, 11, ~2s each) — **no
+  set-external example**. Set + reel are one style, filed once.
+- **Images:** exactly **12** (viewer cycle: stepping Next from
+  photo 12 returned to photo 1; the feed preview suggested 10),
+  all at 1122×1402, saved as
+  `reference/quiet-absurd-print/post-01.jpg` …
+  `post-12.jpg`. Every poster is a comparison layout: original
+  photo on top, woodcut-print redraw below, thin white divider,
+  ending in a thin orange band with white star/sparkle
+  decoration. No legible printed title was visible on any poster
+  (the extreme bottom edge is cut off in the viewer, so that is
+  a limit of this check, not a certainty). Subjects: 1 two young
+  women at a waterfront, city skyline, 2 beach wedding ceremony,
+  3 fisherman mending a large orange net, 4 blonde woman riding
+  a red bicycle, 5 tattooed runner (bib 1024) and a woman walking
+  a grey bulldog, 6 cleanroom/semiconductor-fab worker pushing a
+  cart, 7 woman presenting at a whiteboard reading "كاش = ثقة"
+  (Arabic, "Cash = Trust") — the illustration redraws the
+  whiteboard's Arabic text legibly, despite the prompt's strict
+  text-free rule, so the generator does not always obey it,
+  8 waiter pouring red wine, 9 bartender pouring from a shaker,
+  10 baker sprinkling flour over dough, 11 woman eating a
+  noodle/rice bowl topped with avocado, 12 woman in a white
+  beanie and pink jacket in profile against mountains. Set order
+  (photo-page fbids): 122166738423032634, 122166738477032634,
+  122166738447032634, 122166738951032634, 122166738999032634,
+  122166739353032634, 122166739053032634, 122166739257032634,
+  122166739293032634, 122166738579032634, 122166738537032634,
+  122166738525032634. (Each downloaded CDN filename embeds a
+  photo ID a few digits off its photo-page fbid, e.g. photo 1's
+  file uses 122166738429032634 vs page fbid 122166738423032634.)
+- **Fetch note:** the browser downloaded the 12 set images via
+  each photo's download action into its default store and they
+  were copied into place, verified at 1122×1402 with distinct
+  contents matching the reported set order. The catalog now stands
+  at **93 prompts, 911 reference images**, with 5 new sample
+  outputs for this entry (451 total sample outputs across the six
+  sample inputs). The millennium-falcon sample was generated with
+  a generically worded request (no franchise or ship names); its
+  first take passed the visual gate clean — no labels or signage.
+- **Filed as its OWN entry**, not folded into
+  `ugly-cute-watercolor` (Dec 3, Gonzo ink-line) or
+  `japanese-absurd-watercolor` (Dec 4, heta-uma watercolor): all
+  three share the "Absurd Little World" family label, the
+  photo-on-top / redraw-below diptych layout, the deadpan register
+  and the strictly text-free rule — but this style's medium is a
+  contemporary woodcut print: bold thick black outlines, flat
+  opaque blocks in a fixed tangerine-orange / deep-teal-blue
+  palette on cream-white paper, about 50% negative space, quieter
+  and more composed. Different style name, different English
+  prompt name ("Quiet Psychedelic Woodcut V1.1" vs. "Gonzo Photo
+  Remake V1.2" vs. "Heta-uma Watercolor Remake"), different set,
+  different images.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

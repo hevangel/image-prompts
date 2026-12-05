@@ -2611,6 +2611,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): book-fair table redrawn in thin trembling black ink and transparent watercolor — droopy-eyed books with rosy cheeks on the round pink table under the red cloud sign; no cover text in the output."
+    },
+    {
+      "prompt_slug": "quiet-absurd-print",
+      "output": "quiet-absurd-print.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-05T08:19:30-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame quiet absurd print transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the woodcut-print redraw treatment only, as a standalone full image): the book-fair table redrawn in bold black woodcut outlines with flat tangerine-orange and deep-teal-blue blocks on cream-white — weary books with droopy eyes and rosy cheeks stacked on the orange tablecloth, the red sign redrawn as a blank-faced orange placard, no legible text."
     }
   ],
   "input": "input.jpg"

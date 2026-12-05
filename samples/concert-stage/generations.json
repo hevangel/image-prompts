@@ -791,6 +791,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame Japanese absurd watercolor transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the transparent-watercolor redraw treatment only, as a standalone full image): three singers with microphones on a lit stage redrawn in thin trembling black ink and transparent watercolor — droopy half-lidded eyes, rosy cheeks, the middle singer's microphone comically enlarged, a sketched crowd behind."
+    },
+    {
+      "prompt_slug": "quiet-absurd-print",
+      "output": "quiet-absurd-print.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-05T08:19:27-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame quiet absurd print transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the woodcut-print redraw treatment only, as a standalone full image): three singers on a concert stage redrawn in bold black woodcut outlines with flat tangerine-orange and deep-teal-blue blocks on cream-white — droopy-eyed, rosy-cheeked performers with microphones before a crowd of phone-waving silhouettes, no legible text."
     }
   ],
   "input": "input.jpg"
