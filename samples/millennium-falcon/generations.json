@@ -1943,6 +1943,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame quiet absurd print transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the woodcut-print redraw treatment only, as a standalone full image): the grey toy spaceship model on the cabinet redrawn in bold black woodcut outlines with flat tangerine-orange and deep-teal-blue blocks on cream-white — the ship with a droopy-eyed, rosy-cheeked face and weary toy figures aboard, no labels or signage."
+    },
+    {
+      "prompt_slug": "blind-contour-drawing",
+      "output": "blind-contour-drawing.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-06T07:59:36-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame blind-contour transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the blind-contour redraw treatment only, as a standalone full image): toy spaceship model redrawn in a single wandering black ink line with orange watercolor splashes and a droopy-eyed face worked into the hull. Generated with a generically worded request (no franchise or ship names); first take passed the visual gate clean — no labels or signage."
     }
   ],
   "input": "input.jpg"

@@ -818,6 +818,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame quiet absurd print transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the woodcut-print redraw treatment only, as a standalone full image): the black dog in its red harness redrawn in bold black woodcut outlines with flat tangerine-orange and deep-teal-blue blocks on cream-white — droopy-eyed, rosy-cheeked dog holding its leash, the red food truck behind in flat orange and teal, no legible text."
+    },
+    {
+      "prompt_slug": "blind-contour-drawing",
+      "output": "blind-contour-drawing.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-06T07:59:01-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame blind-contour transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the blind-contour redraw treatment only, as a standalone full image): black dog in a red harness before a red food truck redrawn in a single wandering black ink line with red and yellow watercolor patches."
     }
   ],
   "input": "input.jpg"

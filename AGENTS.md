@@ -3994,6 +3994,82 @@ by set ID / reel ID before counting a post as new.
   Remake V1.2" vs. "Heta-uma Watercolor Remake"), different set,
   different images.
 
+### blind-contour-drawing — Emerson post (fetched 2026-12-06 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Blind Contour Drawing · 荒謬世界：一筆到底的盲畫
+  (English style name: "Absurd Little World | Blind Contour Photo
+  Remake (Ugly-Cute × Adaptive Color Edition)") — photo set posted
+  **Dec 6, 2026** (before the author's prompt comment, timestamped
+  2:09 AM), the first post newer than the Dec 4
+  quiet-absurd-print entry. Caught by the daily-update routine.
+  No Dec 5 post exists in the feed — it goes straight from this
+  Dec 6 set/reel pair to the archived Dec 4 quiet-absurd-print
+  reel.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0VabowpgF3xmHxNFN9EgEszkQzoLn5qi9tZePjseG5t6LDiCYBDjFTtM43TcbR7UDl&id=61580979040009
+  — set ID `pcb.122166861597032634`; observed at fetch time
+  (~8:45–8:55 AM Dec 6): 37 likes, 1 comment, 5 shares. Post
+  labeled "AI content"; example photos credited to Pexels. The
+  caption introduces the style; the full GPT prompt is in the
+  author's first comment (Dec 6, 2:09 AM).
+  `reference/blind-contour-drawing/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+- **Companion reel:** https://www.facebook.com/reel/2214627746599903
+  (0:18; posted Dec 6, 2026; 23 likes, 1 comment; audio
+  "LouLink · Beautyful Day") — same title and prompt in its author
+  comment (Dec 6, 2:18 AM); frame-checked by sampling at ~0s, ~7s
+  and ~14s: the sampled frames show set photos 1, 3 and 9 in set
+  order — **no set-external example**. Set + reel are one style,
+  filed once.
+- **Images:** exactly **9** (viewer cycle: stepping Next from
+  photo 9 returned to photo 1), all at 1122×1402, saved as
+  `reference/blind-contour-drawing/post-01.jpg` …
+  `post-09.jpg`. Every poster is a comparison layout: original
+  photo on top, blind-contour watercolor redraw below, thin white
+  divider. No printed title or caption inside any poster (the
+  witty one-liner comes as a separate chat reply, per the prompt).
+  Subjects: 1 woman brushing a white dog, 2 woman doing yoga on a
+  bed, 3 woman applying lipstick (phone selfie), 4 man with an
+  umbrella on a park bench, 5 wet cat being bathed, 6 physio
+  stretching a woman's arm, 7 woman applying makeup with a brush
+  seen in a mirror (a distinct second makeup example, not a
+  duplicate of #3), 8 barber washing a bearded man's hair at a
+  salon sink, 9 café clerk resting on the counter with a drink.
+  Set order (photo-page fbids): 122166858285032634,
+  122166858171032634, 122166858213032634, 122166858321032634,
+  122166858807032634, 122166858189032634, 122166858783032634,
+  122166858825032634, 122166858729032634. (Each downloaded CDN
+  filename embeds a photo ID a few digits off its photo-page fbid,
+  e.g. photo 1's file uses 122166858303032634 vs page fbid
+  122166858285032634.)
+- **Fetch note:** the browser downloaded the 9 set images via each
+  photo's Actions → Download menu into its default store and they
+  were copied into place, verified at 1122×1402 with distinct
+  contents matching the reported set order (spot-checked: the dog
+  brushing #1 and the café clerk #9 both render as comparison
+  posters, photo above, blind-contour redraw below). The catalog
+  now stands at **94 prompts, 920 reference images**, with 5 new
+  sample outputs for this entry (456 total sample outputs across
+  the six sample inputs). The millennium-falcon sample was
+  generated with a generically worded request (no franchise or ship
+  names); its first take passed the visual gate clean — no labels
+  or signage.
+- **Filed as its OWN entry**, not folded into
+  `ugly-cute-watercolor` (Dec 3, Gonzo ink-line),
+  `japanese-absurd-watercolor` (Dec 4, heta-uma watercolor) or
+  `quiet-absurd-print` (Dec 4, contemporary woodcut): all four
+  share the "Absurd Little World" family label, the photo-on-top /
+  redraw-below diptych layout, the deadpan register and the
+  strictly text-free rule — but this style's medium is a
+  blind-contour drawing: a single thin continuous wandering ink
+  line with overlaps and loops, loose transparent watercolor
+  patches in 1–2 photo-derived colors, about 70% white negative
+  space, and no shading or hatching of any kind. Different style
+  name, different English prompt name ("Blind Contour Photo
+  Remake" vs. "Gonzo Photo Remake V1.2" vs. "Heta-uma Watercolor
+  Remake" vs. "Quiet Psychedelic Woodcut V1.1"), different set,
+  different images.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
