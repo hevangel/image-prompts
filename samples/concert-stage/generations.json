@@ -809,6 +809,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame blind-contour transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the blind-contour redraw treatment only, as a standalone full image): performers on stage before a phone-waving crowd redrawn in a single wandering black ink line with red watercolor patches and rosy cheeks."
+    },
+    {
+      "prompt_slug": "xerox-zine",
+      "output": "xerox-zine.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-07T08:04:16-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame xerox-zine transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the photocopy-zine remake treatment only, as a standalone full image): concert stage remade as a DIY photocopy zine in black toner halftone with a flat red spot-color layer, three weary singers with microphones before a halftone crowd."
     }
   ],
   "input": "input.jpg"

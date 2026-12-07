@@ -827,6 +827,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame blind-contour transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the blind-contour redraw treatment only, as a standalone full image): black dog in a red harness before a red food truck redrawn in a single wandering black ink line with red and yellow watercolor patches."
+    },
+    {
+      "prompt_slug": "xerox-zine",
+      "output": "xerox-zine.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-07T08:04:16-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame xerox-zine transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the photocopy-zine remake treatment only, as a standalone full image): taco truck and dog remade as a DIY photocopy zine in black toner halftone with a flat red spot-color layer, the dog with droopy eyes and a halftone blush."
     }
   ],
   "input": "input.jpg"

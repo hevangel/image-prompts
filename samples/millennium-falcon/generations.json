@@ -1952,6 +1952,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame blind-contour transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the blind-contour redraw treatment only, as a standalone full image): toy spaceship model redrawn in a single wandering black ink line with orange watercolor splashes and a droopy-eyed face worked into the hull. Generated with a generically worded request (no franchise or ship names); first take passed the visual gate clean — no labels or signage."
+    },
+    {
+      "prompt_slug": "xerox-zine",
+      "output": "xerox-zine.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-07T08:04:16-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame xerox-zine transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the photocopy-zine remake treatment only, as a standalone full image): scale-model starship remade as a DIY photocopy zine in black toner halftone with a flat orange spot-color layer, small weary figures standing on the model. Generated with a generically worded request (no franchise or ship names)."
     }
   ],
   "input": "input.jpg"

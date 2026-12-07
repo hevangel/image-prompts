@@ -4070,6 +4070,104 @@ by set ID / reel ID before counting a post as new.
   Remake" vs. "Quiet Psychedelic Woodcut V1.1"), different set,
   different images.
 
+### xerox-zine — Emerson post (fetched 2026-12-07 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Xerox Zine · 荒謬世界：影印誌照片重製
+  (English style name: "Absurd Little World | Xerox Zine Photo
+  Remake (Ugly-Cute × Adaptive Color Edition)") — photo set posted
+  **Dec 7, 2026, 3:09 AM**, the first post newer than the Dec 6
+  blind-contour-drawing entry. Caught by the daily-update routine.
+  No other Dec 7 post exists above it; below it sit the Dec 6
+  blind-contour set/reel pair, then the Dec 4 quiet-absurd-print
+  reel.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02Gzy5Pp2u2E9iEGyo8ZzurqWWeFg5T5Ut8TsWqQxYuHb19vw5C2mVwvxQ7mh966bhl&id=61580979040009
+  — set ID `pcb.122167006521032634`; observed at fetch time
+  (~8:52 AM Dec 7): 40 reactions (39 likes), 1 comment, 9 shares.
+  Post labeled "AI content"; example photos credited to Pexels.
+  The full GPT prompt is in the post caption itself, under
+  "GPT指令：", and again in the author's first comment
+  (Dec 7, 3:09 AM) in a slightly shorter variant (it omits the
+  parenthetical edition suffix and folds the text rule into the
+  prohibitions list). `reference/xerox-zine/prompt.md` keeps a
+  structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** https://www.facebook.com/reel/2671224336723379
+  (0:18; posted Dec 7, 2026, 3:23 AM; 34 reactions, 5 comments,
+  4 shares; audio "Perfect Loop" by Alison Gatica) — same caption
+  and prompt; frame-checked by sampling at ~0s, 3s, 5s, 8s, 10s,
+  13s, 14s, 15s, 16s and 17s: every sampled frame is one of the
+  9 set diptychs, and all 9 set photos appear — **no set-external
+  example**. Set + reel are one style, filed once. (A
+  commenter-submitted example in the reel's comments, Dec 7
+  6:36 AM — two people in red jackets as a diptych — is a
+  follower's own work, not part of the set and not a reel frame.)
+- **Images:** exactly **9** (viewer cycle: stepping Next from
+  photo 9 returned to photo 1; the feed grid's "+5" tile counts
+  the 5th tile itself among the remaining, so the grid suggested
+  10), all at 1122×1402, saved as
+  `reference/xerox-zine/post-01.jpg` … `post-09.jpg`. Every
+  poster is a comparison layout: original photo on top,
+  photocopy-zine remake below, thin white divider. No printed
+  title or caption inside any poster (the witty one-liner comes
+  as a separate chat reply, per the prompt). Subjects: 1 woman
+  in a yellow shirt straightening a seated woman's hair (green
+  wall, vase of yellow flowers; photocopy keeps the yellow shirt,
+  adds pink halftone blush cheeks), 2 woman in a brown/orange
+  fuzzy sweater with tortoiseshell sunglasses, hand to her face
+  (orange/red halftone), 3 concert/festival crowd at night, arms
+  raised (black halftone, pink accents on clothing), 4 Taipei
+  street vendor truck (onions/garlic) with yellow banners reading
+  "台灣毛巾 / 北港蒜頭", vendor reclining in a chair looking at
+  his phone (black halftone, yellow banners kept), 5 three
+  motorcyclists on a desert road at sunset, headlights on
+  (black/orange halftone, orange helmet/bike kept), 6 woman in
+  profile blowing a huge pink bubble-gum bubble, pink sunglasses
+  (black halftone, pink bubble/glasses kept), 7 woman with glasses
+  leaning over an overstuffed blue suitcase, clothes spilling out
+  (black halftone, pink clothing kept), 8 woman reaching toward a
+  photocopier, handing/taking paper (black halftone, teal shirt
+  and pink blush kept), 9 stressed woman at a laptop at a small
+  round table, hand to forehead, takeaway cup and phone (black
+  halftone, teal top/watch/phone and pink blush kept). Set order
+  (photo-page fbids): 122167004919032634, 122167004937032634,
+  122167004823032634, 122167004427032634, 122167004397032634,
+  122167004337032634, 122167004379032634, 122167004289032634,
+  122167004325032634. (Each downloaded CDN filename embeds a photo
+  ID a few digits off its photo-page fbid, e.g. photo 1's file uses
+  122167004943032634 vs page fbid 122167004919032634.)
+- **Fetch note:** the browser downloaded the 9 set images via each
+  photo's full-size viewer URL into its default store and they
+  were copied into place, verified at 1122×1402 with distinct
+  contents matching the reported set order (spot-checked: the hair
+  straightening #1, the vendor truck #4 and the laptop woman #9
+  all render as comparison posters, photo above, photocopy-zine
+  remake below). The catalog now stands at **95 prompts, 929
+  reference images**, with 5 new sample outputs for this entry
+  (461 total sample outputs across the six sample inputs). All
+  five samples passed the visual gate on the first take —
+  full-frame, no split panels, no embedded original photo, no
+  text. The millennium-falcon sample was generated with a
+  generically worded request (no franchise or ship names).
+- **Filed as its OWN entry**, not folded into
+  `photocopier-print` (Sep 22) or `blind-contour-drawing`
+  (Dec 6). `photocopier-print` is a photocopier print treatment
+  too, but a standalone poster treatment in a different register
+  (no "Absurd Little World" family label, no deadpan face
+  exaggeration, no adaptive spot color); `blind-contour-drawing`
+  shares the "Absurd Little World" family label, the photo-on-top
+  / redraw-below diptych layout, the deadpan register and the
+  strictly text-free rule, but its medium is a blind-contour
+  drawing (a single thin continuous wandering ink line, loose
+  transparent watercolor patches, ~70% white space, no shading
+  or hatching), while this one is a photocopy zine (high-contrast
+  black toner, grainy halftone dots, photocopy noise, scan
+  streaks, cut-and-paste edges, bold uneven black-ink
+  exaggeration, ~50% off-white space, one flat misaligned spot
+  color). Different style name, different English prompt name
+  ("Xerox Zine Photo Remake" vs. "Blind Contour Photo Remake"),
+  different set, different images.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

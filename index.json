@@ -2,6 +2,27 @@
   "prompts": [
     {
       "author": "Emerson post",
+      "name": "Xerox Zine — 荒謬世界：影印誌照片重製",
+      "name_original": "荒謬世界：影印誌照片重製",
+      "prompt_file": "reference/xerox-zine/prompt.md",
+      "reference_image": "reference/xerox-zine/post-01.jpg",
+      "reference_images": [
+        "reference/xerox-zine/post-01.jpg",
+        "reference/xerox-zine/post-02.jpg",
+        "reference/xerox-zine/post-03.jpg",
+        "reference/xerox-zine/post-04.jpg",
+        "reference/xerox-zine/post-05.jpg",
+        "reference/xerox-zine/post-06.jpg",
+        "reference/xerox-zine/post-07.jpg",
+        "reference/xerox-zine/post-08.jpg",
+        "reference/xerox-zine/post-09.jpg"
+      ],
+      "slug": "xerox-zine",
+      "source_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Gzy5Pp2u2E9iEGyo8ZzurqWWeFg5T5Ut8TsWqQxYuHb19vw5C2mVwvxQ7mh966bhl&id=61580979040009",
+      "summary": "Xerox zine: a photo-transformation prompt that turns an uploaded photo into a vertical 4:5 'Original Photo vs. Photocopy Zine' diptych — the photo preserved on top, below the same scene remade as a DIY punk photocopy zine in high-contrast black toner with grainy halftone dots, photocopy noise, scan streaks and cut-and-paste edges, bold uneven black-ink exaggeration with droopy eyes, halftone rosy cheeks and deadpan expressions, mostly black + off-white with one flat misaligned spot color taken from the photo, about 50% off-white negative space, strictly text-free. The source post shows 9 examples; all 9 are archived here."
+    },
+    {
+      "author": "Emerson post",
       "name": "Blind Contour Drawing — 荒謬世界：一筆到底的盲畫",
       "name_original": "荒謬世界：一筆到底的盲畫",
       "prompt_file": "reference/blind-contour-drawing/prompt.md",
@@ -2140,7 +2161,8 @@
         "white-space-illustration": "samples/howe-sound/white-space-illustration.webp",
         "woodcut-print": "samples/howe-sound/woodcut-print.webp",
         "wool-felt": "samples/howe-sound/wool-felt.webp",
-        "woven-tapestry": "samples/howe-sound/woven-tapestry.webp"
+        "woven-tapestry": "samples/howe-sound/woven-tapestry.webp",
+        "xerox-zine": "samples/howe-sound/xerox-zine.webp"
       },
       "slug": "howe-sound",
       "title": "Howe Sound, British Columbia"
@@ -2238,7 +2260,8 @@
         "white-space-illustration": "samples/book-fair/white-space-illustration.webp",
         "woodcut-print": "samples/book-fair/woodcut-print.webp",
         "wool-felt": "samples/book-fair/wool-felt.webp",
-        "woven-tapestry": "samples/book-fair/woven-tapestry.webp"
+        "woven-tapestry": "samples/book-fair/woven-tapestry.webp",
+        "xerox-zine": "samples/book-fair/xerox-zine.webp"
       },
       "slug": "book-fair",
       "title": "Book Fair — Young Adult Table"
@@ -2336,7 +2359,8 @@
         "white-space-illustration": "samples/millennium-falcon/white-space-illustration.webp",
         "woodcut-print": "samples/millennium-falcon/woodcut-print.webp",
         "wool-felt": "samples/millennium-falcon/wool-felt.webp",
-        "woven-tapestry": "samples/millennium-falcon/woven-tapestry.webp"
+        "woven-tapestry": "samples/millennium-falcon/woven-tapestry.webp",
+        "xerox-zine": "samples/millennium-falcon/xerox-zine.webp"
       },
       "slug": "millennium-falcon",
       "title": "LEGO Millennium Falcon"
@@ -2434,7 +2458,8 @@
         "white-space-illustration": "samples/concert-stage/white-space-illustration.webp",
         "woodcut-print": "samples/concert-stage/woodcut-print.webp",
         "wool-felt": "samples/concert-stage/wool-felt.webp",
-        "woven-tapestry": "samples/concert-stage/woven-tapestry.webp"
+        "woven-tapestry": "samples/concert-stage/woven-tapestry.webp",
+        "xerox-zine": "samples/concert-stage/xerox-zine.webp"
       },
       "slug": "concert-stage",
       "title": "Concert Stage"
@@ -2532,7 +2557,8 @@
         "white-space-illustration": "samples/taco-truck-dog/white-space-illustration.webp",
         "woodcut-print": "samples/taco-truck-dog/woodcut-print.webp",
         "wool-felt": "samples/taco-truck-dog/wool-felt.webp",
-        "woven-tapestry": "samples/taco-truck-dog/woven-tapestry.webp"
+        "woven-tapestry": "samples/taco-truck-dog/woven-tapestry.webp",
+        "xerox-zine": "samples/taco-truck-dog/xerox-zine.webp"
       },
       "slug": "taco-truck-dog",
       "title": "Dog at the Taco Truck"

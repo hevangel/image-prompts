@@ -3610,6 +3610,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame blind-contour transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the blind-contour redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in a single wandering black ink line with pale-blue watercolor washes and droopy-eyed faces worked into the trees."
+    },
+    {
+      "prompt_slug": "xerox-zine",
+      "output": "xerox-zine.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-07T08:04:16-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame xerox-zine transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the photocopy-zine remake treatment only, as a standalone full image): Howe Sound fjord remade as a DIY photocopy zine in black toner halftone with a flat blue spot-color layer, tired faces worked into the clouds, mountains and trees."
     }
   ],
   "input": "input.jpg"
