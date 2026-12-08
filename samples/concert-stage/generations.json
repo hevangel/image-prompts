@@ -818,6 +818,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame xerox-zine transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the photocopy-zine remake treatment only, as a standalone full image): concert stage remade as a DIY photocopy zine in black toner halftone with a flat red spot-color layer, three weary singers with microphones before a halftone crowd."
+    },
+    {
+      "prompt_slug": "ceramic-little-world",
+      "output": "ceramic-little-world.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-08T09:00:34-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ceramic-little-world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ceramic remake treatment only, as a standalone full image): three singers remade as sleepy deadpan ceramic figurines with microphones on a ceramic base."
     }
   ],
   "input": "input.jpg"

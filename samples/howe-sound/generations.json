@@ -3619,6 +3619,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame xerox-zine transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the photocopy-zine remake treatment only, as a standalone full image): Howe Sound fjord remade as a DIY photocopy zine in black toner halftone with a flat blue spot-color layer, tired faces worked into the clouds, mountains and trees."
+    },
+    {
+      "prompt_slug": "ceramic-little-world",
+      "output": "ceramic-little-world.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-08T09:00:34-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ceramic-little-world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ceramic remake treatment only, as a standalone full image): Howe Sound fjord condensed into three small glazed ceramic pieces — trees, mountain, water disc."
     }
   ],
   "input": "input.jpg"

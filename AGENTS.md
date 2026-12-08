@@ -3750,6 +3750,17 @@ by set ID / reel ID before counting a post as new.
   itself), confirming it is the same already-archived style, not a
   distinct prompt, and there is no Dec 1 companion set. No new
   entry (already logged under ugly-cute-painter above).
+- **Dec 8 repost (noted 2026-12-08, no new entry):** the Dec 8
+  marker-pen reel https://www.facebook.com/reel/4492407724421782
+  (0:20; posted Dec 8, 2026, 2:18 AM; music "Room. · First
+  Snow") is a teaser for this style; its caption points to the
+  original post. The linked original
+  (https://www.facebook.com/permalink.php?story_fbid=pfbid02cRMse8NQE4gFaNhxA127qHGhpFokWVuvnML9ejN1yHgeqLQoHM2LAGfcThPKDJx7l&id=61580979040009,
+  Dec 2, 2026, 2:13 AM, 378 reactions, 19 comments, 94 shares)
+  carries the same set ID `pcb.122166176487032634` and the same
+  11 posters — a duplicate posting of this set under a different
+  permalink ID, not a different set. Facebook serves the same
+  post/set under different permalink IDs; de-duplicate by set ID.
 
 ### ugly-cute-watercolor — Emerson post (fetched 2026-12-03 via signed-in browser)
 
@@ -4167,6 +4178,61 @@ by set ID / reel ID before counting a post as new.
   color). Different style name, different English prompt name
   ("Xerox Zine Photo Remake" vs. "Blind Contour Photo Remake"),
   different set, different images.
+
+### ceramic-little-world — Emerson post (fetched 2026-12-08 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Ceramic Little World · 沒睡飽陶瓷公仔 (English style
+  name: "Ceramic Little World — Scandinavian Glazed Figurine
+  Deadpan Edition") — photo set posted **Dec 8, 2026, 3:36 AM**,
+  the first post newer than the Dec 7 xerox-zine entry. Caught by
+  the daily-update routine. The only other Dec 8 post is the
+  marker-pen reel below; below the set sit the Dec 7 xerox-zine
+  reel, then the Dec 6 blind-contour-drawing video.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02ZT2Z1Z396jHtdVrdrtXJcjBjj5xzVqobGw9cAucER3rcHbf2HzNnLCuPEz2nmPMTl&id=61580979040009
+  — set ID `pcb.122167170681032634`; observed at fetch time
+  (~8:51 AM Dec 8): 48 reactions (45 likes), 3 comments, 8 shares.
+  Post labeled "AI content"; example photos credited to Pexels.
+  The full GPT prompt is in the post caption itself, under the
+  style title, and again in the author's first comment (Dec 8,
+  3:36 AM) in a slightly shorter variant.
+  `reference/ceramic-little-world/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+- **Companion reel:** none — no companion reel/video for this
+  style exists on Dec 8.
+- **Images:** exactly **11** (viewer cycle: stepping Next from
+  photo 11 returned to photo 1; the feed grid's "+7" tile counts
+  the 4 lead photos + 7 more), all at 1086×1448, saved as
+  `reference/ceramic-little-world/post-01.jpg` …
+  `post-11.jpg`. Every poster is a comparison layout: original
+  photo on top, ceramic-figurine remake below, no border or
+  divider. Two posters (post-04, post-06) carry a short
+  handwritten Traditional Chinese micro-poem in the ceramic
+  panel. Subjects: 1 woman at a graffiti wall, 2 man at a laptop
+  with a Shiba Inu, 3 guinea pig on a toy bridge, 4 young man at
+  a metro station (micro-poem), 5 young woman with cap and
+  headphones on a bridge, 6 man on a log at sunset (micro-poem),
+  7 woman sprawled on a sofa with a vacuum cleaner, 8 two men,
+  one in a bubble helmet, 9 owl on a branch, 10 young woman with
+  glasses at a desk, 11 stone arch bridge as a ceramic landscape.
+  Set order (photo-page fbids): 122167168935032634,
+  122167169709032634, 122167168845032634, 122167169343032634,
+  122167168815032634, 122167169535032634, 122167169307032634,
+  122167169169032634, 122167168869032634, 122167169487032634,
+  122167169505032634.
+- **Same-day reel-only post (skipped, no new entry):** the Dec 8
+  marker-pen reel https://www.facebook.com/reel/4492407724421782
+  (0:20; posted Dec 8, 2026, 2:18 AM; 20 reactions, 1 comment,
+  2 shares; music "Room. · First Snow") — 【麥克筆似顏繪】, a
+  teaser for the already-archived Dec 2 `street-caricature`
+  style; its caption points to the original post and the prompt
+  is not in this reel. Its linked original
+  (https://www.facebook.com/permalink.php?story_fbid=pfbid02cRMse8NQE4gFaNhxA127qHGhpFokWVuvnML9ejN1yHgeqLQoHM2LAGfcThPKDJx7l&id=61580979040009,
+  Dec 2, 2026, 2:13 AM) carries the same set ID
+  `pcb.122166176487032634` as the archived street-caricature
+  set — a duplicate posting under a different permalink ID, not
+  a different set. No new entry; the duplicate is noted under
+  `street-caricature` below.
 
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
