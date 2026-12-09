@@ -845,6 +845,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ceramic-little-world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ceramic remake treatment only, as a standalone full image): the dog remade as a glossy black ceramic figurine with a red harness beside the red ceramic taco truck."
+    },
+    {
+      "prompt_slug": "sumi-weary-life",
+      "output": "sumi-weary-life.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-09T08:15:05-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame sumi-weary-life transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the sumi-ink redraw treatment only, as a standalone full image): black dog tethered by a post, tongue out, with the red taco truck behind, redrawn in sumi ink with pale washes — droopy-eyed and world-weary."
     }
   ],
   "input": "input.jpg"

@@ -2647,6 +2647,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ceramic-little-world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ceramic remake treatment only, as a standalone full image): book fair remade as glazed ceramic books stacked on a pink platter."
+    },
+    {
+      "prompt_slug": "sumi-weary-life",
+      "output": "sumi-weary-life.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-09T08:14:33-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame sumi-weary-life transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the sumi-ink redraw treatment only, as a standalone full image): book-fair table redrawn in sumi ink with pale pink washes — a round table of books, each with a droopy-eyed weary face, under a weary cloud sign."
     }
   ],
   "input": "input.jpg"

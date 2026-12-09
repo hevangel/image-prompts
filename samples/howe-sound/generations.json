@@ -3628,6 +3628,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ceramic-little-world transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the ceramic remake treatment only, as a standalone full image): Howe Sound fjord condensed into three small glazed ceramic pieces — trees, mountain, water disc."
+    },
+    {
+      "prompt_slug": "sumi-weary-life",
+      "output": "sumi-weary-life.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-09T08:14:38-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame sumi-weary-life transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the sumi-ink redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in light sumi-ink brush lines with pale blue washes on warm off-white paper — droopy-eyed, rosy-cheeked mountains and evergreen trees under a wide empty sky."
     }
   ],
   "input": "input.jpg"

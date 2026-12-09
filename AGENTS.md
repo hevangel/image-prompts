@@ -4234,6 +4234,78 @@ by set ID / reel ID before counting a post as new.
   a different set. No new entry; the duplicate is noted under
   `street-caricature` below.
 
+### sumi-weary-life — Emerson post (fetched 2026-12-09 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Sumi-Weary Life · 日式水墨遇上現代厭世人生 ("No
+  ethereal grace, only resentment! I let Japanese ink wash meet
+  modern world-weary life") — photo set posted **Dec 9, 2026,
+  5:02 AM**, the first post newer than the Dec 8
+  ceramic-little-world entry. Caught by the daily-update
+  routine. The feed above it holds only this set and its
+  companion reel — no other Dec 9 post exists.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02EhBkL1mBT3JUm99HCe8BsgswFo18cWJ795xvboJzcGWtLFTrg8kHNr9wjQFXtznSl&id=61580979040009
+  — set ID `pcb.122167434693032634`; observed at fetch time
+  (~9:00 AM Dec 9): 41 likes, 2 comments, 8 shares. Post
+  labeled "AI content"; example photos credited to Pexels.
+  The full GPT prompt is in the post caption itself, under
+  「GPT指令：」, and again in the author's first comment
+  (Dec 9, 5:02 AM) as a condensed single-line version
+  （英文指令（精簡不換行版）) with the same requirements in
+  the same order — only the formatting differs.
+  `reference/sumi-weary-life/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+- **Companion reel:** https://www.facebook.com/reel/1183471561034091
+  (Dec 9, 2026, 5:07 AM; music jehoda · "It's Okay Today";
+  16 likes, 1 comment, 1 share at last check) — same caption
+  without the prompt block; its only comment is the author's,
+  carrying the same condensed prompt as the set post's first
+  comment. Frame-checked across the reel: every frame matches
+  one of the 9 set photos (shuffled order); **no
+  set-external example**.
+- **Images:** exactly **9** (viewer cycle: stepping Next from
+  photo 9 returned to photo 1; the feed grid's "+5" tile
+  counts the 4 lead photos + 5 more), all at 1122×1402,
+  saved as `reference/sumi-weary-life/post-01.jpg` …
+  `post-09.jpg`. Every poster is a vertical 4:5 diptych:
+  original photo on top, sumi-ink redraw below, thin white
+  divider, no text in any image. Subjects: 1 curly-haired
+  woman in a black top under a bridge, 2 two men
+  forehead-to-forehead in a face-off, 3 woman in a yellow
+  "STOP"-print shirt, finger to chin, pouting, 4 meeting-room
+  scene (bald bearded man speaking into a mic), 5 office
+  scene (woman leaning over a seated man at a laptop),
+  6 bull rider on a bucking bull at a rodeo, 7 young blonde
+  woman on stairs facing a man seen from behind, 8 elderly
+  bearded detective with hat and pipe, 9 graffiti artist
+  (woman with pink ponytail on a ladder spray-painting a
+  wall). Set order (photo-page fbids):
+  122167434075032634, 122167433727032634, 122167433985032634,
+  122167433493032634, 122167433781032634, 122167433517032634,
+  122167433475032634, 122167433805032634, 122167434129032634.
+- **Deviation noted:** post-04's ink panel adds a thought
+  bubble showing the speaker napping, despite the prompt's
+  "No thought bubbles" rule — an AI deviation in the
+  example itself, not a different example.
+- **Fetch note:** the browser downloaded the 9 set images in
+  set order at viewer resolution and they were copied into
+  the repo folder, verified at 1122×1402 with distinct
+  contents matching the reported set order (spot-checked:
+  woman under bridge #1, meeting room #4, bull rider #6,
+  graffiti artist #9 render as diptychs).
+  The catalog now stands at **97 prompts, 949 reference
+  images**, with 5 new sample outputs for this entry (471
+  total sample outputs across the six sample inputs).
+- **Filed as its OWN entry**, not folded into
+  `japanese-hand-drawn`, the "weary" family
+  (`weary-newspaper-world`, `weary-clay-world`,
+  `weary-bread-world`), or the `ugly-cute-*` entries: it
+  shares their world-weary deadpan mood and "ugly-cute"
+  register, but the medium is different — Japanese sumi-ink
+  wash with pale transparent washes, rounded forms, and
+  about 65% negative space — and unlike
+  `japanese-retro-manga` it forbids all text in the image.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
