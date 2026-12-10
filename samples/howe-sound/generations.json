@@ -3637,6 +3637,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame sumi-weary-life transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the sumi-ink redraw treatment only, as a standalone full image): Howe Sound fjord redrawn in light sumi-ink brush lines with pale blue washes on warm off-white paper — droopy-eyed, rosy-cheeked mountains and evergreen trees under a wide empty sky."
+    },
+    {
+      "prompt_slug": "rubber-hose-remake",
+      "output": "rubber-hose-remake.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-10T07:51:07-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame rubber-hose-remake transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1920s rubber-hose cartoon treatment only, as a standalone full image, no embedded original photo, no title text): Howe Sound fjord redrawn as a 1920s rubber-hose cartoon: droopy-eyed, rosy-cheeked evergreen trees with rubber-hose arms before muted blue water and mountains on aged paper."
     }
   ],
   "input": "input.jpg"

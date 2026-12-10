@@ -836,6 +836,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame sumi-weary-life transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the sumi-ink redraw treatment only, as a standalone full image): three singers with microphones on a concert stage redrawn in sumi ink with red confetti accents — droopy eyes, rosy cheeks, deadpan expressions."
+    },
+    {
+      "prompt_slug": "rubber-hose-remake",
+      "output": "rubber-hose-remake.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-10T07:51:07-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame rubber-hose-remake transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1920s rubber-hose cartoon treatment only, as a standalone full image, no embedded original photo, no title text): three singers with microphones on a concert stage redrawn as a 1920s rubber-hose cartoon — droopy half-closed eyes, rosy cheeks, weary deadpan expressions, oversized shoes."
     }
   ],
   "input": "input.jpg"

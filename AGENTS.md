@@ -4306,6 +4306,60 @@ by set ID / reel ID before counting a post as new.
   about 65% negative space — and unlike
   `japanese-retro-manga` it forbids all text in the image.
 
+### rubber-hose-remake — Emerson post (fetched 2026-12-10 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Rubber Hose Remake · 復古卡通厭世人生 (English prompt
+  title: "Absurd Little World | Rubber Hose Photo Remake
+  (Ugly-Cute × Adaptive Color Edition)") — photo set posted
+  **Dec 10, 2026, 1:54 AM**, the first prompt post newer than the
+  Dec 9 sumi-weary-life entry. Caught by the daily-update routine.
+  The only other newer post is the Dec 10, 3:29 AM Meta Muse
+  invite-code promo (below).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02LeBVUiFRrFJG6n2yNM3UDWBZzWALVYL497ALgYeodPUL2V9srGj7u7F21t1y1kxsl&id=61580979040009
+  — set ID `pcb.122167562529032634`; observed at fetch time
+  (~8:45 AM Dec 10): 38 reactions, 2 comments, 9 shares. Example
+  photos credited to Pexels. The full GPT prompt is in the post
+  caption itself, under 「GPT指令：」, and again, identical, in the
+  author's first comment (Dec 10, 1:54 AM).
+  `reference/rubber-hose-remake/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+- **Companion reel:** none yet — at fetch time the newest reel on
+  the profile was still the Dec 9 sumi-weary-life reel (verified
+  on the Reels tab), so no frame-check was possible and there is
+  no set-external example. No reel-only prompt post newer than
+  Dec 9 exists.
+- **Images:** exactly **9** (viewer cycle: stepping Next from
+  photo 9 returned to photo 1), all at 1122×1402, saved as
+  `reference/rubber-hose-remake/post-01.jpg` … `post-09.jpg`.
+  Every poster is a vertical diptych: original photo on top,
+  1920s rubber-hose cartoon remake below, thin white divider, no
+  added captions. Subjects: 1 two women dancing in a sunlit
+  studio, 2 woman in yellow top dancing before a graffiti mural,
+  3 piggyback couple on a seaside pier, 4 blonde woman, windblown
+  hair and sunglasses, desert, 5 man in denim jacket on his phone
+  on the subway, 6 woman pulling a pack donkey in a mountain
+  meadow, 7 figure in black leaning into coastal wind, yellow
+  boots, 8 scrolling a phone in bed in the dark, 9 woman holding
+  heart balloons in a field. Set order (photo-page fbids):
+  122167558155032634, 122167558509032634, 122167558107032634,
+  122167557873032634, 122167557891032634, 122167558473032634,
+  122167558341032634, 122167557843032634, 122167558173032634.
+- **Same-day non-prompt post (skipped):** Dec 10, 2026, 3:29 AM
+  「Meta Muse 邀請碼」 promo, single photo reusing this set's
+  post-07 wind-blown cartoon with invite-code branding,
+  https://www.facebook.com/permalink.php?story_fbid=pfbid02MBJjaUMCS3yVh9uM2ZgEdtk3Gj97vriyNp6RWaYC71ruT11QMccnLzAgqvtK7VbYl&id=61580979040009
+  (75 reactions, 37 comments, 5 shares at fetch). Not a prompt
+  post; no entry filed.
+- **Filed as its OWN entry**, not folded into
+  `absurd-little-world`: it reuses that name in its English prompt
+  title, but the Nov 28 entry is an interactive no-photo prompt,
+  while this is a photo-transformation diptych in a different
+  medium (1920s rubber-hose cartoon, adaptive vintage color, aged
+  paper). The catalog now stands at **98 prompts, 958 reference
+  images**, with 5 new sample outputs for this entry (476 total
+  sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

@@ -2656,6 +2656,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame sumi-weary-life transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the sumi-ink redraw treatment only, as a standalone full image): book-fair table redrawn in sumi ink with pale pink washes — a round table of books, each with a droopy-eyed weary face, under a weary cloud sign."
+    },
+    {
+      "prompt_slug": "rubber-hose-remake",
+      "output": "rubber-hose-remake.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-10T07:51:07-08:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame rubber-hose-remake transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1920s rubber-hose cartoon treatment only, as a standalone full image, no embedded original photo, no title text): book-fair table redrawn as a 1920s rubber-hose cartoon in muted vintage colors on aged paper, thick ink outlines and halftone grain."
     }
   ],
   "input": "input.jpg"
