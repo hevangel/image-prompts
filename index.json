@@ -2,6 +2,28 @@
   "prompts": [
     {
       "author": "Emerson post",
+      "name": "Bauhaus × Munch Emotion — 情緒有點失控",
+      "name_original": "情緒有點失控",
+      "prompt_file": "reference/bauhaus-munch-emotion/prompt.md",
+      "reference_image": "reference/bauhaus-munch-emotion/post-01.jpg",
+      "reference_images": [
+        "reference/bauhaus-munch-emotion/post-01.jpg",
+        "reference/bauhaus-munch-emotion/post-02.jpg",
+        "reference/bauhaus-munch-emotion/post-03.jpg",
+        "reference/bauhaus-munch-emotion/post-04.jpg",
+        "reference/bauhaus-munch-emotion/post-05.jpg",
+        "reference/bauhaus-munch-emotion/post-06.jpg",
+        "reference/bauhaus-munch-emotion/post-07.jpg",
+        "reference/bauhaus-munch-emotion/post-08.jpg",
+        "reference/bauhaus-munch-emotion/post-09.jpg",
+        "reference/bauhaus-munch-emotion/post-10.jpg"
+      ],
+      "slug": "bauhaus-munch-emotion",
+      "source_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0jsj5NepiRwhmF4kPB6BkEFLGTDxsbuX1Wuw1L69V6LAqnTadDMkPb2J9qKMwbfyHl&id=61580979040009",
+      "summary": "Bauhaus × Munch emotion: an 'air-reading' photo-transformation prompt (情緒有點失控, 'emotions a bit out of control') that turns an uploaded photo into a vertical before/after poster — the photo preserved on top, below the same scene reinterpreted Bauhaus-style, about half figurative subject and half pure geometry, with Munch-like wavy emotional brushwork, the background reduced to 3–5 large geometric blocks extracted from the photo's structures, and 1–2 signature colors picked from the photo plus neutrals. The source post shows 10 examples; all 10 are archived here."
+    },
+    {
+      "author": "Emerson post",
       "name": "Rubber Hose Remake — 復古卡通厭世人生",
       "name_original": "復古卡通厭世人生",
       "prompt_file": "reference/rubber-hose-remake/prompt.md",
@@ -2139,6 +2161,7 @@
       "outputs": {
         "abstract-gouache": "samples/howe-sound/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/howe-sound/asymmetric-enlargement.webp",
+        "bauhaus-munch-emotion": "samples/howe-sound/bauhaus-munch-emotion.webp",
         "bento-box": "samples/howe-sound/bento-box.webp",
         "black-line-drawing": "samples/howe-sound/black-line-drawing.webp",
         "black-white-drawing": "samples/howe-sound/black-white-drawing.webp",
@@ -2241,6 +2264,7 @@
       "outputs": {
         "abstract-gouache": "samples/book-fair/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/book-fair/asymmetric-enlargement.webp",
+        "bauhaus-munch-emotion": "samples/book-fair/bauhaus-munch-emotion.webp",
         "bento-box": "samples/book-fair/bento-box.webp",
         "black-line-drawing": "samples/book-fair/black-line-drawing.webp",
         "black-white-drawing": "samples/book-fair/black-white-drawing.webp",
@@ -2343,6 +2367,7 @@
       "outputs": {
         "abstract-gouache": "samples/millennium-falcon/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/millennium-falcon/asymmetric-enlargement.webp",
+        "bauhaus-munch-emotion": "samples/millennium-falcon/bauhaus-munch-emotion.webp",
         "bento-box": "samples/millennium-falcon/bento-box.webp",
         "black-line-drawing": "samples/millennium-falcon/black-line-drawing.webp",
         "black-white-drawing": "samples/millennium-falcon/black-white-drawing.webp",
@@ -2445,6 +2470,7 @@
       "outputs": {
         "abstract-gouache": "samples/concert-stage/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/concert-stage/asymmetric-enlargement.webp",
+        "bauhaus-munch-emotion": "samples/concert-stage/bauhaus-munch-emotion.webp",
         "bento-box": "samples/concert-stage/bento-box.webp",
         "black-line-drawing": "samples/concert-stage/black-line-drawing.webp",
         "black-white-drawing": "samples/concert-stage/black-white-drawing.webp",
@@ -2547,6 +2573,7 @@
       "outputs": {
         "abstract-gouache": "samples/taco-truck-dog/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/taco-truck-dog/asymmetric-enlargement.webp",
+        "bauhaus-munch-emotion": "samples/taco-truck-dog/bauhaus-munch-emotion.webp",
         "bento-box": "samples/taco-truck-dog/bento-box.webp",
         "black-line-drawing": "samples/taco-truck-dog/black-line-drawing.webp",
         "black-white-drawing": "samples/taco-truck-dog/black-white-drawing.webp",

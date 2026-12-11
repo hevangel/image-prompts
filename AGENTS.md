@@ -4360,6 +4360,61 @@ by set ID / reel ID before counting a post as new.
   images**, with 5 new sample outputs for this entry (476 total
   sample outputs across the six sample inputs).
 
+### bauhaus-munch-emotion — Emerson post (fetched 2026-12-11 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Bauhaus × Munch Emotion · 情緒有點失控 ("Emotions a
+  Bit Out of Control"; headline 【這組會「讀空氣」的指令，讓照片都動了起來...】,
+  "This set of 'air-reading' prompts brings photos to life…") — no
+  formal English style title is given in the post; the prompt
+  specifies a Bauhaus-inspired reinterpretation with Munch-like
+  wavy emotional brushwork. Photo set posted **Dec 11, 2026,
+  3:27 AM**, the first prompt post newer than the Dec 10
+  rubber-hose-remake entry and its same-day promo. Caught by the
+  daily-update routine; it was the only post newer than that
+  promo.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0jsj5NepiRwhmF4kPB6BkEFLGTDxsbuX1Wuw1L69V6LAqnTadDMkPb2J9qKMwbfyHl&id=61580979040009
+  — set ID `pcb.122167801767032634`; observed at fetch time
+  (~8:45 AM Dec 11): 62 reactions, 7 comments, 10 shares. Example
+  photos credited to Pexels. The full English GPT prompt is at
+  the end of the post caption under 「▍ChatGPT 指令」, and again,
+  identical in substance, in the author's first comment (Dec 11,
+  2026, 3:27 AM). `reference/bauhaus-munch-emotion/prompt.md`
+  keeps a structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** none yet — at fetch time the newest reel on
+  the profile was still the Dec 9 sumi-weary-life reel (verified
+  on the Reels tab), so no frame-check was possible and there is
+  no set-external example. No reel-only prompt post newer than
+  Dec 9 exists.
+- **Images:** exactly **10** (viewer cycle: stepping Next from
+  photo 10 returned to photo 1), all at 1086×1448, saved as
+  `reference/bauhaus-munch-emotion/post-01.jpg` … `post-10.jpg`.
+  Every poster is a vertical split poster: original photo on top,
+  Bauhaus × Munch reinterpretation below. Subjects: 1 rain-soaked
+  crosswalk, two men pulling a handcart, 2 acacia-like tree on a
+  savanna at sunset, 3 man in yellow jacket seated in the open
+  rear of a car on a plain, 4 pedestrian alley with falling
+  autumn leaves, 5 drift race car among traffic cones, 6 woman
+  overlooking a winding mountain road, 7 two women in a
+  plant-filled courtyard / narrow street, 8 elderly couple on a
+  village street, 9 sea / ocean sunset horizon, 10 black-and-white
+  man standing beside a suitcase next to a car with trunk and
+  hood open on a plain. Set order (photo-page fbids):
+  122167798557032634, 122167798497032634, 122167799109032634,
+  122167798809032634, 122167798743032634, 122167800843032634,
+  122167798527032634, 122167798785032634, 122167798977032634,
+  122167799085032634.
+- **Fetch note:** the browser downloaded the 10 set images in
+  set order at viewer resolution and they were copied into the
+  repo folder, verified at 1086×1448 with distinct contents
+  matching the reported set order (spot-checked: rain crosswalk
+  #1, drift car #5, black-and-white car #10 render as split
+  posters).
+  The catalog now stands at **99 prompts, 968 reference
+  images**, with 5 new sample outputs for this entry (481 total
+  sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

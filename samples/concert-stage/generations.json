@@ -845,6 +845,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame rubber-hose-remake transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the 1920s rubber-hose cartoon treatment only, as a standalone full image, no embedded original photo, no title text): three singers with microphones on a concert stage redrawn as a 1920s rubber-hose cartoon — droopy half-closed eyes, rosy cheeks, weary deadpan expressions, oversized shoes."
+    },
+    {
+      "prompt_slug": "bauhaus-munch-emotion",
+      "output": "bauhaus-munch-emotion.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-11T08:53:13-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame bauhaus-munch-emotion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the Bauhaus × Munch treatment only, as a standalone full image, no embedded original photo, no title text): three men on stage in rippling brushwork over orange, red and brown geometric blocks."
     }
   ],
   "input": "input.jpg"
