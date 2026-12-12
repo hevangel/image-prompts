@@ -854,6 +854,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame bauhaus-munch-emotion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the Bauhaus × Munch treatment only, as a standalone full image, no embedded original photo, no title text): three men on stage in rippling brushwork over orange, red and brown geometric blocks."
+    },
+    {
+      "prompt_slug": "contour-line-art",
+      "output": "contour-line-art.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-12T08:55:05-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame contour-line-art transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the contour-line treatment only, as a standalone full image, no embedded original photo, no title text): Concert stage and crowd redrawn in terracotta-and-blue contour lines on warm off-white paper."
     }
   ],
   "input": "input.jpg"

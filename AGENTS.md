@@ -4415,6 +4415,66 @@ by set ID / reel ID before counting a post as new.
   images**, with 5 new sample outputs for this entry (481 total
   sample outputs across the six sample inputs).
 
+### contour-line-art — Emerson post (fetched 2026-12-12 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Contour Line Art · 等高線藝術 (headline
+  【地理老師可能沒教過，等高線還能這樣玩！】, "What the geography
+  teacher may not have taught: contour lines can be played with
+  like this!") — photo set posted **Dec 11, 2026, 7:00 PM**, the
+  first prompt post newer than the Dec 11 bauhaus-munch-emotion
+  set. Caught by the daily-update routine; it was the only prompt
+  set newer than that entry. No non-prompt post and no reel-only
+  prompt post newer than the bauhaus set was found.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0MNSxQ59g5WLiFeR3S9UocQPK1abjGejzou59GDoqJpvi4oDUeR8nmZ4VMgXoaeNJl&id=61580979040009
+  — set ID `pcb.122168025951032634`; observed at fetch time
+  (~8:45 AM Dec 12): 121 reactions, 8 comments, 14 shares. The
+  full English GPT prompt is at the end of the post caption under
+  「▍ChatGPT 繪圖指令」, and repeated identically in the author's
+  first comment (Dec 11, 2026, 7:01 PM).
+  `reference/contour-line-art/prompt.md` keeps a structural
+  summary plus an English translation of the introduction. No
+  example-photo credit is stated.
+- **Companion reel:** none yet — at fetch time the newest reel on
+  the profile was the bauhaus-munch-emotion companion reel
+  (Dec 11, 2026, 5:35 PM, 0:20,
+  https://www.facebook.com/reel/2440990669641677/, 44 reactions,
+  5 shares), which appeared after that set was archived on
+  Dec 11. It was frame-checked at scrub points (start, ~8s,
+  ~10s, ~17s, end): animated bauhaus/Munch split examples
+  consistent with the archived set; no new-style frames seen, so
+  the bauhaus entry stands unchanged. No contour-line reel
+  exists yet (feed + Reels tab checked), so no frame-check was
+  possible for this style and there is no set-external example.
+- **Images:** exactly **8** (viewer cycle: stepping Next from
+  photo 8 returned to photo 1; the Photos tab's newest 8 photos
+  are exactly this set), all at 1086×1448, saved as
+  `reference/contour-line-art/post-01.jpg` …
+  `post-08.jpg`. Photo 1 is a composite contact sheet
+  (2 columns × 4 split examples) that includes two examples not
+  present as individual set images (city bridge skyline; man
+  with suitcase by a car with its trunk open); photos 2–8 are
+  vertical split posters (original photo on top, contour-line
+  reinterpretation below), and the foggy-road van (photo 7)
+  appears individually but not in the sheet. Subjects:
+  1 contact sheet, 2 golden coastal sunset with mountain
+  headland, 3 white building with black arched door and a man
+  on his phone, 4 orange/blue ocean sunset over rocky shore,
+  5 aerial curved harbor pier and coastal town, 6 white arched
+  chapel on water, 7 foggy road with white van and pylons,
+  8 night coastal bay with road light trails. Set order
+  (photo-page fbids): 122168025357032634, 122168025435032634,
+  122168025507032634, 122168025591032634, 122168025669032634,
+  122168025741032634, 122168025813032634, 122168025885032634.
+- **Fetch note:** the browser downloaded the 8 set images in
+  set order at viewer resolution and they were copied into the
+  repo folder, verified at 1086×1448 with distinct contents
+  matching the reported set order (contact sheet #1, harbor
+  pier #5, foggy road #7 render as reported). The catalog now
+  stands at **100 prompts, 976 reference images**, with 5 new
+  sample outputs for this entry (486 total sample outputs
+  across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

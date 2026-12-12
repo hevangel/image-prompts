@@ -1997,6 +1997,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame bauhaus-munch-emotion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the Bauhaus × Munch treatment only, as a standalone full image, no embedded original photo, no title text): the model spaceship in grey-blue wavy brushwork over rust-orange and slate geometric blocks (generated with a generically worded request, no franchise or ship names)."
+    },
+    {
+      "prompt_slug": "contour-line-art",
+      "output": "contour-line-art.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-12T08:54:40-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame contour-line-art transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the contour-line treatment only, as a standalone full image, no embedded original photo, no title text): Model spacecraft on a shelf redrawn in blue-and-brown contour lines on warm off-white paper."
     }
   ],
   "input": "input.jpg"

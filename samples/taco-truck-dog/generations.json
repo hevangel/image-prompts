@@ -872,6 +872,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame bauhaus-munch-emotion transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the Bauhaus × Munch treatment only, as a standalone full image, no embedded original photo, no title text): black dog and red food truck in swirling brushwork over muted geometric blocks."
+    },
+    {
+      "prompt_slug": "contour-line-art",
+      "output": "contour-line-art.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-12T08:55:30-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame contour-line-art transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the contour-line treatment only, as a standalone full image, no embedded original photo, no title text): Black dog before a red food truck redrawn in contour lines on warm off-white paper, the dog and truck kept in flat signature color."
     }
   ],
   "input": "input.jpg"
