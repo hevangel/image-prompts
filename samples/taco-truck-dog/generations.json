@@ -881,6 +881,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame contour-line-art transformation (per the repo's standing sample rule — the source prompt's split-poster layout is adapted: the contour-line treatment only, as a standalone full image, no embedded original photo, no title text): Black dog before a red food truck redrawn in contour lines on warm off-white paper, the dog and truck kept in flat signature color."
+    },
+    {
+      "prompt_slug": "dreamy-watercolor-journal",
+      "output": "dreamy-watercolor-journal.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-14T08:51:45-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame dreamy-watercolor-journal transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the watercolor treatment only, as a standalone full image, no embedded original photo, no title text): Black dog before a red food truck redrawn as a dreamy watercolor travel-journal sketch."
     }
   ],
   "input": "input.jpg"

@@ -4475,6 +4475,72 @@ by set ID / reel ID before counting a post as new.
   sample outputs for this entry (486 total sample outputs
   across the six sample inputs).
 
+### dreamy-watercolor-journal — Emerson post (fetched 2026-12-14 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Dreamy Watercolor Journal · 夢幻水彩旅行手帳
+  ("dreamy watercolor travel journal"; headline
+  【這組指令太會製造浪漫！小心會重新愛上那些看膩的照片】, "This set of
+  prompts is so good at creating romance — careful, you may fall
+  in love again with those photos you're tired of looking at!") —
+  photo set posted **Dec 14, 2026, 2:00 AM**, the first prompt
+  set newer than the Dec 11 contour-line-art set. Caught by the
+  daily-update routine; it was the only new prompt set. No
+  non-prompt post and no reel-only prompt post newer than the
+  contour set was found (feed, Photos tab and Reels tab checked;
+  the Photos tab's newest 7 uploads are exactly this set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid026Y6E4hjCdUioZPDx4Jwg2WrorBG2t7CguzTzQ1rWzMKDvUtdwUAVUfEC32HTwcSRl&id=61580979040009
+  — set ID `pcb.122168317575032634`; observed at fetch time
+  (~8:45 AM Dec 14): 102 reactions, 2 comments, 26 shares.
+  Example photos credited to Pexels. The full English GPT prompt
+  is at the end of the post caption under 「▍ChatGPT 繪圖指令」,
+  and repeated in the author's first comment (Dec 14, 2026,
+  2:01 AM). `reference/dreamy-watercolor-journal/prompt.md`
+  keeps a structural summary plus an English translation of the
+  introduction.
+- **Companion reel:** none yet — at fetch time the newest reel
+  on the profile was the Dec 14, 12:26 AM traffic-cone
+  animation reel for the earlier `japanese-absurd-watercolor`
+  style (https://www.facebook.com/reel/2275285810038309/, 0:40,
+  23 reactions, 1 comment, 0 shares; its author comment links
+  the original prompt post, so it is not reel-only and files no
+  new entry), which predates this set. The contour-line-art
+  companion reel has now appeared: Dec 13, 2026, 10:13 AM,
+  https://www.facebook.com/reel/1646249350522170/ (0:40, 87
+  reactions, 4 comments, 17 shares, ~10K views) — frame-checked
+  at start/quarter/middle/three-quarters/end: an animated
+  geography-textbook title sequence (set-external imagery, but a
+  title/intro animation, not a new prompt example) plus the
+  foggy-road van contour example duplicating the archived set;
+  no set-external example photo, nothing downloaded, so the
+  contour entry stands unchanged.
+- **Images:** exactly **7** (viewer cycle: stepping Next from
+  photo 7 returned to photo 1), saved as
+  `reference/dreamy-watercolor-journal/post-01.jpg` …
+  `post-07.jpg` (1082×1454 for #1–3, 1086×1448 for #4–7).
+  Every image is a vertical diptych: original photo on top,
+  watercolor version below. Subjects: 1 colorful mural-painted
+  street buildings with scooters, 2 beer glass, two Caldera
+  Saison cans and cheese/bread still life, 3 street canopied
+  with rainbow umbrellas, 4 railway market with train
+  approaching between stalls, 5 man feeding pigeons before a
+  domed pavilion at sunset, 6 woman on a vintage sidecar
+  motorcycle in a plaza, 7 cluttered vintage/antique shop
+  interior with signs and bottles. Set order (photo-page
+  fbids): 122168314851032634, 122168315139032634,
+  122168315175032634, 122168314899032634, 122168315415032634,
+  122168315385032634, 122168314881032634.
+- **Fetch note:** the browser downloaded the 7 set images in
+  set order at viewer resolution and they were copied into the
+  repo folder, verified with distinct contents matching the
+  reported set order (mural street #1, railway market #4,
+  antique shop #7 render as diptychs). The catalog now stands
+  at **101 prompts, 983 reference images**, with 4 new sample
+  outputs for this entry (490 total sample outputs across the
+  six sample inputs; the millennium-falcon sample could not be
+  generated this run — the image tool declined that request —
+  so that sample has no output for this prompt yet).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

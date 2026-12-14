@@ -2,6 +2,25 @@
   "prompts": [
     {
       "author": "Emerson post",
+      "name": "Dreamy Watercolor Journal — 夢幻水彩旅行手帳",
+      "name_original": "夢幻水彩旅行手帳",
+      "prompt_file": "reference/dreamy-watercolor-journal/prompt.md",
+      "reference_image": "reference/dreamy-watercolor-journal/post-01.jpg",
+      "reference_images": [
+        "reference/dreamy-watercolor-journal/post-01.jpg",
+        "reference/dreamy-watercolor-journal/post-02.jpg",
+        "reference/dreamy-watercolor-journal/post-03.jpg",
+        "reference/dreamy-watercolor-journal/post-04.jpg",
+        "reference/dreamy-watercolor-journal/post-05.jpg",
+        "reference/dreamy-watercolor-journal/post-06.jpg",
+        "reference/dreamy-watercolor-journal/post-07.jpg"
+      ],
+      "slug": "dreamy-watercolor-journal",
+      "source_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid026Y6E4hjCdUioZPDx4Jwg2WrorBG2t7CguzTzQ1rWzMKDvUtdwUAVUfEC32HTwcSRl&id=61580979040009",
+      "summary": "Dreamy watercolor travel journal: a photo-transformation prompt (夢幻水彩旅行手帳) that turns an uploaded photo into a vertical before/after diptych — the photo preserved on top, below the same scene redrawn as a hand-painted travel-sketchbook watercolor with fine graphite contour lines, transparent layered washes, wet-on-wet bleeding and visible paper texture, in soft luminous pastel tones with loose unfinished edges, and no added titles, captions, watermarks or new objects. The source post shows 7 diptych examples; all 7 set images are archived here."
+    },
+    {
+      "author": "Emerson post",
       "name": "Contour Line Art — 等高線藝術",
       "name_original": "等高線藝術",
       "prompt_file": "reference/contour-line-art/prompt.md",
@@ -2204,6 +2223,7 @@
         "deadpan-chibi-group": "samples/howe-sound/deadpan-chibi-group.webp",
         "deadpan-film-strip": "samples/howe-sound/deadpan-film-strip.webp",
         "dot-matrix": "samples/howe-sound/dot-matrix.webp",
+        "dreamy-watercolor-journal": "samples/howe-sound/dreamy-watercolor-journal.webp",
         "dynamic-field-print": "samples/howe-sound/dynamic-field-print.webp",
         "european-travel-film": "samples/howe-sound/european-travel-film.webp",
         "fine-line-poster": "samples/howe-sound/fine-line-poster.webp",
@@ -2308,6 +2328,7 @@
         "deadpan-chibi-group": "samples/book-fair/deadpan-chibi-group.webp",
         "deadpan-film-strip": "samples/book-fair/deadpan-film-strip.webp",
         "dot-matrix": "samples/book-fair/dot-matrix.webp",
+        "dreamy-watercolor-journal": "samples/book-fair/dreamy-watercolor-journal.webp",
         "dynamic-field-print": "samples/book-fair/dynamic-field-print.webp",
         "european-travel-film": "samples/book-fair/european-travel-film.webp",
         "fine-line-poster": "samples/book-fair/fine-line-poster.webp",
@@ -2516,6 +2537,7 @@
         "deadpan-chibi-group": "samples/concert-stage/deadpan-chibi-group.webp",
         "deadpan-film-strip": "samples/concert-stage/deadpan-film-strip.webp",
         "dot-matrix": "samples/concert-stage/dot-matrix.webp",
+        "dreamy-watercolor-journal": "samples/concert-stage/dreamy-watercolor-journal.webp",
         "dynamic-field-print": "samples/concert-stage/dynamic-field-print.webp",
         "european-travel-film": "samples/concert-stage/european-travel-film.webp",
         "fine-line-poster": "samples/concert-stage/fine-line-poster.webp",
@@ -2620,6 +2642,7 @@
         "deadpan-chibi-group": "samples/taco-truck-dog/deadpan-chibi-group.webp",
         "deadpan-film-strip": "samples/taco-truck-dog/deadpan-film-strip.webp",
         "dot-matrix": "samples/taco-truck-dog/dot-matrix.webp",
+        "dreamy-watercolor-journal": "samples/taco-truck-dog/dreamy-watercolor-journal.webp",
         "dynamic-field-print": "samples/taco-truck-dog/dynamic-field-print.webp",
         "european-travel-film": "samples/taco-truck-dog/european-travel-film.webp",
         "fine-line-poster": "samples/taco-truck-dog/fine-line-poster.webp",
