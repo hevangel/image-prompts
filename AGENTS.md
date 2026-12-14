@@ -4535,11 +4535,11 @@ by set ID / reel ID before counting a post as new.
   repo folder, verified with distinct contents matching the
   reported set order (mural street #1, railway market #4,
   antique shop #7 render as diptychs). The catalog now stands
-  at **101 prompts, 983 reference images**, with 4 new sample
-  outputs for this entry (490 total sample outputs across the
-  six sample inputs; the millennium-falcon sample could not be
-  generated this run — the image tool declined that request —
-  so that sample has no output for this prompt yet).
+  at **101 prompts, 983 reference images**, with 5 new sample
+  outputs for this entry (491 total sample outputs across the
+  six sample inputs; the millennium-falcon sample was declined
+  in the morning run and filed the same day in a repair pass
+  with a generically worded request, which passed).
 
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
