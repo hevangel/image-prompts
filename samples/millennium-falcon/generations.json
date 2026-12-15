@@ -2015,6 +2015,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame dreamy-watercolor-journal transformation (per the repo's standing sample rule — the source prompt's before/after diptych layout is adapted: the dreamy watercolor travel-journal treatment only, as a standalone full image, no embedded original photo, no title text): the model spaceship on its shelf redrawn in fine graphite contour lines and transparent pastel washes on watercolor paper. The morning run's request for this sample was declined; this repair generation used a generically worded request (no franchise or ship names) and passed."
+    },
+    {
+      "prompt_slug": "modern-ink-wash",
+      "output": "modern-ink-wash.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-15T08:57:24-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame modern-ink-wash transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the ink-wash treatment only, as a standalone full image, no embedded original photo, no title text): The brick-built spaceship model reduced to fine ink linework on warm cream paper, most of the frame left empty."
     }
   ],
   "input": "input.jpg"

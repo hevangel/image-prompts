@@ -890,6 +890,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame dreamy-watercolor-journal transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the watercolor treatment only, as a standalone full image, no embedded original photo, no title text): Black dog before a red food truck redrawn as a dreamy watercolor travel-journal sketch."
+    },
+    {
+      "prompt_slug": "modern-ink-wash",
+      "output": "modern-ink-wash.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-15T08:57:24-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame modern-ink-wash transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the ink-wash treatment only, as a standalone full image, no embedded original photo, no title text): The black dog by the food truck reduced to ink lines with sparse muted wash on warm cream paper, most of the frame left empty."
     }
   ],
   "input": "input.jpg"

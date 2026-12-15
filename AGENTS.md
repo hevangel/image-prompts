@@ -4541,6 +4541,65 @@ by set ID / reel ID before counting a post as new.
   in the morning run and filed the same day in a repair pass
   with a generically worded request, which passed).
 
+### modern-ink-wash — Emerson post (fetched 2026-12-15 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Modern Ink Wash · 現代水墨 (negative-space minimalism
+  留白; headline 「照片什麼都不用加，刪掉多餘的，反而美到只剩靈魂！」,
+  "Don't add anything to the photo — delete the excess, and it
+  becomes so beautiful only the soul remains!") — photo set posted
+  **Dec 15, 2026, 2:33 AM**, the first prompt set newer than the
+  Dec 14 dreamy-watercolor-journal set. Caught by the daily-update
+  routine; it was the only new prompt set. No reel-only prompt post
+  newer than the dreamy set was found (feed, Photos tab and Reels
+  tab checked; the Photos tab's newest 11 uploads are exactly this
+  set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid05ExPbj1XBXecmVMLvxGDBnZs6rg7WVPuxyPGJDcPdYDBiz89tLbVsuEEGq9gWPzil&id=61580979040009
+  — set ID `pcb.122168535585032634`; observed at fetch time
+  (~8:50 AM Dec 15): 115 reactions, 4 comments, 21 shares.
+  Example photos credited to Pexels. The full English GPT prompt
+  is in the post caption itself, after the Chinese introduction;
+  the author's first comment (Dec 15, 2026, 2:33 AM) is a
+  links/support comment, not the prompt.
+  `reference/modern-ink-wash/prompt.md` keeps a structural summary
+  plus an English translation of the introduction.
+- **Companion reel:** none yet — at fetch time the newest reel
+  on the profile was the Dec 15, 1:11 AM companion reel for the
+  earlier Dec 11 「讀空氣」 (emotion-reading) style
+  (https://www.facebook.com/reel/991687453728895, 36 reactions,
+  5 comments, 2 shares, ~2.6K views; headline
+  【這組指令會讓你的照片開始鬧情緒！整條街的落葉突然捲上樹梢】;
+  its author comment links the original Dec 11 prompt post, so it
+  is not reel-only and files no new entry), which predates this
+  set.
+- **Images:** exactly **11** (viewer cycle: stepping Next from
+  photo 11 returned to photo 1; corrects an initial Photos-tab
+  grid estimate of 12), saved as
+  `reference/modern-ink-wash/post-01.jpg` …
+  `post-11.jpg` (all 1086×1448). Every image is a vertical
+  diptych: original photo on top, modern ink-wash version below;
+  no printed titles or text. Subjects: 1 woman by a white
+  motorcycle outside a café, 2 person in a beige coat in a ruined
+  doorway, 3 old corridor/balcony with a Turkish flag, 4 pink
+  water lilies, 5 fern fiddlehead close-up, 6 woman in a robe on
+  a bamboo-forest path, 7 elderly hand in a younger palm, 8 woman
+  tying her hair before a mirror, 9 woman in a kimono-style dress
+  with a cherry-blossom fan, 10 Himalayan village with prayer
+  flags, 11 two men stringing prayer flags across stupa tiers.
+  Set order (photo-page fbids): 122168535207032634,
+  122168534619032634, 122168534391032634, 122168534943032634,
+  122168534919032634, 122168534901032634, 122168534373032634,
+  122168535159032634, 122168534361032634, 122168534661032634,
+  122168534649032634.
+- **Fetch note:** the browser downloaded the 11 set images in
+  set order at viewer resolution and they were copied into the
+  repo folder, verified with distinct contents matching the
+  reported set order (motorcycle portrait #1 and prayer-flag
+  stupa #11 render as diptychs). The catalog now stands at
+  **102 prompts, 994 reference images**, with 5 new sample
+  outputs for this entry (496 total sample outputs across the
+  six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
