@@ -3682,6 +3682,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame modern-ink-wash transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the ink-wash treatment only, as a standalone full image, no embedded original photo, no title text): Howe Sound fjord, mountains and evergreens reduced to sparse ink lines and muted blue-green wash on warm cream paper, most of the frame left empty."
+    },
+    {
+      "prompt_slug": "ligne-claire",
+      "output": "ligne-claire.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-16T09:01:43-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ligne-claire transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the clear-line negative-space treatment only, as a standalone full image, no embedded original photo, no title text): Howe Sound fjord, forested mountains and evergreens as a small clear-line motif in muted blue-green pastels on near-white, most of the frame left empty."
     }
   ],
   "input": "input.jpg"

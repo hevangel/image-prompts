@@ -4600,6 +4600,63 @@ by set ID / reel ID before counting a post as new.
   outputs for this entry (496 total sample outputs across the
   six sample inputs).
 
+### ligne-claire — Emerson post (fetched 2026-12-16 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Ligne Claire · 留白 (minimalist European clear-line
+  comic illustration with heavy negative space; no formal style
+  name in the post — headline 「像呼吸一樣自然！這組指令把照片留白到
+  簡單得剛剛好」, "As natural as breathing! This prompt leaves
+  negative space in the photo until it's simply just right") —
+  photo set posted **Dec 16, 2026, 3:39 AM**, the first prompt
+  set newer than the Dec 15 modern-ink-wash set. Caught by the
+  daily-update routine; it was the only new prompt set. No
+  reel-only prompt post newer than the modern-ink-wash set was
+  found (feed, Photos tab and Reels tab checked; the Photos
+  tab's newest 8 uploads are exactly this set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02cKFTRbnEKDJwwSx7h3ANZmRibMXe6MUp746vBQ78a5ZJT3RwcpAyMKEgo9UjZzh2l&id=61580979040009
+  — set ID `pcb.122168765163032634`; observed at fetch time
+  (~8:55 AM Dec 16): 79 reactions, 3 comments, 22 shares;
+  marked AI content. Example photos credited to Pexels. The
+  full English GPT prompt is in the post caption itself, after
+  the Chinese introduction, and repeated in the author's
+  second comment (the first comment is the links/support
+  text). `reference/ligne-claire/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+- **Companion reel:** none yet for this style — at fetch time
+  the newest reel on the profile was the Dec 16, ~6:49 AM
+  companion reel for the Dec 15 modern-ink-wash style
+  (https://www.facebook.com/reel/1666665202144882, 0:22, 13
+  reactions, 1 comment, 2 shares; it carries the same
+  modern-ink-wash prompt and ink-wash diptych frames matching
+  the Dec 15 set, so it is not reel-only and files no new
+  entry).
+- **Images:** exactly **8** (viewer cycle: stepping Next from
+  photo 8 returned to photo 1), saved as
+  `reference/ligne-claire/post-01.jpg` … `post-08.jpg` (all
+  1086×1448). Every image is a vertical diptych: original
+  photo on top, clear-line illustration below; no printed
+  titles. Subjects: 1 woman pouring tea from a gaiwan, 2 yellow
+  street-food cart under an orange umbrella, 3 teal station
+  wagon overloaded with roof luggage, 4 two Japanese vending
+  machines, 5 tarp-roofed street-corner shack with scooters,
+  6 young woman with long wavy blonde hair looking back,
+  7 blue-and-yellow tuk-tuk taxi, 8 bird-of-paradise flower.
+  Set order (photo-page fbids): 122168764707032634,
+  122168763333032634, 122168763795032634, 122168763885032634,
+  122168763375032634, 122168763087032634, 122168762997032634,
+  122168762835032634.
+- **Fetch note:** the browser downloaded the 8 set images in
+  set order at viewer resolution and they were copied into the
+  repo folder, verified with distinct contents matching the
+  reported set order (tea pouring #1 and bird-of-paradise #8
+  render as diptychs). The catalog now stands at **103
+  prompts, 1002 reference images**, with 5 new sample outputs
+  for this entry (501 total sample outputs across the six
+  sample inputs; the taco-truck-dog sample's image-conditioned
+  attempts returned the photo unchanged, so that output was
+  generated from a text description of the scene).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
