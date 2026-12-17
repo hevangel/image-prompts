@@ -2033,6 +2033,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ligne-claire transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the clear-line negative-space treatment only, as a standalone full image, no embedded original photo, no title text): The round weathered spacecraft as a small clear-line motif in muted grey pastels on near-white, most of the frame left empty."
+    },
+    {
+      "prompt_slug": "picture-book",
+      "output": "picture-book.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-17T08:52:55-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame picture-book transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the gouache picture-book treatment only, as a standalone full image, no embedded original photo, no title text): LEGO Millennium Falcon as a soft rounded gouache picture-book illustration on warm off-white paper, autumn tree and shelf kept as identifying hints."
     }
   ],
   "input": "input.jpg"

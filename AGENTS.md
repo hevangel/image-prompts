@@ -4657,6 +4657,66 @@ by set ID / reel ID before counting a post as new.
   attempts returned the photo unchanged, so that output was
   generated from a text description of the scene).
 
+
+### picture-book — Emerson post (fetched 2026-12-17 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Picture Book · 繪本風 (minimalist gouache storybook
+  illustration; no formal English style name in the post —
+  headline 「怎麼看都還是你！日常的每一個樣子，都是自己生活的主角，
+  這組指令把照片畫成繪本了…」, "However you look at it, it's
+  still you! … this prompt turns your photos into a picture
+  book") — photo set posted **Dec 17, 2026, 2:36 AM**, the
+  first prompt set newer than the Dec 16 ligne-claire set.
+  Caught by the daily-update routine; it was the only new
+  prompt set. No reel-only prompt post newer than the
+  ligne-claire set was found (feed, Photos tab and Reels tab
+  checked; the Photos tab's newest tiles are exactly this set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02v7HYN3fZF9XMBBKyVZUwCbxqmq6ApciW39DkFwTG3e5J5KUSyLKsCat6kzLYXQoCl&id=61580979040009
+  — set ID `pcb.122168964339032634`. The full English GPT
+  prompt is in the post caption itself, after the Chinese
+  introduction (「GPT 指令：」); the author's first/only
+  comment (Dec 17, 2:37 AM) contains only portfolio and
+  support links, no prompt text.
+  `reference/picture-book/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+  Hashtags include #繪本風 #照片變繪本.
+- **Companion reel:** none yet for this style — at fetch time
+  the newest reel on the profile was still the Dec 16,
+  ~6:49 AM companion reel for the Dec 15 modern-ink-wash
+  style (https://www.facebook.com/reel/1666665202144882), so
+  there is no picture-book companion reel to frame-check and
+  no set-external example.
+- **Images:** exactly **10** (viewer cycle: stepping Next
+  wrapped back to photo 1), saved as
+  `reference/picture-book/post-01.jpg` … `post-10.jpg` (all
+  1086×1448). Every image is a vertical diptych: original
+  photo on top, minimalist gouache storybook illustration
+  below on warm off-white paper; no printed titles. Subjects:
+  1 elderly woman with a palm fan beside a bicycle and a
+  cargo-tricycle vendor in an alley, 2 man carrying a child
+  in a large woven back basket outdoors, 3 blonde woman
+  holding a cup with both hands in a café, 4 man with
+  headphones inspecting coffee beans under a magnifying
+  lamp, 5 woman and man at pink/teal "Q CRANE" claw
+  machines, 6 street musician with guitar by the water, boat
+  behind, 7 man on the wing of a red-nosed propeller plane,
+  8 hedgehog cupped in two hands, 9 vintage dial scale on a
+  small stool outdoors, 10 shepherd with a red bucket
+  leading sheep through snow.
+  Set order (photo-page fbids): 122168963625032634,
+  122168963697032634, 122168963769032634, 122168963841032634,
+  122168963913032634, 122168963985032634, 122168964051032634,
+  122168964135032634, 122168964207032634, 122168964279032634.
+- **Fetch note:** the browser downloaded the 10 set images in
+  set order at viewer resolution and they were copied into
+  the repo folder, verified with distinct contents matching
+  the reported set order (alley vendor #1 and shepherd #10
+  render as diptychs). The catalog now stands at **104
+  prompts, 1012 reference images**, with 5 new sample outputs
+  for this entry (506 total sample outputs across the six
+  sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

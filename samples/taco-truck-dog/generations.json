@@ -908,6 +908,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ligne-claire transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the clear-line negative-space treatment only, as a standalone full image, no embedded original photo, no title text): Black dog in a red harness beside a plain red food truck and yellow bollard as a small clear-line motif on near-white, most of the frame left empty (image-conditioned attempts returned the photo unchanged, so this output was generated from a text description of the scene)."
+    },
+    {
+      "prompt_slug": "picture-book",
+      "output": "picture-book.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-17T08:52:55-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame picture-book transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the gouache picture-book treatment only, as a standalone full image, no embedded original photo, no title text): Black dog in a red harness before the red taco truck as a cute rosy-cheeked gouache picture-book illustration on warm off-white paper."
     }
   ],
   "input": "input.jpg"
