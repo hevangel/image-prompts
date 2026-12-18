@@ -2,6 +2,27 @@
   "prompts": [
     {
       "author": "Emerson post",
+      "name": "Asymmetric Life — 不對稱人生",
+      "name_original": "不對稱人生",
+      "prompt_file": "reference/asymmetric-life/prompt.md",
+      "reference_image": "reference/asymmetric-life/post-01.jpg",
+      "reference_images": [
+        "reference/asymmetric-life/post-01.jpg",
+        "reference/asymmetric-life/post-02.jpg",
+        "reference/asymmetric-life/post-03.jpg",
+        "reference/asymmetric-life/post-04.jpg",
+        "reference/asymmetric-life/post-05.jpg",
+        "reference/asymmetric-life/post-06.jpg",
+        "reference/asymmetric-life/post-07.jpg",
+        "reference/asymmetric-life/post-08.jpg",
+        "reference/asymmetric-life/post-09.jpg"
+      ],
+      "slug": "asymmetric-life",
+      "source_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02vMhgL2vudU7sx6nbZakD4JMPddNMzvyvY9GaoBH6dhJYYHpbbcFuX7pRNjMUa1Pvl&id=61580979040009",
+      "summary": "Asymmetric life (不對稱人生): a photo-transformation prompt that turns an uploaded photo into a vertical before/after diptych — the photo preserved on top, below the same subject re-rendered as a contemporary geometric editorial illustration with deliberately disproportionate figures and oversized asymmetric geometric shapes, bold flat color blocks with crisp edges, soft airbrush gradients and fine print grain on warm off-white paper with generous negative space, subjects kept recognizable by hairstyle, outfit and pose, with no added text, logos or watermarks."
+    },
+    {
+      "author": "Emerson post",
       "name": "Picture Book — 繪本風",
       "name_original": "繪本風",
       "prompt_file": "reference/picture-book/prompt.md",
@@ -2265,6 +2286,7 @@
       "outputs": {
         "abstract-gouache": "samples/howe-sound/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/howe-sound/asymmetric-enlargement.webp",
+        "asymmetric-life": "samples/howe-sound/asymmetric-life.webp",
         "bauhaus-munch-emotion": "samples/howe-sound/bauhaus-munch-emotion.webp",
         "bento-box": "samples/howe-sound/bento-box.webp",
         "black-line-drawing": "samples/howe-sound/black-line-drawing.webp",
@@ -2373,6 +2395,7 @@
       "outputs": {
         "abstract-gouache": "samples/book-fair/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/book-fair/asymmetric-enlargement.webp",
+        "asymmetric-life": "samples/book-fair/asymmetric-life.webp",
         "bauhaus-munch-emotion": "samples/book-fair/bauhaus-munch-emotion.webp",
         "bento-box": "samples/book-fair/bento-box.webp",
         "black-line-drawing": "samples/book-fair/black-line-drawing.webp",
@@ -2481,6 +2504,7 @@
       "outputs": {
         "abstract-gouache": "samples/millennium-falcon/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/millennium-falcon/asymmetric-enlargement.webp",
+        "asymmetric-life": "samples/millennium-falcon/asymmetric-life.webp",
         "bauhaus-munch-emotion": "samples/millennium-falcon/bauhaus-munch-emotion.webp",
         "bento-box": "samples/millennium-falcon/bento-box.webp",
         "black-line-drawing": "samples/millennium-falcon/black-line-drawing.webp",
@@ -2589,6 +2613,7 @@
       "outputs": {
         "abstract-gouache": "samples/concert-stage/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/concert-stage/asymmetric-enlargement.webp",
+        "asymmetric-life": "samples/concert-stage/asymmetric-life.webp",
         "bauhaus-munch-emotion": "samples/concert-stage/bauhaus-munch-emotion.webp",
         "bento-box": "samples/concert-stage/bento-box.webp",
         "black-line-drawing": "samples/concert-stage/black-line-drawing.webp",
@@ -2697,6 +2722,7 @@
       "outputs": {
         "abstract-gouache": "samples/taco-truck-dog/abstract-gouache.webp",
         "asymmetric-enlargement": "samples/taco-truck-dog/asymmetric-enlargement.webp",
+        "asymmetric-life": "samples/taco-truck-dog/asymmetric-life.webp",
         "bauhaus-munch-emotion": "samples/taco-truck-dog/bauhaus-munch-emotion.webp",
         "bento-box": "samples/taco-truck-dog/bento-box.webp",
         "black-line-drawing": "samples/taco-truck-dog/black-line-drawing.webp",

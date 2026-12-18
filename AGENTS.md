@@ -4717,6 +4717,67 @@ by set ID / reel ID before counting a post as new.
   for this entry (506 total sample outputs across the six
   sample inputs).
 
+### asymmetric-life — Emerson post (fetched 2026-12-18 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Asymmetric Life · 不對稱人生 (contemporary
+  geometric editorial illustration; no formal English style
+  name in the post — headline 「不對稱人生｜生活不必特別精彩，
+  美好往往藏在平凡之外」, "Asymmetric life: life doesn't need
+  to be especially spectacular — beauty often hides beyond
+  the ordinary") — photo set posted **Dec 18, 2026, 4:30 AM**,
+  the first prompt set newer than the Dec 17 picture-book
+  set. Caught by the daily-update routine; it was the only
+  new prompt set. No reel-only prompt post newer than the
+  picture-book set was found (feed, Photos tab and Reels tab
+  checked; the Photos tab's 9 newest uploads are exactly
+  this set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02vMhgL2vudU7sx6nbZakD4JMPddNMzvyvY9GaoBH6dhJYYHpbbcFuX7pRNjMUa1Pvl&id=61580979040009
+  — set ID `pcb.122169189537032634`; observed at fetch time
+  (~8:52 AM Dec 18): 56 reactions, 2 comments, 8 shares;
+  marked AI content; no photo credits visible. The full GPT
+  prompt is in the post caption itself, under 「👇 GPT
+  繪圖指令」; the author's comment (Dec 18, 4:31 AM) contains
+  only portfolio and support links, no prompt text.
+  `reference/asymmetric-life/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+  Hashtags include #幾何插畫 #照片變插畫.
+- **Companion reel:** none yet for this style — at fetch time
+  the newest reel on the profile was the Dec 18, 2:43 AM
+  watercolor reel (https://www.facebook.com/reel/1182977730890238,
+  0:45), a delayed companion to the Dec 14
+  dreamy-watercolor-journal set: frame-checked, its single
+  example (blonde woman on a vintage motorcycle with
+  sidecar, shown through sketch/wash/animation stages) is in
+  that set, so there is no set-external example and it files
+  no new entry. No picture-book companion reel either.
+- **Images:** exactly **9** (viewer cycle: stepping Next
+  wrapped back to photo 1; the feed grid miscounted),
+  saved as `reference/asymmetric-life/post-01.jpg` …
+  `post-09.jpg` (all 1086×1448). Every image is a vertical
+  diptych: original photo on top, geometric editorial
+  illustration below; no printed titles. Subjects: 1 paint
+  tubes and brushes on a table, 2 coral reef with tropical
+  fish, 3 mother crouching beside a toddler on a rolling
+  suitcase, 4 dim kitchen sink wall with hanging utensils,
+  5 woman's night-street portrait with bokeh lights,
+  6 cyclist towing a wheelchair racer (Hoyt Racing),
+  7 ski jumper mid-flight, 8 aircraft marshaller with
+  orange wands guiding a jet, 9 red-haired woman with a
+  camera on a garden bench.
+  Set order (photo-page fbids): 122169189147032634,
+  122169189069032634, 122169188745032634, 122169189099032634,
+  122169188877032634, 122169188925032634, 122169188853032634,
+  122169188727032634, 122169188769032634.
+- **Fetch note:** the browser downloaded the 9 set images in
+  set order at viewer resolution and they were copied into
+  the repo folder, verified with distinct contents matching
+  the reported set order (paint tubes #1 and garden bench
+  #9 render as diptychs). The catalog now stands at **105
+  prompts, 1021 reference images**, with 5 new sample
+  outputs for this entry (511 total sample outputs across
+  the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
