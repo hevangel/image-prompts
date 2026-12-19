@@ -4778,6 +4778,68 @@ by set ID / reel ID before counting a post as new.
   outputs for this entry (511 total sample outputs across
   the six sample inputs).
 
+### ink-line-sketch — Emerson post (fetched 2026-12-19 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Ink-Line Sketch · 墨線速寫 (raw ink-and-charcoal
+  sketch; no formal English style name in the post — headline
+  「我讓指令把生活裡的動和靜，都畫得隨手又率性」, "I had the
+  prompt draw the motion and stillness of everyday life
+  loosely and freely") — photo set posted **Dec 19, 2026,
+  3:07 AM**, the first prompt set newer than the Dec 18
+  asymmetric-life set. Caught by the daily-update routine; it
+  was the only new prompt set. No reel-only prompt post newer
+  than the asymmetric-life set was found (feed, Photos tab
+  and Reels tab checked; the Photos tab's 8 newest uploads
+  are exactly this set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid034GAcn4wtmQRL8BTd3y1BAfvjZX4GbduJHH7CpJdH46GQG4vMtQBoAMbUgGMYgKEwl&id=61580979040009
+  — set ID `pcb.122169412311032634`; observed at fetch time
+  (~8:47–8:52 AM Dec 19): 48 reactions, 2 comments, 6 shares;
+  marked AI content; example photos credited to Pexels. The
+  full GPT prompt is in the post caption itself, after the
+  introduction/steps and under 「👇 GPT 繪圖指令」; the
+  author's first comment (Dec 19, 3:07 AM) contains only
+  portfolio and support links, no prompt text.
+  `reference/ink-line-sketch/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+  Hashtags include #照片變手繪 #墨線速寫.
+- **Companion reel:** none yet for this style — at fetch time
+  the newest reel on the profile was still the Dec 18,
+  2:43 AM watercolor reel (https://www.facebook.com/reel/1182977730890238),
+  a delayed companion to the Dec 14
+  dreamy-watercolor-journal set: its single example (blonde
+  woman on a vintage motorcycle with sidecar) is in that set,
+  so there is no set-external example and it files no new
+  entry.
+- **Images:** exactly **8** (viewer cycle: stepping Next
+  wrapped back to photo 1; the feed grid showed +4), saved as
+  `reference/ink-line-sketch/post-01.jpg` …
+  `post-08.jpg` (all 1086×1448). Every image is a vertical
+  diptych: original photo on top, raw ink-and-charcoal sketch
+  below on aged cream paper, mostly monochrome with one
+  accent color kept; no printed titles. Subjects: 1 rainy
+  tram street with wet-pavement reflections (orange accent),
+  2 woman in a wide green hat painting a colorful wall
+  (red/orange), 3 pond edge with tall trees and long shadows
+  (orange), 4 paint jars and squeezed paint tubes (red),
+  5 person sweeping before an ochre wall with a yellow door
+  (orange/ochre), 6 welder in a mask with a burst of sparks
+  (orange), 7 steam locomotive No. 1225 with a large smoke
+  plume (yellow stripe), 8 taiko drummer mid-strike between
+  two large drums (purple).
+  Set order (photo-page fbids): 122169409029032634,
+  122169408999032634, 122169409335032634, 122169409443032634,
+  122169409221032634, 122169409053032634, 122169409287032634,
+  122169409491032634.
+- **Fetch note:** the browser downloaded the 8 set images in
+  set order at viewer resolution and they were copied into
+  the repo folder, verified with distinct contents matching
+  the reported set order (rainy tram street #1 and taiko
+  drummer #8 render as diptychs). The catalog now stands at
+  **106 prompts, 1029 reference images**, with 5 new sample
+  outputs for this entry (516 total sample outputs across
+  the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

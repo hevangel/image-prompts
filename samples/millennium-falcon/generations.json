@@ -2051,6 +2051,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame asymmetric-life transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the geometric-illustration treatment only, as a standalone full image, no embedded original photo, no title text): LEGO Millennium Falcon as a contemporary geometric editorial illustration on warm off-white paper, autumn tree and shelf kept as identifying hints."
+    },
+    {
+      "prompt_slug": "ink-line-sketch",
+      "output": "ink-line-sketch.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-19T08:55:37-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ink-line-sketch transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the ink-and-charcoal sketch treatment only, as a standalone full image, no embedded original photo, no title text): LEGO Millennium Falcon in raw ink-and-charcoal sketch on aged cream paper, burnt orange kept as the single accent color in the autumn tree."
     }
   ],
   "input": "input.jpg"

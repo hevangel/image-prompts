@@ -926,6 +926,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame asymmetric-life transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the geometric-illustration treatment only, as a standalone full image, no embedded original photo, no title text): Black dog in a red harness before the red taco truck as a bold geometric editorial illustration on warm off-white paper."
+    },
+    {
+      "prompt_slug": "ink-line-sketch",
+      "output": "ink-line-sketch.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-19T08:55:37-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame ink-line-sketch transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the ink-and-charcoal sketch treatment only, as a standalone full image, no embedded original photo, no title text): Black dog in a red harness before the red taco truck in raw ink-and-charcoal sketch on aged cream paper, truck red kept as the single accent color."
     }
   ],
   "input": "input.jpg"
