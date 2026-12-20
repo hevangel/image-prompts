@@ -4840,6 +4840,70 @@ by set ID / reel ID before counting a post as new.
   outputs for this entry (516 total sample outputs across
   the six sample inputs).
 
+### banknote-wave-lines — Emerson post (fetched 2026-12-20 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Banknote Wave Lines · 照片變版畫 (euro-banknote
+  security-pattern wave-line engraving; no formal style title
+  in the post — headline 「換歐元的時候沒人告訴你，鈔票放大看
+  全是畫！你走過的山和海，也能從鈔票裡走出來」, "Nobody tells
+  you when you exchange euros that banknotes, magnified, are
+  all drawings — the mountains and seas you've walked
+  through can walk back out of a banknote") — photo set
+  posted **Dec 20, 2026, 1:58 AM**, the first prompt set
+  newer than the Dec 19 ink-line-sketch set. Caught by the
+  daily-update routine; it was the only new prompt set. No
+  reel-only prompt post newer than the ink-line-sketch set
+  was found (feed, Photos tab and Reels tab checked; the
+  Photos tab's 11 newest uploads are exactly this set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0ZmP8KMKx6FGXByiY43M2DT2Zvm19JJV2azYiE3fun2pQgULxfWME3invLktwWg9El&id=61580979040009
+  — set ID `pcb.122169548637032634`; observed at fetch time
+  (~8:45–8:50 AM Dec 20): 90 reactions, 3 comments, 18
+  shares; marked AI content; no Pexels credit seen. The full
+  GPT prompt (in English) is in the post caption itself,
+  after the introduction and under 「👇 GPT 繪圖指令」; the
+  author's first comment (Dec 20, 1:59 AM) contains only
+  portfolio, support and Stars links, no prompt text.
+  `reference/banknote-wave-lines/prompt.md` keeps a
+  structural summary plus an English translation of the
+  introduction. Hashtags include #照片變版畫 #旅行照片.
+- **Companion reel:** none yet for this style — at fetch time
+  the newest reel on the profile was still the Dec 18,
+  2:43 AM watercolor reel (https://www.facebook.com/reel/1182977730890238),
+  a delayed companion to the Dec 14
+  dreamy-watercolor-journal set, so there is no
+  set-external example and it files no new entry.
+- **Images:** exactly **11** (viewer cycle: stepping Next
+  wrapped back to photo 1; the feed grid showed +7), saved
+  as `reference/banknote-wave-lines/post-01.jpg` …
+  `post-11.jpg` (all 1086×1448). Every image is a vertical
+  diptych: original photo on top, the same scene below in
+  fine single-ink euro-banknote wave lines on warm off-white
+  paper; no printed titles. Subjects: 1 woman in a red dress
+  dancing on a reflective salt flat (red ink), 2 New York
+  suspension bridge and skyline (blue), 3 Mediterranean
+  old-town alley (green), 4 Mt. Fuji over rooftops (blue),
+  5 orange dunes under a full moon (rust-brown), 6 Amalfi
+  cliff town and bay (blue), 7 concrete spomenik with
+  circular lattice (brown), 8 alpine turquoise lake with
+  stilt boathouse (teal), 9 underwater sardine bait ball
+  (blue), 10 Hong Kong neon-sign night street
+  (magenta/burgundy), 11 aerial braided glacial river delta
+  (blue).
+  Set order (photo-page fbids): 122169546813032634,
+  122169546855032634, 122169547449032634, 122169547317032634,
+  122169547701032634, 122169546609032634, 122169547059032634,
+  122169546621032634, 122169547185032634, 122169546885032634,
+  122169547209032634.
+- **Fetch note:** the browser downloaded the 11 set images in
+  set order at viewer resolution and they were copied into
+  the repo folder, verified with distinct contents matching
+  the reported set order (red-dress dancer #1 and river
+  delta #11 render as diptychs). The catalog now stands at
+  **107 prompts, 1040 reference images**, with 5 new sample
+  outputs for this entry (521 total sample outputs across
+  the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

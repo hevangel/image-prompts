@@ -2060,6 +2060,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ink-line-sketch transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the ink-and-charcoal sketch treatment only, as a standalone full image, no embedded original photo, no title text): LEGO Millennium Falcon in raw ink-and-charcoal sketch on aged cream paper, burnt orange kept as the single accent color in the autumn tree."
+    },
+    {
+      "prompt_slug": "banknote-wave-lines",
+      "output": "banknote-wave-lines.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-20T08:56:15-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame banknote-wave-lines transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the euro-banknote security-pattern wave-line treatment only, as a standalone full image, no embedded original photo, no title text): LEGO Millennium Falcon in deep slate-blue wave lines with a sparing gold secondary ink on warm off-white paper."
     }
   ],
   "input": "input.jpg"

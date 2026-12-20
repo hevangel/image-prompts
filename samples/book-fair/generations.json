@@ -2737,6 +2737,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame ink-line-sketch transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the ink-and-charcoal sketch treatment only, as a standalone full image, no embedded original photo, no title text): Book-fair table of books in loose gestural black ink and bold black washes on aged cream paper, warm red kept as the single accent color."
+    },
+    {
+      "prompt_slug": "banknote-wave-lines",
+      "output": "banknote-wave-lines.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-20T08:56:15-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame banknote-wave-lines transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the euro-banknote security-pattern wave-line treatment only, as a standalone full image, no embedded original photo, no title text): book-fair table of young-adult books in deep teal wave lines on warm off-white paper, covers left as abstract patterns without lettering."
     }
   ],
   "input": "input.jpg"
