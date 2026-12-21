@@ -944,6 +944,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame banknote-wave-lines transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the euro-banknote security-pattern wave-line treatment only, as a standalone full image, no embedded original photo, no title text): dog in front of the taco truck in deep teal wave lines on warm off-white paper, signage left as abstract patterns without lettering."
+    },
+    {
+      "prompt_slug": "dusk-cinema",
+      "output": "dusk-cinema.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-21T08:55:51-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame dusk-cinema transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the cinematic flat color-block dusk treatment only, as a standalone full image, no embedded original photo, no title text): the dog and taco truck at dusk, long golden shadows and a pink-purple sky."
     }
   ],
   "input": "input.jpg"

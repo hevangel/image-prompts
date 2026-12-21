@@ -4904,6 +4904,69 @@ by set ID / reel ID before counting a post as new.
   outputs for this entry (521 total sample outputs across
   the six sample inputs).
 
+### dusk-cinema — Emerson post (fetched 2026-12-21 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Dusk Cinema · 黃昏電影 (also hashtagged 黃昏插畫,
+  "dusk illustration"; no separate English style title in the
+  post — headline 「不用等夕陽！這組指令把任何照片，都畫成
+  黃昏的電影畫面」, "No need to wait for sunset — this prompt
+  turns any photo into a dusk movie frame") — photo set
+  posted **Dec 21, 2026, 7:27 AM**, the first prompt set
+  newer than the Dec 20 banknote-wave-lines set. Caught by
+  the daily-update routine; it was the only new prompt set.
+  No reel-only prompt post newer than the banknote set was
+  found (feed, Photos tab and Reels tab checked; the Photos
+  tab's 8 newest uploads are exactly this set).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02Amvhg2PnwrE4SMSjqQEmzhfLPRzg238bZTQGwMEgXgER4yKyfp2X2VhKcUYHx5B1l&id=61580979040009
+  — set ID `pcb.122169803121032634`; observed at fetch time
+  (~8:46 AM Dec 21): 32 reactions, 1 comment, 2 shares. The
+  full GPT prompt (in English) is in the post caption itself,
+  after the introduction and under 「GPT 繪圖指令」; the
+  author's first comment (Dec 21, 7:28 AM) contains only
+  portfolio / free-prompt-collection links, no prompt text.
+  `reference/dusk-cinema/prompt.md` keeps a structural
+  summary plus an English translation of the introduction.
+  Hashtags: #黃昏電影 #黃昏插畫 #照片轉插畫 #AI繪圖
+  #ChatGPT指令 #EmersonPost.
+- **Companion reel:** none yet for this style — at fetch
+  time the newest reel on the profile was the Dec 21
+  "111 天，1,003 幅作品" roundup reel
+  (https://www.facebook.com/reel/1995660855152061, ~1:53 AM;
+  a stats/roundup post — 1,003 works, 104 prompt sets
+  through Dec 20 — not a new style, linking back to the
+  older frosted-glass post), followed by the Dec 18
+  watercolor reel (https://www.facebook.com/reel/1182977730890238),
+  a delayed companion to the Dec 14
+  dreamy-watercolor-journal set. So there is no
+  set-external example and the roundup files no new entry.
+- **Images:** exactly **8** (viewer cycle: stepping Next
+  wrapped back to photo 1), saved as
+  `reference/dusk-cinema/post-01.jpg` …
+  `post-08.jpg` (all 1086×1448). Every image is a vertical
+  diptych: original photo on top, the same scene below as a
+  cinematic flat color-block illustration at dusk (diagonal
+  golden light, indigo shadows, pink-purple sky); no printed
+  titles. Subjects: 1 wet tree-lined street with umbrellas
+  and puddle reflections, 2 woman in a wide-brim straw hat,
+  eyes closed, 3 arched seaside pier with birds and two
+  figures, 4 wet city street with tram tracks and oncoming
+  lights, 5 worker scattering shells/feed on tidal flats,
+  6 pier over calm water at sunset, 7 woman in profile on a
+  beach, 8 sailboat with mountains and overhanging leaves.
+  Set order (photo-page fbids): 122169802245032634,
+  122169802563032634, 122169801915032634, 122169801933032634,
+  122169802551032634, 122169802149032634, 122169801849032634,
+  122169802455032634.
+- **Fetch note:** the browser downloaded the 8 set images in
+  set order at viewer resolution and they were copied into
+  the repo folder, verified distinct (md5) and matching the
+  reported set order (#1 umbrella street and #8 sailboat
+  render as diptychs). The catalog now stands at
+  **108 prompts, 1048 reference images**, with 5 new sample
+  outputs for this entry (526 total sample outputs across
+  the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

@@ -2069,6 +2069,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame banknote-wave-lines transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the euro-banknote security-pattern wave-line treatment only, as a standalone full image, no embedded original photo, no title text): LEGO Millennium Falcon in deep slate-blue wave lines with a sparing gold secondary ink on warm off-white paper."
+    },
+    {
+      "prompt_slug": "dusk-cinema",
+      "output": "dusk-cinema.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2026-12-21T08:54:55-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame dusk-cinema transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the cinematic flat color-block dusk treatment only, as a standalone full image, no embedded original photo, no title text): the model starship on its table under diagonal golden dusk light with pink-purple and indigo tones."
     }
   ],
   "input": "input.jpg"
