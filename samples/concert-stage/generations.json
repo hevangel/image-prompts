@@ -935,6 +935,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame dusk-cinema transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the cinematic flat color-block dusk treatment only, as a standalone full image, no embedded original photo, no title text): the concert stage and crowd at dusk, golden light and indigo shadows under a pink-purple sky."
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-22T09:01:10-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame pen-watercolor transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the pen-ink and light watercolor travel-journal treatment only, as a standalone full image, no embedded original photo, no title text): the concert stage and crowd in pen ink and warm watercolor washes on white paper.",
+      "output": "pen-watercolor.webp",
+      "prompt_slug": "pen-watercolor",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"

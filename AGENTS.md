@@ -4967,6 +4967,85 @@ by set ID / reel ID before counting a post as new.
   outputs for this entry (526 total sample outputs across
   the six sample inputs).
 
+### pen-watercolor — Emerson post (fetched 2026-12-22 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Pen and Watercolor · 鋼筆水彩 (no separate English
+  style title in the post — headline 「鋼筆和水彩在紙上作畫，
+  畫的卻是你走過的巷子、看過的海」, "Pen and watercolor paint
+  on paper, but what they paint is the alley you walked and
+  the sea you saw") — photo set posted **Dec 22, 2026,
+  2:25 AM** as shown by Facebook, the first prompt set newer
+  than the Dec 21 dusk-cinema set. Caught by the
+  daily-update routine; feed order was this set and the
+  reel below, then the dusk-cinema set and the Dec 21
+  roundup reel (Photos tab likewise begins with this set's
+  10 images, then the dusk-cinema images).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0Uvc1Rzpgmfan2TDCQtYaKRPYapxwu7eaeiGRC1jH13tVubn2ASgDnE48FRJdh1ULl&id=61580979040009
+  — set ID `pcb.122170020369032634`; observed at fetch time
+  (~8:45–8:57 AM Dec 22): 77 reactions, 2 comments,
+  12 shares. The prompt (in English) is in the post caption
+  itself, after the Chinese introduction; the author's first
+  comment (Dec 22, 2:25 AM) contains only portfolio /
+  free-prompt-collection links, no prompt text. As served,
+  the caption's prompt text breaks off mid-word after its
+  opening diptych clause, before the hashtags — no fuller
+  prompt text was visible anywhere on the post, so
+  `reference/pen-watercolor/prompt.md` keeps a structural
+  summary (treatment rules reconstructed from the
+  introduction and examples) plus an English translation of
+  the introduction. Hashtags include #AI繪圖 #ChatGPT
+  #提示詞 #插畫 #illustration.
+- **Reel-only post skipped (set-only rule):** ~16 minutes
+  after the set, a separate reel-only prompt post —
+  「像呼吸一樣自然！這組指令把照片留白到簡單得剛剛好」
+  ("As natural as breathing! This prompt leaves so much
+  white space in the photo that it's simply just right",
+  https://www.facebook.com/reel/1551747578016573, 0:18;
+  author's link comment Dec 22, 2:41 AM; observed:
+  42 reactions, 1 comment, 5 shares). Different treatment
+  from this set (flat, minimalist European-comic thin
+  linework, pale color, extensive white/negative space vs.
+  textured pen-and-watercolor journal), and its frames are
+  all set-external examples (tea pouring, Japanese-style
+  vending machines, a couple portrait, an overloaded
+  vintage station wagon, a bird-of-paradise flower — none
+  duplicates the 10 set images). The Photos tab contains
+  no set for the reel's style, so it is skipped and files
+  no entry; it is not this style's companion reel. No
+  other same-day post in either style was found.
+- **Images:** exactly **10** (viewer cycle: stepping Next
+  wrapped back to photo 1; the feed grid showed "+6"),
+  saved as `reference/pen-watercolor/post-01.jpg` …
+  `post-10.jpg` (all 1086×1448). Every image is a vertical
+  diptych: original photo on top, the same scene below in
+  pen ink and light watercolor on white paper, washes
+  bleeding into unpainted paper at the edges; no printed
+  titles. Subjects: 1 rainy city night through a wet
+  window (neon/traffic bokeh), 2 blonde woman in sunglasses
+  by a red-and-white van ("ALL you NEED is LOVE"), 3
+  two-masted sailboat on a mountain lake, 4 ginger cat
+  asleep on books in a bookshop window ("ATLAS OF HUMAN
+  ANATOMY"), 5 cherry-blossom tree before a Korean
+  tiled-roof café (「빛의 정원」), 6 teapot and cup on a
+  windowsill overlooking water, 7 bearded man in sunglasses
+  holding a phone by a stone wall, 8 vivid blue stepped
+  alley ("HOTEL Dar Gabriel"), 9 stone-paved alley with
+  ivy walls and red lanterns, 10 woman chest-deep in the
+  sea, profile view.
+  Set order (photo-page fbids): 122170019763032634,
+  122170020003032634, 122170019745032634, 122170019211032634,
+  122170019463032634, 122170019163032634, 122170019187032634,
+  122170019445032634, 122170019433032634, 122170019721032634.
+- **Fetch note:** the browser downloaded the 10 set images
+  in set order at viewer resolution and they were copied
+  into the repo folder, verified distinct (md5) and
+  matching the reported set order (rainy window #1 and
+  woman in the sea #10 render as diptychs). The catalog now
+  stands at **109 prompts, 1058 reference images**, with
+  5 new sample outputs for this entry (531 total sample
+  outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

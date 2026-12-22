@@ -953,6 +953,15 @@
       "tokens_used": null,
       "current": true,
       "notes": "Full-frame dusk-cinema transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the cinematic flat color-block dusk treatment only, as a standalone full image, no embedded original photo, no title text): the dog and taco truck at dusk, long golden shadows and a pink-purple sky."
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-22T09:01:10-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame pen-watercolor transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the pen-ink and light watercolor travel-journal treatment only, as a standalone full image, no embedded original photo, no title text): the black dog before the red taco truck in pen ink and watercolor washes on white paper.",
+      "output": "pen-watercolor.webp",
+      "prompt_slug": "pen-watercolor",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"
