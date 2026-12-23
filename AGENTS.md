@@ -5046,6 +5046,63 @@ by set ID / reel ID before counting a post as new.
   5 new sample outputs for this entry (531 total sample
   outputs across the six sample inputs).
 
+### book-paper-sculpture — Emerson post (fetched 2026-12-23 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Book-Paper Sculpture · 書本紙雕 (also hashtagged
+  書頁之間的世界, "the world between the pages"; no English style
+  title in the caption), photo set posted **Dec 23, 2026, 2:19 AM**.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02ZwkuxKgnDMP91wXp5SMDifDcrrs1tn97SgUArCuVXL8cK9W51U3yrnGzkSB8HPd9l&id=61580979040009
+  — multi-photo set, set ID `pcb.122170139511032634`; observed at
+  fetch time (~8:45–8:56 AM Dec 23): 68 reactions, 2 comments
+  shown, 6 shares. The prompt (in English) is in the post caption
+  itself, after the Chinese introduction, plus a second shorter
+  "direct" variant that returns only the transformed image without
+  the diptych; the author comments are a skill-pack pointer and a
+  reader reply. `reference/book-paper-sculpture/prompt.md` keeps a
+  structural summary plus this link. Hashtags: #AI繪圖指令
+  #ChatGPT #書本紙雕 #書頁之間的世界 #Emersonpost.
+- **Companion reel:** none for this style. A separate reel-only
+  prompt post followed ~18 minutes later the same morning —
+  繪本 (picture-book, https://www.facebook.com/reel/29567965612844350,
+  0:22, posted Dec 23, 2026, 2:37 AM; 40 reactions, 1 comment,
+  7 shares) — a warm, soft picture-book illustration treatment
+  with all set-external examples (man at a café table, elderly
+  person with a fan by a tricycle, man and child with a basket,
+  hands inspecting coffee beans, vintage dial scale on a stool).
+  It has no companion photo set, so it is **skipped under the
+  set-only rule** and files no entry; it is not this style's
+  companion reel. The Dec 22 像呼吸一樣自然 reel
+  (1551747578016573) was also re-checked in the feed and remains
+  reel-only. No duplicate posting of the book-paper set was seen;
+  feed order at fetch: Dec 23 繪本 reel, Dec 23 book-paper set,
+  Dec 22 像呼吸一樣自然 reel, Dec 22 pen-watercolor set.
+- **Images:** exactly **10** (viewer cycle: stepping Next wrapped
+  back to photo 1), saved as
+  `reference/book-paper-sculpture/post-01.jpg` … `post-10.jpg`
+  (all 1086×1448, md5-distinct; post-01 coastal town and post-10
+  canal town visually verified as diptychs in set order). Every
+  image is a vertical diptych: original photo on top, the same
+  scene below rebuilt as a layered book-page diorama; no printed
+  titles. Subjects: 1 colorful cliffside coastal town
+  (Cinque Terre-like), 2 Vinicunca rainbow mountain with
+  sticker-covered sign, 3 cherry-blossom tree at a Japanese
+  gate/building, 4 tree-lined wet city avenue toward a white
+  temple-like building, 5 sailboat and wooden pier at sunset,
+  6 chess board and pieces, 7 colorful waterside huts along a
+  canal/boardwalk, 8 tour boat among icebergs, 9 vase of white
+  flowers on a sunlit wooden table by sheer curtains, 10 Chinese
+  canal town with arched stone bridge and red lanterns.
+  Set order (photo-page fbids): 122170137969032634,
+  122170138005032634, 122170137993032634, 122170138809032634,
+  122170138581032634, 122170138257032634, 122170138299032634,
+  122170138239032634, 122170138521032634, 122170138563032634.
+- **Fetch note:** the browser downloaded the 10 set images in set
+  order at viewer resolution and they were copied into the repo
+  folder. The catalog now stands at **110 prompts, 1068 reference
+  images**, with 5 new sample outputs for this entry (536 total
+  sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
