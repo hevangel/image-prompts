@@ -5103,6 +5103,59 @@ by set ID / reel ID before counting a post as new.
   images**, with 5 new sample outputs for this entry (536 total
   sample outputs across the six sample inputs).
 
+### fog-glass — Emerson post (fetched 2026-12-24 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Fog Glass · 霧玻璃 (also hashtagged 光影透射,
+  "light-and-shadow transmission"; no English style title in the
+  caption), photo set posted **Dec 24, 2026, 2:42 AM**, companion
+  reel 2:52 AM. Thematically related to but distinct from the
+  Oct 21, 2026 `frosted-glass` 磨砂玻璃 entry (translucent glass
+  blocks in an abstract poster); this is a before/after diptych
+  whose lower panel is a light-transmitting glass sculpture on
+  black — filed as its own entry.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02GGiKFnfS4BZdnAYs6FVdearTzKq9RQb3GnsBs19o7nbzq7wLmtt6dPhSX1FoHiNQl&id=61580979040009
+  — multi-photo set, set ID `pcb.122170444905032634`, AI-content
+  label; observed at fetch time (~8:45–8:50 AM Dec 24): 56
+  reactions, 3 comments, 8 shares. The full prompt (in English)
+  is in the post caption itself, after the Chinese introduction;
+  the author's first comment is a skill-pack / support pointer,
+  not prompt text. `reference/fog-glass/prompt.md` keeps a
+  structural summary plus this link. Hashtags: #AI繪圖指令
+  #ChatGPT #霧玻璃 #光影透射 #Emersonpost.
+- **Companion reel:** https://www.facebook.com/reel/1848564932961622
+  (0:22, music "City Lights · Tatsuya Maruyama"; 13 reactions,
+  1 comment, 0 shares) — identical caption; a slideshow of the
+  set's diptychs (sampled frames: incense smoke, bridge, Ferris
+  wheel, fern frond — all set images, ~2s each across 11). No
+  set-external example; nothing downloaded from the reel. Feed
+  order at fetch: Dec 24 fog-glass reel, Dec 24 fog-glass set,
+  Dec 23 繪本 reel, Dec 23 book-paper set — no other new post,
+  and no new reel-only prompt post to skip.
+- **Images:** exactly **11** (viewer cycle: stepping Next wrapped
+  back to photo 1), saved as `reference/fog-glass/post-01.jpg` …
+  `post-11.jpg` (all 1086×1448, md5-distinct; post-01 incense
+  smoke and post-11 desert dune visually verified as diptychs
+  in set order). Every image is a vertical diptych: original
+  photo on top, the same subject below as a frosted translucent
+  glass sculpture glowing against black. Subjects: 1 incense
+  stick with curling smoke, 2 dusk city skyline, 3 cable-stayed
+  bridge at sunset, 4 Ferris wheel at sunset ("A FERRIS
+  WHEEL"), 5 ocean wave ("A BREAKING WAVE"), 6 hanging air
+  plants (Spanish moss), 7 spaghetti twirled on a fork,
+  8 water-drop splash ("A WATER SPLASH"), 9 fern frond
+  ("A FERN FROND"), 10 orange-and-black butterfly, 11 desert
+  dune at sunrise. Set order (photo-page fbids):
+  122170444311032634, 122170443555032634, 122170443837032634,
+  122170444095032634, 122170443933032634, 122170443579032634,
+  122170443525032634, 122170443765032634, 122170443951032634,
+  122170444221032634, 122170444329032634.
+- **Fetch note:** the browser downloaded the 11 set images in set
+  order at viewer resolution and they were copied into the repo
+  folder. The catalog now stands at **111 prompts, 1079
+  reference images**, with 5 new sample outputs for this entry
+  (541 total sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

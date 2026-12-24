@@ -3754,6 +3754,15 @@
       "output": "book-paper-sculpture.webp",
       "prompt_slug": "book-paper-sculpture",
       "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-24T08:53:21-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame fog-glass transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the frosted translucent fog-glass sculpture treatment only, as a standalone full image on black, no embedded original photo, no title text): the Howe Sound fjord, mountains and evergreens as a glowing fog-glass sculpture against black.",
+      "output": "fog-glass.webp",
+      "prompt_slug": "fog-glass",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"
