@@ -962,6 +962,15 @@
       "output": "fog-glass.webp",
       "prompt_slug": "fog-glass",
       "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-25T08:52:56-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame reminiscence-poster transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the minimalist indigo-blue + warm ochre two-color line-and-stipple illustration on warm cream paper only, as a standalone full image with large negative space, no embedded original photo, no handwritten phrase or other text): the figures on the concert stage.",
+      "output": "reminiscence-poster.webp",
+      "prompt_slug": "reminiscence-poster",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"

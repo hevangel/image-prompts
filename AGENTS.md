@@ -5156,6 +5156,68 @@ by set ID / reel ID before counting a post as new.
   reference images**, with 5 new sample outputs for this entry
   (541 total sample outputs across the six sample inputs).
 
+### reminiscence-poster — Emerson post (fetched 2026-12-25 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Reminiscence Poster · 追憶海報 (also hashtagged 雙色印刷,
+  "two-color printing"; no English style title in the caption),
+  photo set posted **Dec 25, 2026, 2:22 AM**. No companion reel
+  for this style existed in the feed yet at fetch time, so there
+  was no same-style reel to frame-check.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02T7KtgLvBkNUgX8sB9ejLauqZpx81JKeiSWyLPH6Dxb1jVw3iRaLW3ShL2bE8JeFKl&id=61580979040009
+  — multi-photo set, set ID `pcb.122170561593032634`, AI-content
+  label; observed at fetch time (~8:45–8:51 AM Dec 25): 69
+  reactions, 2 comments, 11 shares. The full prompt (in English)
+  is in the post caption itself, after the Chinese introduction;
+  the author's first comment is a skill-pack / support pointer,
+  not prompt text. `reference/reminiscence-poster/prompt.md`
+  keeps a structural summary plus this link. Hashtags:
+  #AI繪圖指令 #ChatGPT #雙色印刷 #追憶海報 #Emersonpost.
+- **Skipped reel-only post:** between this set and the Dec 24
+  fog-glass boundary sits one unrelated reel-only prompt post —
+  死魚眼 ("dead fish eyes") chibi, Dec 24, 2026, 7:11 PM,
+  https://www.facebook.com/reel/1646702207208983 (37 reactions,
+  2 comments, 2 shares; sampled frames: a chibi curly-haired
+  girl with half-lidded dead-fish eyes reading a book). It has
+  no companion photo set in the feed and its prompt lives in an
+  older original post linked from its first comment, so it is
+  **skipped under the set-only rule** and files no entry; it is
+  not this style's companion reel. Feed order at fetch: Dec 25
+  reminiscence-poster set, Dec 24 死魚眼 reel, Dec 24 fog-glass
+  reel, Dec 24 fog-glass set.
+- **Images:** exactly **11** (viewer cycle: stepping Next wrapped
+  back to photo 1; the feed grid's 5 thumbnails + "+7"
+  overcounts), saved as
+  `reference/reminiscence-poster/post-01.jpg` … `post-11.jpg`
+  (all 1086×1448, md5-distinct; post-01 beach walk "Keep going"
+  and post-11 autumn island "Find peace" visually verified as
+  diptychs in set order). Every image is a vertical diptych:
+  original photo on top, the same subject below redrawn as a
+  minimalist indigo-blue + warm ochre line-and-stipple
+  illustration on warm cream paper with large negative space
+  and one small handwritten blue-script English phrase.
+  Subjects: 1 woman walking barefoot on a beach ("Keep going"),
+  2 woman in a white turtleneck against a concrete wall ("Hold
+  my ground"), 3 man in a wide-brim hat eating noodles ("A warm
+  bite"), 4 couple with laptops in a café booth ("Focus
+  together"), 5 boat near a small lighthouse ("Sail away"),
+  6 man writing at a night café window ("Just writing"),
+  7 two hikers against a stone mountain cabin ("Take a
+  break"), 8 couple embracing by a golden-lit lake ("Right
+  here"), 9 camper van on a rocky seashore ("Keep going"),
+  10 rusty vintage sedan with roof rack ("Still runs"),
+  11 aerial autumn-orange forested island ("Find peace").
+  Set order (photo-page fbids): 122170558407032634,
+  122170559361032634, 122170558017032634, 122170558539032634,
+  122170558809032634, 122170559397032634, 122170558071032634,
+  122170559139032634, 122170558503032634, 122170559421032634,
+  122170557969032634.
+- **Fetch note:** the browser downloaded the 11 set images in set
+  order at viewer resolution and they were copied into the repo
+  folder. The catalog now stands at **112 prompts, 1090
+  reference images**, with 5 new sample outputs for this entry
+  (546 total sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
