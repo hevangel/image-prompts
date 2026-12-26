@@ -3772,6 +3772,15 @@
       "output": "reminiscence-poster.webp",
       "prompt_slug": "reminiscence-poster",
       "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-26T08:55:06-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame color-block-storybook transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the faceted color-block storybook illustration only, as a standalone full image, no embedded original photo, no text): the Howe Sound fjord, mountains and evergreens.",
+      "output": "color-block-storybook.webp",
+      "prompt_slug": "color-block-storybook",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"

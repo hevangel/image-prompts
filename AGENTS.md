@@ -5218,6 +5218,58 @@ by set ID / reel ID before counting a post as new.
   reference images**, with 5 new sample outputs for this entry
   (546 total sample outputs across the six sample inputs).
 
+### color-block-storybook — Emerson post (fetched 2026-12-26 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Color-Block Storybook · 色塊繪本 (also hashtagged
+  照片變插畫, "photo into illustration"; no English style title in
+  the caption), photo set posted **Dec 26, 2026, 1:13 AM**,
+  companion reel 1:21 AM.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid021M1GdiAAYqAWej16wTWMcLqAgJXQaWfNBjtJjVtXjZKYFZxRn6YJmVM3B9J63cBJl&id=61580979040009
+  — multi-photo set, set ID `pcb.122170716129032634`; observed at
+  fetch time (~8:45–8:51 AM Dec 26): 64 reactions, 1 comment,
+  6 shares. The full prompt (in English) is in the post caption
+  itself, after the Chinese introduction;
+  `reference/color-block-storybook/prompt.md` keeps a structural
+  summary plus this link. Hashtags: #AI繪圖指令 #ChatGPT
+  #色塊繪本 #照片變插畫 #Emersonpost.
+- **Companion reel:** https://www.facebook.com/reel/1739828181190292
+  (0:18, music "M.Sasuke · half asleep"; 34 reactions, 1 comment,
+  10 shares) — identical caption; sampled frames are all set
+  diptychs (beach woman, old house, aspen pond, graffiti mural,
+  rock arch, white cliffs, SUV by lake). No set-external example;
+  nothing downloaded from the reel. Feed order at fetch: Dec 26
+  color-block-storybook reel, Dec 26 color-block-storybook set,
+  Dec 25 reminiscence-poster set — no other new post, and no new
+  reel-only prompt post to skip.
+- **Images:** exactly **9** (viewer cycle: stepping Next wrapped
+  back to photo 1; the feed grid's "+5" overcounts), saved as
+  `reference/color-block-storybook/post-01.jpg` … `post-09.jpg`
+  (all 1086×1448, md5-distinct; post-01 old house and post-09
+  SUV by highland lake visually verified as diptychs in set
+  order). Every image is a vertical diptych: original photo on
+  top, the same scene below as a quiet modern picture-book
+  illustration of large flat interlocking polygonal color facets
+  with matte gouache texture and paper grain, warm
+  low-saturation palette, no text. Subjects: 1 old white house
+  with hanging laundry, wall meters and wash trough, 2 woman in
+  orange dress with straw hat on a beach (back view), 3 golden
+  autumn aspens and pines by a pond, 4 harbor breakwater with
+  small lighthouse and castle hill behind, 5 alpine wooden
+  cabins in a meadow under snowy peaks, 6 artist painting a
+  purple-haired woman graffiti mural, 7 coastal rock arch over
+  turquoise sea, 8 white cliffs and grassy headland over the
+  sea, 9 dark SUV with red roof luggage by a highland lake,
+  snow-capped mountain behind. Set order (photo-page fbids):
+  122170714551032634, 122170714785032634, 122170714875032634,
+  122170714533032634, 122170714311032634, 122170714503032634,
+  122170714287032634, 122170714269032634, 122170714821032634.
+- **Fetch note:** the browser downloaded the 9 set images in set
+  order at viewer resolution and they were copied into the repo
+  folder. The catalog now stands at **113 prompts, 1099
+  reference images**, with 5 new sample outputs for this entry
+  (551 total sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
