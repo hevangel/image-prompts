@@ -2800,6 +2800,33 @@
       "output": "color-block-storybook.webp",
       "prompt_slug": "color-block-storybook",
       "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-27T08:57:48-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame wire-shadow-memory transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the minimalist black iron-wire sculpture on a warm-white wall only, as a standalone full image, no embedded original photo, no text): the book-fair table of books.",
+      "output": "wire-shadow-memory.webp",
+      "prompt_slug": "wire-shadow-memory",
+      "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-27T08:57:45-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame warm-light-storybook transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the warm ink-and-watercolor storybook illustration only, as a standalone full image, no embedded original photo, no text): the book-fair table of books.",
+      "output": "warm-light-storybook.webp",
+      "prompt_slug": "warm-light-storybook",
+      "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-27T08:57:44-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame miniature-book-city transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the book-and-paper sculpture scene only, as a standalone full image, no embedded original photo, no text): the book-fair table of books.",
+      "output": "miniature-book-city.webp",
+      "prompt_slug": "miniature-book-city",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"

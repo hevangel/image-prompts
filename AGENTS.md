@@ -5270,6 +5270,90 @@ by set ID / reel ID before counting a post as new.
   reference images**, with 5 new sample outputs for this entry
   (551 total sample outputs across the six sample inputs).
 
+### warm-light-storybook + miniature-book-city — Emerson post (fetched 2026-12-27 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Styles:** Warm-Light Storybook · 暖光繪本 and Miniature Book City ·
+  微縮書城 (no English titles in the post; translations ours), presented
+  together in one 3-photo post posted **Dec 26, 2026, 6:00 PM**,
+  alongside the cover of his book 《ChatGPT圖片魔法關鍵字》. Each style's
+  full prompt is in its own example photo's caption, not the post
+  caption or comments; each `prompt.md` keeps a structural summary.
+  Filed as two entries, following the flat-geometric-figures roundup
+  precedent (one example photo each).
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0hR7B19DGTFTh4DSosYe2eUQVRRGXiPs23CeDAVcVUuwiNN4M6HXsqkzh29CrRrzYl&id=61580979040009
+  — set ID `pcb.122170768587032634`; observed at fetch time
+  (~8:45–8:54 AM Dec 27): 18 reactions, 2 comments, 1 share. No
+  companion reel. Hashtags: #ChatGPT圖片魔法關鍵字 #AI繪圖 #繪圖指令
+  #暖光繪本 #微縮書城.
+- **Images:** exactly **3** (viewer cycle), in set order: 1 book cover
+  《ChatGPT圖片魔法關鍵字》 (750×933; not a style example, not archived),
+  2 bakery display case (warm-light-storybook example, saved as
+  `reference/warm-light-storybook/post-01.jpg`, 1086×1448), 3 sailboat
+  and pier at sunset (miniature-book-city example, saved as
+  `reference/miniature-book-city/post-01.jpg`, 1086×1448). Both are
+  vertical diptychs (photo top, treatment below).
+- **Relations:** warm-light-storybook is distinct from `picture-book`
+  (Dec 17) and `color-block-storybook` (Dec 26) — loose
+  ink-and-watercolor on cold-press paper. miniature-book-city is a
+  close relative of `book-paper-sculpture` (Dec 23) but presented by
+  the author as a distinct named style (whole physical books,
+  museum-miniature feel); filed separately, relation noted in its
+  prompt.md. The miniature-book-city caption tail was cut off in the
+  viewer panel at fetch; the summary covers what was visible.
+- **Fetch note:** the browser downloaded the 3 set images in set order
+  at viewer resolution; the two style examples were copied into the
+  repo folders. Feed order at fetch: Dec 27 wire-shadow-memory reel,
+  Dec 27 wire-shadow-memory set, this Dec 26 evening post, then the
+  Dec 26 color-block-storybook pair — no other new post, and no new
+  reel-only prompt post to skip.
+
+### wire-shadow-memory — Emerson post (fetched 2026-12-27 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Wire & Shadow Memory · 線與影之間 (English name the
+  author's, from his comment on the set; hashtagged 鐵線藝術）, photo
+  set posted **Dec 27, 2026, 6:04 AM**, companion reel 6:14 AM.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02eRa4peQ812wHoxevzcRyZxb2AkA7qXcAHG2QQirALcof64XQFqQDJSQfANvsLyoMl&id=61580979040009
+  — multi-photo set, set ID `pcb.122170878147032634`; observed at
+  fetch time (~8:45–8:54 AM Dec 27): 64 reactions, 4 comments,
+  11 shares. The full prompt (in English) is in the post caption
+  itself, after the Chinese introduction; the author's comment
+  (6:05 AM) only names the style and repeats the hashtags.
+  `reference/wire-shadow-memory/prompt.md` keeps a structural
+  summary plus this link. Hashtags: #AI繪圖指令 #鐵線藝術 #照片轉插畫
+  #線條美學 #生活美學 #ChatGPT生圖 #創意指令 #EmersonPost.
+- **Companion reel:** https://www.facebook.com/reel/1743764050656878
+  (0:28; 10 reactions, 2 comments, 3 shares) — identical caption;
+  sampled frames are set diptychs PLUS ONE set-external example at
+  ~0:07, a windmill in a tulip field in the same wire style, not in
+  the photo set and not downloaded. Photos-tab check confirmed no
+  feed-hidden set newer than Dec 26.
+- **Images:** exactly **12** (viewer cycle: stepping Next wrapped
+  back to photo 1), saved as `reference/wire-shadow-memory/post-01.jpg`
+  … `post-12.jpg` (all 1086×1448, md5-distinct; post-01 monstera and
+  post-12 CHILE flat-lay visually verified as diptychs in set order).
+  Every image is a vertical diptych: original photo on top, below the
+  same scene as a minimalist black iron-wire sculpture on a
+  warm-white wall, thin bent-wire outlines casting delicate shadows.
+  Subjects: 1 monstera in mug-pot on windowsill, 2 cactus + plant in
+  white bowls, 3 desk calendar "4 Apr. 2027", 4 umbrella figure and
+  dead trees by sunset water, 5 campsite kettle/stove/mug by lake,
+  6 woman in flat cap and red scarf, 7 Erasmus Bridge / Rotterdam
+  waterfront, 8 silhouetted man and crane, 9 riverside stair bridge,
+  skyline, "40" sign, 10 hands playing acoustic guitar, 11 train on
+  converging tracks, 12 outfit flat-lay, "CHILE" tee, sneakers.
+  Set order (photo-page fbids): 122170875849032634, 122170875825032634,
+  122170875861032634, 122170877397032634, 122170876131032634,
+  122170876161032634, 122170876599032634, 122170877331032634,
+  122170876737032634, 122170876803032634, 122170877019032634,
+  122170877457032634.
+- **Fetch note:** the browser downloaded the 12 set images in set
+  order at viewer resolution and they were copied into the repo
+  folder. The catalog now stands at **116 prompts, 1113 reference
+  images**, with 15 new sample outputs across the three Dec 26–27
+  entries (566 total sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)
