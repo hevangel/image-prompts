@@ -3808,6 +3808,15 @@
       "output": "miniature-book-city.webp",
       "prompt_slug": "miniature-book-city",
       "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-28T09:01:33-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame wool-felt-diorama transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the needle-felted wool diorama only, as a standalone full image, no embedded original photo, no text).",
+      "output": "wool-felt-diorama.webp",
+      "prompt_slug": "wool-felt-diorama",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"

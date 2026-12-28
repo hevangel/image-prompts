@@ -5354,6 +5354,62 @@ by set ID / reel ID before counting a post as new.
   images**, with 15 new sample outputs across the three Dec 26–27
   entries (566 total sample outputs across the six sample inputs).
 
+### wool-felt-diorama — Emerson post (fetched 2026-12-28 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Wool-Felt Diorama · 羊毛氈 (no formal English style name
+  in the post; ours, to distinguish it from the Sep 12 `wool-felt`
+  picture-book style — this one rebuilds the whole scene at full
+  frame as a needle-felted diorama), photo set posted **Dec 28, 2026,
+  3:44 AM**, companion reel 8:15 AM. Post title: 「水不會濕，因為全變羊毛
+  了！這組指令讓照片軟到想伸手摸」.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02TSsqNoDM8AaAc4jfx3YWmVstEy9dPVwj4eqHBDfc6vsRrzU37pQJm7WnFoUrgN9il&id=61580979040009
+  — multi-photo set, set ID `pcb.122170987851032634`, marked AI
+  content; observed at fetch time (~8:45–8:57 AM Dec 28): 66
+  reactions, 1 comment, 7 shares. The full prompt is in the post
+  caption itself, under 「GPT 繪圖指令」, after the Chinese
+  introduction; the single comment is the author's own, linking
+  prompt Skill packs and a Reels portfolio, not the prompt.
+  `reference/wool-felt-diorama/prompt.md` keeps a structural summary
+  plus this link. Hashtags: #AI繪圖指令 #ChatGPT #羊毛氈 #照片變手作
+  #Emersonpost.
+- **Companion reel:** https://www.facebook.com/reel/2072453766752993
+  (0:22; 4 reactions, 1 comment, 1 share) — identical caption;
+  sampled frames are set diptychs (fountain, yellow raincoat, ice
+  cave, container ship). No set-external example seen; nothing
+  downloaded from the reel. Feed order at fetch: Dec 28
+  wool-felt-diorama reel, Dec 28 wool-felt-diorama set, Dec 27
+  wire-shadow-memory reel — no other new post, and no new reel-only
+  prompt post to skip. Photos-tab check confirmed no feed-hidden set
+  newer than Dec 27 beyond this set.
+- **Images:** exactly **11** (viewer cycle: stepping Next wrapped
+  back to photo 1), saved as
+  `reference/wool-felt-diorama/post-01.jpg` … `post-11.jpg` (all
+  1086×1448, md5-distinct; post-01 fountain and post-11 yellow
+  raincoat visually verified as diptychs in set order). Every image
+  is a vertical diptych: original photo on top, below the identical
+  scene rebuilt as a handcrafted needle-felted wool diorama — every
+  element (water, steam, ice, metal included) made only of dyed wool
+  fibers, felt, loose fuzz, stitched seams and embroidery. Subjects:
+  1 park fountain jets, 2 man pressure-washing soapy black car
+  ("TIEN XANH"), 3 red tractor in green field rows, 4 red-bearded
+  barista at espresso machine, 5 woman holding sushi with chopsticks,
+  6 pack horses crossing stone bridge, 7 woman walking red city bike
+  lane, 8 street guitarist, "PORTLAND" beanie, 9 blue ice cave,
+  10 container ship at terminal cranes at dusk, 11 person in yellow
+  hooded raincoat before mural wall. Set order (photo-page fbids):
+  122170986831032634, 122170987107032634, 122170987155032634,
+  122170986549032634, 122170987089032634, 122170986609032634,
+  122170987347032634, 122170986579032634, 122170986879032634,
+  122170986807032634, 122170987365032634.
+- **Fetch note:** the browser downloaded the 11 set images in set
+  order at viewer resolution and they were copied into the repo
+  folder. The catalog now stands at **117 prompts, 1124 reference
+  images**, with 4 new sample outputs for this entry (570 total
+  sample outputs across the six sample inputs); the
+  millennium-falcon sample generation was declined by the image tool
+  and is left unfilled, noted in prompt.md.
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

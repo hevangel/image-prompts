@@ -2,6 +2,29 @@
   "prompts": [
     {
       "author": "Emerson post",
+      "name": "Wool-Felt Diorama — 羊毛氈",
+      "name_original": "羊毛氈",
+      "prompt_file": "reference/wool-felt-diorama/prompt.md",
+      "reference_image": "reference/wool-felt-diorama/post-01.jpg",
+      "reference_images": [
+        "reference/wool-felt-diorama/post-01.jpg",
+        "reference/wool-felt-diorama/post-02.jpg",
+        "reference/wool-felt-diorama/post-03.jpg",
+        "reference/wool-felt-diorama/post-04.jpg",
+        "reference/wool-felt-diorama/post-05.jpg",
+        "reference/wool-felt-diorama/post-06.jpg",
+        "reference/wool-felt-diorama/post-07.jpg",
+        "reference/wool-felt-diorama/post-08.jpg",
+        "reference/wool-felt-diorama/post-09.jpg",
+        "reference/wool-felt-diorama/post-10.jpg",
+        "reference/wool-felt-diorama/post-11.jpg"
+      ],
+      "slug": "wool-felt-diorama",
+      "source_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TSsqNoDM8AaAc4jfx3YWmVstEy9dPVwj4eqHBDfc6vsRrzU37pQJm7WnFoUrgN9il&id=61580979040009",
+      "summary": "Wool-felt diorama (羊毛氈): a photo-transformation prompt that turns an uploaded photo into a vertical 3:4 diptych — the photo unchanged on top, below the identical scene rebuilt as a handcrafted needle-felted wool diorama, every element (people, animals, water, steam, ice, metal) made only of dyed wool fibers, felt, loose fuzz, stitched seams and embroidery, with exact composition fidelity, soft daylight, a warm miniature-diorama macro look, and visible text preserved as stitched lettering. Distinct from the Sep 12 wool-felt picture-book style. The source post shows 11 diptych examples; all 11 set images are archived here."
+    },
+    {
+      "author": "Emerson post",
       "name": "Wire & Shadow Memory — 線與影之間",
       "name_original": "線與影之間",
       "prompt_file": "reference/wire-shadow-memory/prompt.md",
@@ -2618,6 +2641,7 @@
         "wire-shadow-memory": "samples/howe-sound/wire-shadow-memory.webp",
         "woodcut-print": "samples/howe-sound/woodcut-print.webp",
         "wool-felt": "samples/howe-sound/wool-felt.webp",
+        "wool-felt-diorama": "samples/howe-sound/wool-felt-diorama.webp",
         "woven-tapestry": "samples/howe-sound/woven-tapestry.webp",
         "xerox-zine": "samples/howe-sound/xerox-zine.webp"
       },
@@ -2738,6 +2762,7 @@
         "wire-shadow-memory": "samples/book-fair/wire-shadow-memory.webp",
         "woodcut-print": "samples/book-fair/woodcut-print.webp",
         "wool-felt": "samples/book-fair/wool-felt.webp",
+        "wool-felt-diorama": "samples/book-fair/wool-felt-diorama.webp",
         "woven-tapestry": "samples/book-fair/woven-tapestry.webp",
         "xerox-zine": "samples/book-fair/xerox-zine.webp"
       },
@@ -2978,6 +3003,7 @@
         "wire-shadow-memory": "samples/concert-stage/wire-shadow-memory.webp",
         "woodcut-print": "samples/concert-stage/woodcut-print.webp",
         "wool-felt": "samples/concert-stage/wool-felt.webp",
+        "wool-felt-diorama": "samples/concert-stage/wool-felt-diorama.webp",
         "woven-tapestry": "samples/concert-stage/woven-tapestry.webp",
         "xerox-zine": "samples/concert-stage/xerox-zine.webp"
       },
@@ -3098,6 +3124,7 @@
         "wire-shadow-memory": "samples/taco-truck-dog/wire-shadow-memory.webp",
         "woodcut-print": "samples/taco-truck-dog/woodcut-print.webp",
         "wool-felt": "samples/taco-truck-dog/wool-felt.webp",
+        "wool-felt-diorama": "samples/taco-truck-dog/wool-felt-diorama.webp",
         "woven-tapestry": "samples/taco-truck-dog/woven-tapestry.webp",
         "xerox-zine": "samples/taco-truck-dog/xerox-zine.webp"
       },
