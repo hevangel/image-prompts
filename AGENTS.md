@@ -5410,6 +5410,57 @@ by set ID / reel ID before counting a post as new.
   millennium-falcon sample generation was declined by the image tool
   and is left unfilled, noted in prompt.md.
 
+### scratch-art — Emerson post (fetched 2026-12-29 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Scratch Art · 刮畫 (scratchboard / crayon scratch art,
+  framed as 刮刮樂 scratch-card picture-making; no formal English
+  style name in the post — ours), photo set posted **Dec 29, 2026,
+  3:47 AM**, companion reel the same morning (shown as "4h ago" at
+  fetch). Caption hook: 「原來刮刮樂也可以作圖！刮著刮著，顏色就自己
+  透出來」.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid02z4xjN27D3HAW6R8HjbrszsntK1vT5groknouzjLZR2TkkM7XprqcKa7KqsAGvpNPl&id=61580979040009
+  — multi-photo set, set ID `pcb.122171181141032634`; observed at
+  fetch time (~8:45–8:55 AM Dec 29): 36 reactions, 1 comment,
+  2 shares. The full prompt is in the post caption itself, under
+  「GPT 繪圖指令」, after the Chinese introduction; the single
+  comment is the author's own, linking prompt Skill packs, not the
+  prompt. `reference/scratch-art/prompt.md` keeps a structural
+  summary plus this link. Hashtags: #AI繪圖指令 #ChatGPT #刮畫
+  #找回自己 #Emersonpost. Example photos credited in the caption
+  to "pexles" [sic].
+- **Companion reel:** https://www.facebook.com/reel/1710250407547539
+  (0:18; 12 reactions, 1 comment) — sampled frames (tram, chair,
+  cat, sewing machine) are set diptychs. No set-external example
+  seen; nothing downloaded from the reel. Feed order at fetch:
+  Dec 29 scratch-art reel, Dec 29 scratch-art set, Dec 28
+  wool-felt-diorama reel — no other new post, and no new reel-only
+  prompt post to skip. Photos-tab check confirmed no feed-hidden
+  set newer than Dec 27 beyond this set.
+- **Images:** exactly **9** (viewer cycle: stepping Next wrapped
+  back to photo 1), saved as `reference/scratch-art/post-01.jpg`
+  … `post-09.jpg` (all 1086×1448, md5-distinct; post-01 tram and
+  post-09 bridge/waterfalls visually verified as diptychs in set
+  order). Every image is a vertical diptych: original photo on
+  top, below the identical scene re-rendered as scratch art —
+  dense scratched crayon/scratchboard hatching revealing saturated
+  color beneath a dark coating. No printed titles. Subjects:
+  1 green tram on a night street, 2 beige chair against a stone
+  wall, 3 rain-covered window with blurred colorful
+  shapes/umbrella, 4 harbor with boats/yachts and waterfront town,
+  5 sewing machine with thread spools, 6 domed palace/castle by a
+  lake, 7 woman in black blazer in golden sunlight, 8 grey cat
+  with green eyes, 9 stone bridge before waterfalls. Set order
+  (photo-page fbids): 122171179797032634, 122171179341032634,
+  122171179839032634, 122171179377032634, 122171179305032634,
+  122171179401032634, 122171179281032634, 122171179323032634,
+  122171179857032634.
+- **Fetch note:** the browser downloaded the 9 set images in set
+  order at viewer resolution and they were copied into the repo
+  folder. The catalog now stands at **118 prompts, 1133 reference
+  images**, with 5 new sample outputs for this entry (576 total
+  sample outputs across the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

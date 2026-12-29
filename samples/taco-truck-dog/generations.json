@@ -1034,6 +1034,15 @@
       "output": "wool-felt-diorama.webp",
       "prompt_slug": "wool-felt-diorama",
       "tokens_used": null
+    },
+    {
+      "current": true,
+      "generated_at": "2026-12-29T08:58:29-07:00",
+      "model": "Muse Image (Meta)",
+      "notes": "Full-frame scratch-art transformation (per the repo's standing sample rule — the source prompt's diptych layout is adapted: the scratch-art rendering only, as a standalone full image, no embedded original photo, no text): dense hand-scratched lines and hatching cut through a dark coating, revealing saturated hidden crayon colors beneath.",
+      "output": "scratch-art.webp",
+      "prompt_slug": "scratch-art",
+      "tokens_used": null
     }
   ],
   "input": "input.jpg"
