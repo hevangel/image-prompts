@@ -5461,6 +5461,57 @@ by set ID / reel ID before counting a post as new.
   images**, with 5 new sample outputs for this entry (576 total
   sample outputs across the six sample inputs).
 
+### minimalist-logo — Emerson post (fetched 2027-01-01 via signed-in browser)
+
+- **Creator:** Emerson post (same profile as above).
+- **Style:** Minimalist Logo · 專屬 LOGO / 把照片做兩次減法 ("your own
+  personal LOGO" / "doing two rounds of subtraction on a photo"; no
+  formal English style name in the post — ours), photo set posted
+  **Dec 31, 2026, 9:24 PM**, companion reel **Jan 1, 2027, 3:00 AM**.
+  Caption hook: 「你有想過，隨手拍一張照片，也能變成自己的專屬 LOGO
+  嗎？」.
+- **Photo post:** https://www.facebook.com/permalink.php?story_fbid=pfbid0385sThiaCU2VGhs7GrPFFKKPnDCbfpvFE7eE4cNtFGfLUeCeNmX1kKU29a4A31Mscl&id=61580979040009
+  — multi-photo set, set ID `pcb.122171712915032634`; observed at fetch
+  time (Jan 1, 2027, ~8:45 AM): 179 reactions, 3 comments, 53 shares,
+  AI-content label shown. The full prompt is in the post caption itself,
+  under 「GPT 繪圖指令」, after the Chinese introduction; the author's
+  comment only links Skill packs / prompt pack / Reels portfolio /
+  coffee sponsorship, not the prompt.
+  `reference/minimalist-logo/prompt.md` keeps a structural summary plus
+  this link. Hashtags: #AI繪圖指令 #ChatGPT #品牌設計 #極簡
+  #Emersonpost.
+- **Companion reel:** https://www.facebook.com/reel/1217143434156939
+  (Jan 1, 2027, 3:00 AM, 0:33; 10 reactions, 1 share; music "Miyako
+  Miyako · Morning Serenity", no caption text) — sampled frames
+  (green-hat woman/logo, yellow train, "Hello May", temple) are set
+  images. No set-external example seen; nothing downloaded from the
+  reel. Feed order at fetch: Jan 1 minimalist-logo reel, Dec 31
+  minimalist-logo set, Dec 29 scratch-art reel — no other new post,
+  and no new reel-only prompt post to skip. Photos-tab check confirmed
+  no feed-hidden set newer than Dec 29 beyond this set.
+- **Images:** exactly **9** (viewer cycle: stepping Next wrapped back
+  to photo 1), saved as `reference/minimalist-logo/post-01.jpg` …
+  `post-09.jpg` (all 1086×1448, md5-distinct; post-01 woman at railing
+  and post-09 temple visually verified in set order). Every image is a
+  vertical three-stage sequence on white joined by downward arrows:
+  original photo, flat colour-block illustration (texture, lighting and
+  fine detail stripped, characteristic colours/shapes/contours kept),
+  then a further-reduced minimalist logo. Subjects: 1 woman in black
+  dress/glasses at railing, 2 woman in green wide-brim hat holding
+  paintbrush, 3 vintage sewing machine with red/green thread, 4 yellow
+  train on curved tracks, 5 fountain with paddle boats, 6 espresso
+  machine / steaming milk, 7 "Hello May" lettering with bird and
+  flower, 8 bento box meal, 9 ornate multi-tier temple. Set order
+  (photo-page fbids): 122171711865032634, 122171711907032634,
+  122171712129032634, 122171712249032634, 122171712549032634,
+  122171712201032634, 122171711883032634, 122171712453032634,
+  122171712339032634.
+- **Fetch note:** the browser downloaded the 9 set images in set order
+  at viewer resolution and they were copied into the repo folder. The
+  catalog now stands at **119 prompts, 1142 reference images**, with 5
+  new sample outputs for this entry (581 total sample outputs across
+  the six sample inputs).
+
 ### Roundup post — 五款照片生圖懶人包｜第二輯 (noted 2026-11-25; one style filed, four repeats)
 
 ### Roundup post — 五款照片風格指令懶人包 (noted 2026-11-23, not filed as an entry)

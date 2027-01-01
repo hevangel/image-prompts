@@ -2845,6 +2845,15 @@
       "output": "scratch-art.webp",
       "prompt_slug": "scratch-art",
       "tokens_used": null
+    },
+    {
+      "prompt_slug": "minimalist-logo",
+      "output": "minimalist-logo.webp",
+      "model": "Muse Image (Meta)",
+      "generated_at": "2027-01-01T08:51:50-07:00",
+      "tokens_used": null,
+      "current": true,
+      "notes": "Full-frame minimalist-logo transformation (per the repo's standing sample rule — the source prompt's three-stage sequence is adapted: only the final minimalist logo, as a standalone full image on clean white, no embedded original photo, no arrows, no text): two rounds of subtraction stripping texture, lighting and fine detail to distinctive shapes, contours and a very limited palette."
     }
   ],
   "input": "input.jpg"
